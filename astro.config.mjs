@@ -97,6 +97,24 @@ export default defineConfig({
     '/theoretische-physik/4-statistische-physik/': '/thphy4/',
   },
   integrations: [
+    {
+      name: 'studium-google-tag-manager',
+      hooks: {
+        'astro:config:setup': ({ command, injectScript }) => {
+          if (command !== 'build') return;
+          injectScript('page', `
+            if (location.hostname === 'studium.erikskopp.de') {
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+              const script = document.createElement('script');
+              script.async = true;
+              script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KMRPJ8Q9';
+              document.head.append(script);
+            }
+          `);
+        },
+      },
+    },
     astrostudium({
       name: 'Technische Physik',
       logo: '/logo.svg',
