@@ -6,17 +6,19 @@ interface Props {
   modul: string;
   semester: string;
   art: string;
+  vortragende?: string | null;
   dokumente: Dokument[];
   artikel?: { title: string; href: string }[];
 }
 
-const { datum, modul, semester, art, dokumente, artikel = [] } = Astro.props;
+const { datum, modul, semester, art, vortragende, dokumente, artikel = [] } = Astro.props;
 const reihenfolge = ['skript', 'lernskript', 'lernzettel'] as const;
 ---
 
 <div class="not-prose">
   <dl class="mb-6 flex flex-wrap gap-x-6 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400">
     <div><dt class="inline font-medium">{art}: </dt><dd class="inline">{datum}</dd></div>
+    {vortragende && <div><dt class="inline font-medium">Gehalten von: </dt><dd class="inline">{vortragende}</dd></div>}
     <div><dt class="inline font-medium">Modul: </dt><dd class="inline">{modul}</dd></div>
     <div><dt class="inline font-medium">Semester: </dt><dd class="inline">{semester}</dd></div>
   </dl>
