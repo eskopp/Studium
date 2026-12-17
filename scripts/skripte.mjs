@@ -108,6 +108,15 @@ function readDescription(skriptTex) {
   return chosen.length ? `${chosen.join('. ')}.` : null;
 }
 
+// Bei Vorträgen steht der Vortragende im Titelblock der Langfassung ("Gehalten von", optional "Fachgebiet").
+function readSpeaker(skriptTex) {
+  const row = (label) => skriptTex.match(new RegExp(`${label}:\\s*&\\s*([^\\\\]+)\\\\\\\\`))?.[1];
+  const name = row('Gehalten von');
+  if (!name) return null;
+  const field = row('Fachgebiet');
+  return plain(field ? `${name}, Fachgebiet ${field}` : name);
+}
+
 function semester(date) {
   const [year, month] = date.split('-').map(Number);
   const short = (value) => String(value % 100).padStart(2, '0');
@@ -146,7 +155,7 @@ function articlesFor(modul, date) {
 
 const q = (value) => JSON.stringify(value);
 
-function lecturePage({ lecture, fach, title, description, documents, articles, weight }) {
+function lecturePage({ lecture, fach, title, description, documents, articles, speaker, weight }) {
   const heading = `${fach.art} ${germanDate(lecture.date)}: ${title}`;
   const weekday = weekdays[new Date(`${lecture.date}T12:00:00Z`).getUTCDay()];
   return `---
@@ -162,6 +171,7 @@ import Dokumente from '../../../../components/Dokumente.astro';
   modul={${q(fach.name)}}
   semester={${q(semester(lecture.date))}}
   art={${q(fach.art)}}
+  vortragende={${q(fach.art === 'Vortrag' ? speaker : null)}}
   dokumente={${JSON.stringify(documents)}}
   artikel={${JSON.stringify(articles)}}
 />
@@ -230,7 +240,7 @@ function main() {
     const title = readTitle(texts) ?? lecture.folder.slice(11).replace(/-/g, ' ');
     const description = readDescription(texts) ?? `${fach.art} vom ${germanDate(lecture.date)}.`;
     if (!byFach.has(lecture.fach)) byFach.set(lecture.fach, []);
-    byFach.get(lecture.fach).push({ lecture, fach, title, description, documents, articles: articlesFor(fach.modul, lecture.date) });
+    byFach.get(lecture.fach).push({ lecture, fach, title, description, documents, speaker: readSpeaker(texts), articles: articlesFor(fach.modul, lecture.date) });
   }
 
   if (missing.length > 0 && byFach.size > 0) {
