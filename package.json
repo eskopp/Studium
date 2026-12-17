@@ -7,8 +7,12 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "astro dev",
+    "skripte": "node scripts/skripte.mjs",
+    "skripte:bauen": "node scripts/skripte.mjs --build",
+    "dev": "node scripts/skripte.mjs --cache && astro dev",
+    "prebuild": "node scripts/skripte.mjs",
     "build": "astro build",
+    "build:lokal": "node scripts/skripte.mjs --cache && astro build",
     "preview": "astro preview"
   },
   "dependencies": {
