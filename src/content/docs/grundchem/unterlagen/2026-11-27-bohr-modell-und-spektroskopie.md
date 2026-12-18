@@ -483,6 +483,8 @@ Abbildung 3.1: Folie zu den Anregungsarten. Von links: Translation, Rotation, Sc
 
 </figure>
 
+<a id="ref-anregungsarten"></a>
+
 | Anregung | Energie laut Vorlesung | Strahlung laut Vorlesung |
 |:---|:---|:---|
 | Translation | $0$ bis $12\,\mathrm{kJ\,mol^{-1}}$ | keine |
@@ -533,7 +535,7 @@ Die Feinstruktur einer Schwingungsbande kommt von der Rotation <span class="zeit
 
 #### 3.1.5 Elektronische Anregung
 
-Die elektronische Anregung ist die energiereichste Art <span class="zeit">[Aufn. 1:03]</span>. Hier wird ein Elektron in einen höheren Zustand gebracht, bleibt aber im Molekül. Bei der *Ionisation* wird es dagegen ganz entfernt, und das braucht noch mehr Energie. Elektronische Anregungen erfolgen typischerweise durch sichtbares oder ultraviolettes Licht. Die energiereichsten Anregungen brauchen UV mit sehr kurzer Wellenlänge und hoher Frequenz. Stoffe, die weiß sind, absorbieren im UV. Das Auge sieht UV ebenso wenig wie Infrarot <span class="zeit">[Aufn. 1:03]</span>. Bei farbigen Stoffen genügt sichtbares Licht (Tabelle oben).
+Die elektronische Anregung ist die energiereichste Art <span class="zeit">[Aufn. 1:03]</span>. Hier wird ein Elektron in einen höheren Zustand gebracht, bleibt aber im Molekül. Bei der *Ionisation* wird es dagegen ganz entfernt, und das braucht noch mehr Energie. Elektronische Anregungen erfolgen typischerweise durch sichtbares oder ultraviolettes Licht. Die energiereichsten Anregungen brauchen UV mit sehr kurzer Wellenlänge und hoher Frequenz. Stoffe, die weiß sind, absorbieren im UV. Das Auge sieht UV ebenso wenig wie Infrarot <span class="zeit">[Aufn. 1:03]</span>. Bei farbigen Stoffen genügt sichtbares Licht ([Tabelle der Anregungsarten](#ref-anregungsarten)).
 
 > [!ACHTUNG] Vorsicht
 > UV-Strahlung kann Bindungen zerstören <span class="zeit">[Aufn. 1:04]</span>. Der Dozent erklärte das so: Wenn man ein Elektron aus einer Bindung herausholt, ist die Bindung gebrochen. In der DNA führt das zu Schäden. Ein Sonnenbrand ist ein Strahlenschaden durch UV-Strahlung. Haut und Zellen „merken sich“ solche Ereignisse, und nach vielen Jahren kann daraus Hautkrebs entstehen <span class="zeit">[Aufn. 1:04]</span>. Wichtig seien Sonnenschutz und ein vorsichtiger Umgang mit der Mittagssonne <span class="zeit">[Aufn. 1:05]</span>. Noch energiereichere Strahlung sei noch schädlicher <span class="zeit">[Aufn. 1:05]</span>. Das Transkript nennt sie nicht eindeutig, gemeint ist wohl Röntgenstrahlung.
@@ -719,7 +721,9 @@ Mit einem Spektroskop kann man die einzelnen Linien auseinanderhalten und so die
 
 Mit der optischen Spektroskopie kann man auch ermitteln, welche Elemente in der Atmosphäre eines fernen Planeten oder in der Sonne vorkommen <span class="zeit">[Aufn. 1:14]</span>. Man muss nicht hinfliegen und eine Probe nehmen: Das Licht trägt die Information über die Zusammensetzung zu uns.
 
-Meine Mitschrift enthält dazu den Arbeitsvermerk „Spektroskopische Analyse ausarbeiten“. Das ist ein Auftrag an mich selbst und keine Aussage Prof. Scharffs. Der grüne Kasten unten arbeitet ihn aus.
+Meine Mitschrift enthält dazu den Arbeitsvermerk „Spektroskopische Analyse ausarbeiten“. Das ist ein Auftrag an mich selbst und keine Aussage Prof. Scharffs. Der grüne Kasten „[Spektroskopische Analyse](#ref-spektroskopische-analyse)“ arbeitet ihn aus.
+
+<a id="ref-spektroskopische-analyse"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Spektroskopische Analyse.** Mit Spektren kann man erkennen, *was* in einer Probe ist, und messen, *wie viel* davon vorhanden ist.
@@ -818,7 +822,9 @@ Abbildung 5.1: Tafel zum Welle-Teilchen-Dualismus (das Foto wurde hochkant aufge
 > $$
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
-> <a id="sec-impuls-photon"></a> **Impuls des Photons.** Die Herleitung [(5.1)](#gl-d1) bis [(5.3)](#gl-d3) benutzt $E=mc^2$ für ein Photon, obwohl das Photon keine Ruhemasse hat, und der Schritt von $c$ zu $v$ in [(5.4)](#gl-debroglie) ist kein Beweis, sondern eine Verallgemeinerung. Sauber geht es so: Für Licht gilt $E=pc$ (Kapitel [2](#chap-strahlung)). Mit $E=h\nu=hc/\lambda$ folgt $p=h/\lambda$. Das ist dasselbe wie Gleichung [(5.3)](#gl-d3), wenn man $p=mc$ mit der „Masse“ $m=E/c^2$ setzt. Die Vorlesung schreibt also den Impuls $p=h/\lambda$ des Photons. De Broglie hat 1924 vorgeschlagen, dass dieselbe Beziehung für Teilchen mit Masse gilt . Das wurde später durch Beugungsversuche mit Elektronen bestätigt. Für schnelle Teilchen gilt $\lambda=h/p$ mit dem relativistischen Impuls $p=\gamma m_0 v$. Bei den Elektronen in den Beispielen unten ist der Unterschied zu $h/(m_0v)$ kleiner als $0{,}1\,\%$ (bei $100\,\mathrm V$) und beim Elektron im Atom noch geringer.
+> <a id="sec-impuls-photon"></a> **Impuls des Photons.** Die Herleitung [(5.1)](#gl-d1) bis [(5.3)](#gl-d3) benutzt $E=mc^2$ für ein Photon, obwohl das Photon keine Ruhemasse hat, und der Schritt von $c$ zu $v$ in [(5.4)](#gl-debroglie) ist kein Beweis, sondern eine Verallgemeinerung. Sauber geht es so: Für Licht gilt $E=pc$ (Kapitel [2](#chap-strahlung)). Mit $E=h\nu=hc/\lambda$ folgt $p=h/\lambda$. Das ist dasselbe wie Gleichung [(5.3)](#gl-d3), wenn man $p=mc$ mit der „Masse“ $m=E/c^2$ setzt. Die Vorlesung schreibt also den Impuls $p=h/\lambda$ des Photons. De Broglie hat 1924 vorgeschlagen, dass dieselbe Beziehung für Teilchen mit Masse gilt . Das wurde später durch Beugungsversuche mit Elektronen bestätigt. Für schnelle Teilchen gilt $\lambda=h/p$ mit dem relativistischen Impuls $p=\gamma m_0 v$. Bei den Elektronen in den Beispielen von [Abschnitt 5.3](#ref-beispiele-debroglie) ist der Unterschied zu $h/(m_0v)$ kleiner als $0{,}1\,\%$ (bei $100\,\mathrm V$) und beim Elektron im Atom noch geringer.
+
+<a id="ref-beispiele-debroglie"></a>
 
 ### 5.3 Beispiele
 
@@ -859,7 +865,7 @@ Abbildung 5.2: Bohrs Bedingung $2\pi r_n=n\lambda$ als Ganzzahligkeitsbedingung 
 ### 5.4 Ausblick: Unschärferelation und Determinismus
 
 > [!WICHTIG] Besonders wichtig
-> **Heisenbergsche Unschärferelation.** Ihre Bedeutung für unser Weltbild soll man kennen. Die Behandlung kommt in der nächsten Stunde (Ergänzung unten).
+> **Heisenbergsche Unschärferelation.** Ihre Bedeutung für unser Weltbild soll man kennen. Die Behandlung kommt in der nächsten Stunde (siehe die [Ergänzung „Was kommt“](#ref-unschaerfe-ergaenzung)).
 >
 > **Herkunft der Hervorhebung:** Dozent: ausdrückliche Aussage in der Aufnahme, <span class="zeit">[Aufn. 1:09]</span>: Es gehöre „zur Allgemeinbildung“, zu wissen, welche Bedeutung die Heisenbergsche Unschärferelation hat. Nicht an der Tafel, nicht in meiner Mitschrift. Der Dozent hat sie noch nicht eingeführt.
 
@@ -871,6 +877,8 @@ Was wäre, wenn wir zu einem Zeitpunkt von allen Teilchen des Universums Ort und
 > Die Vorlesung hat die Unschärferelation *nicht* behandelt. Sie wurde nur angekündigt. Das gilt auch für die Schrödinger-Gleichung. Die automatisch erzeugte Zusammenfassung stellt es so dar, als sei beides schon besprochen worden. Das stimmt nicht.
 >
 > Ob aus der Quantenmechanik Willensfreiheit folgt, ist eine philosophische Frage, die hier offen bleibt. Das Skript bewertet diese Aussage nicht. Mehrere Deutungen der Quantenmechanik sind deterministisch.
+
+<a id="ref-unschaerfe-ergaenzung"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Was kommt.** Die Heisenbergsche Unschärferelation lautet

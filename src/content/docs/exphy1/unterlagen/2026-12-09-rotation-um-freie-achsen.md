@@ -609,6 +609,9 @@ Der Abschnitt 5.4.3 der Vorlesung ist kurz. Die Tafel nennt ihn „Freie Achsen�
 > [!MERKE] Merke
 > Man nennt die Hauptträgheitsachsen $a$, $b$, $c$ eines Körpers *freie Achsen*, weil sie auch ohne Lagerung im Fall der Abwesenheit eines äußeren Drehmoments raumfest sind <span class="zeit">[Aufn. 0:44]</span>.
 
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> **Genauer gesagt.** Die Folie nennt nur die eine Bedingung, das fehlende äußere Drehmoment. Sie genügt nicht allein. Ohne äußeres Drehmoment ist zwar der Drehimpuls $\boldsymbol{L}$ konstant, aber eine Hauptträgheitsachse bleibt nur dann raumfest, wenn der Körper tatsächlich um genau diese Achse rotiert, wenn also $\boldsymbol{\omega}$ parallel zu ihr liegt. Rotiert der Körper um eine andere Richtung, dann sind $\boldsymbol{L}$ und $\boldsymbol{\omega}$ nicht parallel, und die Hauptachsen wandern im Raum (Nutation, siehe [Kapitel 7](#chap-kreisel)).
+
 Dreht man den Körper um eine solche Achse, so ist das eine „stabile Drehung“, und es „fällt kaum etwas ab“ <span class="zeit">[Aufn. 0:44]</span>. Das zeichnet die Hauptträgheitsachsen aus. Der Grund ist einfach: Dreht der Körper um eine Hauptachse, dann stehen im Hauptachsensystem zwei der drei Komponenten von $\boldsymbol{\omega}$ auf null, und $\boldsymbol{L}=\mathbf{I}\boldsymbol{\omega}$ ist parallel zu $\boldsymbol{\omega}$. Es gibt keine Nebendiagonalkopplung, die den Drehimpuls aus der Achse herauszieht.
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
@@ -756,10 +759,12 @@ $$
 \boxed{\;\boldsymbol{M}=\mathbf{I}\,\dot{\boldsymbol{\omega}}+\boldsymbol{\omega}\times\boldsymbol{L}\;}
 $$
 
-Auf den Beweis ging Prof. Kröger nicht ein <span class="zeit">[Aufn. 0:55]</span>. Die Folie verweist auf ein Lehrbuch der Mechanik (F. Scheck, *Mechanics*, Springer 1999). Alle Größen sind dabei Komponenten im körperfesten System. Mit dieser Form wird gerechnet <span class="zeit">[Aufn. 0:55]</span>. Nach der Mitschrift ist das Drehmoment $\boldsymbol{M}$ meist im Laborsystem gegeben. Für die Komponentengleichungen unten braucht man $M_a$, $M_b$, $M_c$ aber im Körpersystem, man muss es also dorthin umrechnen.
+Auf den Beweis ging Prof. Kröger nicht ein <span class="zeit">[Aufn. 0:55]</span>. Die Folie verweist auf ein Lehrbuch der Mechanik (F. Scheck, *Mechanics*, Springer 1999). Alle Größen sind dabei Komponenten im körperfesten System. Mit dieser Form wird gerechnet <span class="zeit">[Aufn. 0:55]</span>. Nach der Mitschrift ist das Drehmoment $\boldsymbol{M}$ meist im Laborsystem gegeben. Für die Komponentengleichungen in [Abschnitt 6.4](#ref-euler-komponenten) braucht man $M_a$, $M_b$, $M_c$ aber im Körpersystem, man muss es also dorthin umrechnen.
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Warum das im Körpersystem stimmt.** Im Hauptachsensystem ist $\boldsymbol{L}=\mathbf{I}\boldsymbol{\omega}$ mit konstanter Matrix $\mathbf{I}$. Dann ist $(\mathrm{d}\boldsymbol{L}/\mathrm{d}t)_K=\mathbf{I}\,\dot{\boldsymbol{\omega}}$. Zudem ist $\dot{\boldsymbol{\omega}}$ in beiden Systemen gleich, denn $\boldsymbol{\omega}\times\boldsymbol{\omega}=\boldsymbol{0}$. Setzt man das in die vektorielle Form ein, entsteht die Gleichung der Folie 66. Das ist der Grund, warum man im Körpersystem rechnet: Der Tensor ist dort konstant.
+
+<a id="ref-euler-komponenten"></a>
 
 ### 6.4 Die Gleichungen in Komponenten
 
@@ -865,7 +870,9 @@ Abbildung 7.2: Folie 69: Die Spitze von $\boldsymbol{L}$ liegt auf der Schnittku
 Dafür gibt es nur bestimmte Lösungen. Prof. Kröger schaute sie sich anschließend an <span class="zeit">[Aufn. 1:09]</span>.
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
-> Beim symmetrischen Kreisel besteht die Schnittkurve aus zwei Kreisen um die $c$-Achse, einem für positives und einem für negatives $L_c$. Das passt zur Lösung weiter unten: $L_c=I_c\omega_c$ ist konstant, und $L_a^{2}+L_b^{2}=I_a^{2}A^{2}$ ist ebenfalls konstant.
+> Beim symmetrischen Kreisel besteht die Schnittkurve aus zwei Kreisen um die $c$-Achse, einem für positives und einem für negatives $L_c$. Das passt zur Lösung in [Abschnitt 7.3](#ref-euler-loesung): $L_c=I_c\omega_c$ ist konstant, und $L_a^{2}+L_b^{2}=I_a^{2}A^{2}$ ist ebenfalls konstant.
+
+<a id="ref-euler-loesung"></a>
 
 ### 7.3 Lösung der Eulerschen Gleichungen
 
@@ -1395,7 +1402,7 @@ Eigene Übungen, sie sagen nichts darüber, was geprüft wird. Beachte den Hinwe
 >
 > 2.  Beschreibe die Nutation mit den drei Kegeln. Wann gibt es keine?
 >
-> **Muster:** (1) Siehe oben. Mit $M=0$, $I_a=I_b$ bleibt $\omega_c$ konstant und $\omega_a$, $\omega_b$ schwingen mit $\Omega=\frac{I_c-I_a}{I_a}\omega_c$. (2) Figurenachse auf dem Nutationskegel um $\boldsymbol{L}$, $\boldsymbol{\omega}$ auf dem Raumkegel, der Körperkegel rollt auf dem Raumkegel ab. Keine Nutation beim sphärischen Kreisel ($\Omega=0$).
+> **Muster:** (1) Siehe [Abschnitt 6.4](#ref-euler-komponenten). Mit $M=0$, $I_a=I_b$ bleibt $\omega_c$ konstant und $\omega_a$, $\omega_b$ schwingen mit $\Omega=\frac{I_c-I_a}{I_a}\omega_c$. (2) Figurenachse auf dem Nutationskegel um $\boldsymbol{L}$, $\boldsymbol{\omega}$ auf dem Raumkegel, der Körperkegel rollt auf dem Raumkegel ab. Keine Nutation beim sphärischen Kreisel ($\Omega=0$).
 
 ### 10.4 Rechenbeispiele und weitere Ergänzungen
 
@@ -1419,7 +1426,7 @@ Eigene Übungen, sie sagen nichts darüber, was geprüft wird. Beachte den Hinwe
 |:---|:---|
 | Wann gilt $\boldsymbol{L}\parallel\boldsymbol{\omega}$? | Bei Drehung um eine Hauptachse (alle Nebenelemente null) oder Kugelsymmetrie. |
 | Was zeigt das Trägheitsellipsoid? | Länge $1/\sqrt I$ in Richtung der Drehachse, damit $I$ um jede Achse. |
-| Was ist eine freie Achse? | Eine Hauptträgheitsachse, raumfest bei fehlendem Drehmoment. |
+| Was ist eine freie Achse? | Eine Hauptträgheitsachse. Sie bleibt ohne äußeres Drehmoment raumfest, wenn der Körper um sie rotiert. Drehmomentfreiheit allein genügt nicht. |
 | Kreiselarten? | asymmetrisch, prolat ($I_a<I_b=I_c$), oblat ($I_a=I_b<I_c$), sphärisch. |
 | Was vereinfacht sich beim symmetrischen, drehmomentfreien Kreisel? | $\omega_c$ konstant, $\omega_a,\omega_b$ schwingen mit $\Omega=\frac{I_c-I_a}{I_a}\omega_c$ (Nutation). |
 | Unterschied statisches und dynamisches Wuchten? | Statisch: Achse durch den Schwerpunkt. Dynamisch: zusätzlich Achse $=$ Hauptachse, kein Kippmoment. |

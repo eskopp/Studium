@@ -162,7 +162,9 @@ Meine Mitschrift enthält mehrere Vermerke, die ich als Aufgaben behandelt habe.
 | „Beispiel: $d_{z^2}$-Orbital“ und „großes Bild“ | Kapitel [8](#chap-dz2) |
 | „Nacharbeitung: Was sind Knotenflächen (vgl. inneren und ebenen Knotenflächen)“ | Kapitel [9](#chap-knoten) |
 | „Analogie: Mücke, Straßenlaterne nachts“ | Abschnitt [3.5](#sec-muecke) |
-| „Was ist ein Pleonasmus?“ | unten |
+| „Was ist ein Pleonasmus?“ | [Absatz unter dieser Tabelle](#ref-pleonasmus) |
+
+<a id="ref-pleonasmus"></a>
 
 **Was ist ein Pleonasmus?** Ein Pleonasmus ist eine Formulierung, die dasselbe doppelt sagt, zum Beispiel „weißer Schimmel“ oder „runder Kreis“. Prof. Scharff sprach das Wort ganz am Anfang aus <span class="zeit">[Aufn. 0:00]</span>.
 
@@ -311,7 +313,7 @@ Schallwellen sind **Druckwellen** <span class="zeit">[Aufn. 0:19]</span>. Man er
 > **Botanisch falsch:** Das Pulver besteht aus *Sporen*, nicht aus Samen. Die Sporen stammen vom Keulen-Bärlapp (*Lycopodium clavatum*). Mehr dazu in Kapitel [10](#chap-baerlapp).
 
 > [!UNSICHER] Noch nicht sicher
-> Der Dozent sagte, der Abstand der Abschlüsse müsse ein ganzes Vielfaches der Wellenlänge sein. Für ein Rohr, das an beiden Enden geschlossen ist, gilt genauer: Er muss ein ganzes Vielfaches der *halben* Wellenlänge sein (siehe unten). Das Transkript ist an dieser Stelle lückenhaft, ich habe nur diese Abweichung festgehalten.
+> Der Dozent sagte, der Abstand der Abschlüsse müsse ein ganzes Vielfaches der Wellenlänge sein. Für ein Rohr, das an beiden Enden geschlossen ist, gilt genauer: Er muss ein ganzes Vielfaches der *halben* Wellenlänge sein (siehe den Kasten „[Abstand der Knoten](#ref-kundt-knotenabstand)“ in diesem Abschnitt). Das Transkript ist an dieser Stelle lückenhaft, ich habe nur diese Abweichung festgehalten.
 
 <figure id="abb-tikz-kundt">
 
@@ -326,6 +328,8 @@ Abbildung 2.5: Eigene Zeichnung zum Kundtschen Rohr, nach Tafelbild und Skizze. 
 </figure>
 
 #### 2.4.2 Physik der stehenden Schallwelle
+
+<a id="ref-kundt-knotenabstand"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Zwei Arten von Knoten.** Eine Schallwelle ist eine Längswelle: Die Luftteilchen schwingen längs der Röhre. Man kann sie auf zwei Arten beschreiben, mit der *Auslenkung* $\xi$ der Luftteilchen oder mit der *Druckabweichung* $p'$. Beide sind gegeneinander um eine Viertelwellenlänge verschoben:
@@ -540,7 +544,9 @@ Abbildung 3.3: Folie: Punktwolke eines s-Orbitals. Jeder Punkt ist ein mögliche
 > [!WICHTIG] Besonders wichtig
 > **Die Punktdichte im Bild entspricht der Aufenthaltswahrscheinlichkeit.** Viele Punkte dicht beieinander bedeuten einen Bereich, in dem das Elektron mit großer Wahrscheinlichkeit ist. Die Punkte sind Möglichkeiten, wo ein einzelnes Elektron angetroffen werden könnte, und nicht viele Elektronen <span class="zeit">[Aufn. 0:49]</span>.
 >
-> **Herkunft der Hervorhebung:** Dozent: ausdrückliche Aussage in der Aufnahme, <span class="zeit">[Aufn. 1:09]</span> bis <span class="zeit">[Aufn. 1:10]</span>. Das Transkript ist an dieser Stelle verstümmelt („Blutdichte“, „Aufpreiswahrscheinlichkeit“). Sinngemäß: „Die Punktdichte entspricht der Größe der Aufenthaltswahrscheinlichkeit“, dann „ich mach hier mal so ein rotes Kreuzchen dran. Das ist auch eine ganz fundamentale Geschichte, die man wissen muss.“ Kurz danach folgt die Mückenanalogie (Abschnitt [3.5](#sec-muecke)). Dass das Kreuz zur Punktdichte gehört, ist nur eine *mögliche* Zuordnung und kein gesicherter Vorlesungsinhalt (siehe unten). Eigene Mitschrift: „Zum Nacharbeiten: bei 100 % verliert man die Kontur“. Das ist ein Arbeitsvermerk und keine Hervorhebung.
+> **Herkunft der Hervorhebung:** Dozent: ausdrückliche Aussage in der Aufnahme, <span class="zeit">[Aufn. 1:09]</span> bis <span class="zeit">[Aufn. 1:10]</span>. Das Transkript ist an dieser Stelle verstümmelt („Blutdichte“, „Aufpreiswahrscheinlichkeit“). Sinngemäß: „Die Punktdichte entspricht der Größe der Aufenthaltswahrscheinlichkeit“, dann „ich mach hier mal so ein rotes Kreuzchen dran. Das ist auch eine ganz fundamentale Geschichte, die man wissen muss.“ Kurz danach folgt die Mückenanalogie (Abschnitt [3.5](#sec-muecke)). Dass das Kreuz zur Punktdichte gehört, ist nur eine *mögliche* Zuordnung und kein gesicherter Vorlesungsinhalt (siehe den Kasten „[Zuordnung des roten Kreuzes](#ref-kreuz-zuordnung)“). Eigene Mitschrift: „Zum Nacharbeiten: bei 100 % verliert man die Kontur“. Das ist ein Arbeitsvermerk und keine Hervorhebung.
+
+<a id="ref-kreuz-zuordnung"></a>
 
 > [!UNSICHER] Noch nicht sicher
 > **Zuordnung des roten Kreuzes bei <span class="zeit">[Aufn. 1:09]</span>.** Eine mögliche Zuordnung ist, dass das Kreuz zur Aussage über die Punktdichte gehört; kurz danach folgt die Mückenanalogie <span class="zeit">[Aufn. 1:10]</span>. Diese Zuordnung ist nicht gesichert. Ich habe sie an den Tafelbildern geprüft und kann sie nicht belegen:
@@ -1116,7 +1122,9 @@ Abbildung 7.1: Die Tafel mit den Winkelfunktionen der p- und d-Orbitale. Links: 
 Zum Zeichnen eines Orbitals aus einer solchen Funktion sagte der Dozent später, er werde es „eh nie machen“ <span class="zeit">[Aufn. 1:02]</span> (das Transkript ist an dieser Stelle lückenhaft). Das Zeichnen steht in Kapitel [8](#chap-dz2).
 
 > [!ACHTUNG] Vorsicht
-> **Schreibfehler in meiner Mitschrift.** Ich habe die Tafel an zwei Stellen falsch abgeschrieben: Bei $p_z$ steht $N\cdot\cos\Phi$ statt $N\cdot\cos\Theta$, und bei $d_{xz}$ steht $\sin\Phi$ statt $\sin\Theta$. Die Tafel (Abbildung [7.1](#abb-tafel-winkel)) ist an diesen Stellen richtig. Alle Funktionen der Tafel stimmen mathematisch (siehe unten).
+> **Schreibfehler in meiner Mitschrift.** Ich habe die Tafel an zwei Stellen falsch abgeschrieben: Bei $p_z$ steht $N\cdot\cos\Phi$ statt $N\cdot\cos\Theta$, und bei $d_{xz}$ steht $\sin\Phi$ statt $\sin\Theta$. Die Tafel (Abbildung [7.1](#abb-tafel-winkel)) ist an diesen Stellen richtig. Alle Funktionen der Tafel stimmen mathematisch (siehe den Kasten „[Prüfung der Tafelfunktionen](#ref-tafelfunktionen-pruefung)“).
+
+<a id="ref-tafelfunktionen-pruefung"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Prüfung der Tafelfunktionen.** Ich habe jede Funktion der Tafel eingesetzt und gezeigt: Sie ist eine Eigenfunktion des Winkelanteils $\hat\Lambda^2$ aus Gleichung [(4.7)](#gl-lambda) mit dem Eigenwert $l(l+1)$, nämlich $2$ für die p-Funktionen und $6$ für die d-Funktionen. Sie sind also tatsächlich Lösungen der Winkelgleichung [(5.3)](#gl-winkel-gl).
@@ -1345,7 +1353,7 @@ Die Tabelle der Tafel (Abbildung [8.1](#abb-tafel-dz2)), ergänzt durch die exa
 | $40^\circ$ | $0{,}5868$ | $3{,}802$ | $3{,}8$ |  |
 | $50^\circ$ | $0{,}4132$ | $1{,}198$ | $1{,}2$ |  |
 | $54^\circ$ | $0{,}3455$ | $0{,}182$ | $0$ | nicht null, nur nahe null |
-| $54{,}74^\circ$ | $0{,}3333$ | $0{,}000$ | fehlt | Nullstelle (Abschnitt unten) |
+| $54{,}74^\circ$ | $0{,}3333$ | $0{,}000$ | fehlt | Nullstelle (siehe den Kasten „[Die Nullstellen exakt](#ref-nullstellen-exakt)“) |
 | $60^\circ$ | $0{,}2500$ | $-1{,}250$ | $-1{,}25$ |  |
 | $70^\circ$ | $0{,}1170$ | $-3{,}245$ | $-3{,}25$ |  |
 | $80^\circ$ | $0{,}0302$ | $-4{,}548$ | $-4{,}5$ | Tafel abgerundet, genauer $-4{,}55$ |
@@ -1358,6 +1366,8 @@ Das Ergebnis der Nachrechnung:
 - Bei $54^\circ$ steht an der Tafel genau $0$. Der Dozent sagt dazu: „Da wäre das nämlich 0“ <span class="zeit">[Aufn. 0:56]</span>. Das stimmt nur gerundet, denn der Funktionswert ist $0{,}182$. Die echte Nullstelle liegt bei $54{,}7356^\circ$.
 
 - In meiner Mitschrift steht bei $90^\circ$ der Wert $-5{,}5$ statt $-5$. Das ist ein Schreibfehler von mir, die Tafel hat $-5$.
+
+<a id="ref-nullstellen-exakt"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Die Nullstellen exakt.** $f(\theta)=0$ bedeutet $3\cos^2\theta=1$, also $\cos\theta=\pm\dfrac1{\sqrt3}$. Im Bereich $0^\circ\le\theta\le180^\circ$ gibt es zwei Lösungen:
@@ -1466,7 +1476,7 @@ Abbildung 9.1: Das Tafelbild der beiden Knotenformeln um 10:31 Uhr (<span class=
 >
 > - Die Zahl der **radialen**, kugelförmigen Knotenflächen ist $n-l-1$. Die Formel $n-1$ der Tafel gilt für die radialen Knoten *nur bei s-Orbitalen* ($l=0$).
 >
-> - Die Zahl der **Winkelknoten** ist $l$ (für die reellen Orbitale, siehe unten). Sie sind aber *nicht immer eben*: Das $d_{z^2}$-Orbital hat zwei *Kegelflächen* bei $54{,}7356^\circ$ und $125{,}2644^\circ$ (Abschnitt [8.1](#sec-dz2)).
+> - Die Zahl der **Winkelknoten** ist $l$ (für die reellen Orbitale, siehe [Abschnitt 9.3](#sec-knotenzahl)). Sie sind aber *nicht immer eben*: Das $d_{z^2}$-Orbital hat zwei *Kegelflächen* bei $54{,}7356^\circ$ und $125{,}2644^\circ$ (Abschnitt [8.1](#sec-dz2)).
 >
 > - Die Zahl $n-1$ ist die **Gesamtzahl** der Knotenflächen und nicht die der inneren.
 >
@@ -2231,7 +2241,7 @@ Eigene Übungen. Sie sagen nichts darüber, was geprüft wird. A1 übt die vom D
 **Winkelfunktionen**
 
 > [!VERTIEFUNG] Freiwillige Vertiefung: Tafel der Winkelfunktionen
-> Die Tabelle der Winkelfunktionen mit Maßstabsfaktor $N$ und die Nachprüfung stehen weiter oben (Kapitel „Die Formen der Atomorbitale“). Sie ist laut Dozent nicht zu lernen.
+> Die Tabelle der Winkelfunktionen mit Maßstabsfaktor $N$ und die Nachprüfung stehen in [Kapitel 7](#chap-formen) („Die Formen der Atomorbitale“). Sie ist laut Dozent nicht zu lernen.
 
 **Vom Winkelanteil zur Orbitalgestalt am Beispiel $3d_{z^2}$**
 

@@ -1002,6 +1002,8 @@ Schraubenförmiges Molekül aus sieben Kohlenstoffringen.
 Onsager-Casimir-Relationen  
 Symmetriebeziehungen der Transportkoeffizienten bei Umkehr eines Magnetfelds. Sie schränken Messungen im linearen Transportbereich ein, zum Beispiel den Magnetwiderstand in Zwei-Kontakt-Anordnungen. Ein pauschales Verbot von CISS folgt daraus nicht.
 
+<a id="ref-quellen"></a>
+
 ### 8.4 Quellenverzeichnis
 
 #### 8.4.1 Material aus dem Vortrag
@@ -1069,7 +1071,7 @@ Titel, Zeitschrift, Band, Seiten und DOI habe ich am 10. Dezember 2026 bei Cros
 - Onsager-Reziprozität und Magnetwiderstand in chiralen Systemen: <https://arxiv.org/abs/1912.09085> und <https://arxiv.org/pdf/2106.08586>
 
 > [!UNSICHER] Noch nicht sicher
-> **Grenzen der Überprüfung.** Ich habe die Literaturangaben bei Crossref geprüft. Titel, Jahr und DOI stimmen mit den Folien überein. Die Aussagen zu Helizität und Chiralität, zum Wu-Experiment, zu den Onsager-Casimir-Relationen und zur atomaren Einheit habe ich anhand der oben genannten Übersichten, Zusammenfassungen und Webseiten geprüft. Die Originalarbeiten und Lehrbücher habe ich nicht vollständig gelesen. Die Messwerte, die Zahlen zu $\alpha$ und das Modell der Gruppe stammen allein von den Folien und aus der Aufnahme und sind nicht gegen eine Veröffentlichung der Gruppe geprüft. Vor dem Zitieren in einer Arbeit sind die Aussagen in den Originalen nachzuschlagen.
+> **Grenzen der Überprüfung.** Ich habe die Literaturangaben bei Crossref geprüft. Titel, Jahr und DOI stimmen mit den Folien überein. Die Aussagen zu Helizität und Chiralität, zum Wu-Experiment, zu den Onsager-Casimir-Relationen und zur atomaren Einheit habe ich anhand der im [Quellenverzeichnis](#ref-quellen) genannten Übersichten, Zusammenfassungen und Webseiten geprüft. Die Originalarbeiten und Lehrbücher habe ich nicht vollständig gelesen. Die Messwerte, die Zahlen zu $\alpha$ und das Modell der Gruppe stammen allein von den Folien und aus der Aufnahme und sind nicht gegen eine Veröffentlichung der Gruppe geprüft. Vor dem Zitieren in einer Arbeit sind die Aussagen in den Originalen nachzuschlagen.
 
 ### 8.5 Offene Fragen
 
