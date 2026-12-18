@@ -15,7 +15,7 @@ const { datum, modul, semester, art, vortragende, dokumente, artikel = [] } = As
 const reihenfolge = ['skript', 'lernskript', 'lernzettel'] as const;
 ---
 
-<div class="not-prose">
+<div class="not-prose" style="font-family: var(--font-ui)">
   <dl class="mb-6 flex flex-wrap gap-x-6 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400">
     <div><dt class="inline font-medium">{art}: </dt><dd class="inline">{datum}</dd></div>
     {vortragende && <div><dt class="inline font-medium">Gehalten von: </dt><dd class="inline">{vortragende}</dd></div>}
