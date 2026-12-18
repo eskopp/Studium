@@ -21,7 +21,3 @@ dist/
 .astro/
 node_modules/
 
-# Erzeugte Seiten und PDFs der Vorlesungsunterlagen (scripts/skripte.mjs)
-src/content/docs/*/unterlagen/
-public/skripte/
-.cache/
