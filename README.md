@@ -15,9 +15,9 @@ Das Grundpraktikum liegt separat in `Grundpraktikum-der-Physik-1`.
 
 ## Vorlesungsunterlagen
 
-Zu jeder Vorlesung und jedem Vortrag gibt es drei Seiten, die direkt im Browser gelesen werden: Langfassung, Lernskript und Lernzettel. Sie liegen als Markdown in `src/content/docs/<modul>/unterlagen/<datum>-<thema>/` (eine `index.md` für die Stunde und `langfassung.md`, `lernskript.md`, `lernzettel.md`), die Fotos und Zeichnungen in `public/abbildungen/<modul>/<datum>-<thema>/`. Die Seiten sind von Hand gepflegte Inhalte wie alle anderen Artikel. Das Repository `eskopp/Skripte` mit den druckbaren LaTeX-Fassungen ist unabhängig davon, es gibt keine Verbindung beim Bauen.
+Zu jeder Vorlesung und jedem Vortrag gibt es genau eine Seite, die vollständige Langfassung, direkt im Browser lesbar. Sie liegt als Markdown unter `src/content/docs/<modul>/unterlagen/<datum>-<thema>.md` (Titel, Beschreibung und `datum:` im Frontmatter, danach die Metadaten, Kapitel und am Ende das Kapitel mit den weiteren Übungen, Selbsttests, Wissensfragen und Rechenbeispielen). Die Fotos und Zeichnungen liegen in `public/abbildungen/<modul>/<datum>-<thema>/`. Lernskripte und Lernzettel gibt es auf der Website nicht, ihre eigenen Inhalte stehen im letzten Kapitel der Langfassung. Das Repository `eskopp/Skripte` pflegt alle drei Varianten als LaTeX und PDF und ist unabhängig von dieser Seite, es gibt keine Verbindung beim Bauen.
 
-Zeitstempel der Aufnahme stehen als `<span class="zeit">[Aufn. 0:19]</span>`, Hervorhebungen als Kästen (`> [!WICHTIG]`, `> [!MERKE]`, `> [!UNSICHER]`, `> [!ERGAENZUNG]`, `> [!ACHTUNG]`, `> [!SELBSTTEST]`, `> [!VERTIEFUNG]`). Abbildungen sind `<figure>` mit `<img>` und `<figcaption>`. Die Fotos von Folien und Tafeln gehören dem Dozenten, die Seiten stellen sie nur zum Nacharbeiten bereit.
+Zeitstempel der Aufnahme stehen als `<span class="zeit">[Aufn. 0:19]</span>`, Hervorhebungen als Kästen (`> [!WICHTIG]`, `> [!MERKE]`, `> [!UNSICHER]`, `> [!ERGAENZUNG]`, `> [!ACHTUNG]`, `> [!SELBSTTEST]`, `> [!VERTIEFUNG]`). Abbildungen sind `<figure>` mit `<img>` und `<figcaption>`. Die Fotos von Folien und Tafeln gehören dem Dozenten, die Seiten stellen sie nur zum Nacharbeiten bereit. Die alten Adressen der Lernskripte, Lernzettel und PDFs leiten in `redirects.json` auf die Langfassung um.
 
 ## Lokal bauen
 

@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 27.11.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
+title: "Vorlesung 27.11.2026: Bohrsches Atommodell, Strahlung, Spektroskopie und Welle-Teilchen-Dualismus"
+description: "Das Bohrsche Atommodell mit Bahnradius, Geschwindigkeit und Energie des Elektrons, elektromagnetische Strahlung, Anregung von Molekülen, Linienspektren und der Welle-Teilchen-Dualismus."
 weight: 1
+datum: 2026-11-27
 ---
 
 - **Thema:** Bohrsches Atommodell, Strahlung, Spektroskopie und Welle-Teilchen-Dualismus
@@ -11,6 +12,12 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+Zu dieser Stunde gibt es auch einen Artikel auf dieser Seite: [Vorlesung 27.11.2026: Atombau und Spektroskopie](/grundchem/atombau/).
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1120,3 +1127,104 @@ Zahlenwerte aus Lehrbüchern (Lage der Alkalilinien, Flammenfarben, Bindungsener
 - Hat der Dozent bei der Überlichtgeschwindigkeit in Materie den Tscherenkow-Effekt genannt (<span class="zeit">[Aufn. 0:35]</span>)?
 
 - Welche Folien oder Tafelbilder gab es zur Raman-Spektroskopie und zu $\mathrm{C_{60}}$? Dazu gibt es keine Fotos.
+
+<a id="chap-weitere-uebungen"></a>
+
+## 9 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 9.1 Übungsaufgaben
+
+Eigene Übungen, sie sagen nichts darüber, was geprüft wird.
+
+1.  Berechne $r$, $v$ und $E$ des Elektrons auf der Bahn $n=5$ aus den Werten für $n=1$.
+
+2.  Berechne die erste Linie der Lyman-Serie (Wellenlänge in nm, Energie in $\mathrm{kJ\,mol^{-1}}$) und gib den Bereich an.
+
+3.  Welche Ionisierungsenergie hat ein Wasserstoffatom im Zustand $n=2$ (in eV und in $\mathrm{kJ\,mol^{-1}}$)? Welche Wellenlänge darf das Licht dafür höchstens haben?
+
+4.  Eine Anregung braucht $40\,\mathrm{kJ\,mol^{-1}}$. Welche Wellenlänge, welcher Bereich, welche Anregungsart?
+
+5.  Berechne die de-Broglie-Wellenlänge eines Elektrons und eines Protons mit je $1\cdot10^{6}\,\mathrm{m/s}$.
+
+6.  Zeige, dass auf die Bohrsche Bahn $n$ genau $n$ Wellenlängen des Elektrons passen.
+
+### 9.2 Lösungen
+
+1.  $r_5=25\cdot0{,}0529\,\mathrm{nm}=1{,}32\,\mathrm{nm}$, $v_5=2188/5\,\mathrm{km/s}=438\,\mathrm{km/s}$, $E_5=-13{,}61\,\mathrm{eV}/25=-0{,}544\,\mathrm{eV}$.
+
+2.  $\tilde\nu=R_\mathrm H(1-\frac14)=82\,258\,\mathrm{cm^{-1}}$, $\lambda=121{,}6\,\mathrm{nm}$, $E=119\,627/121{,}6\,\mathrm{kJ\,mol^{-1}}=984\,\mathrm{kJ\,mol^{-1}}$, ultraviolett.
+
+3.  $I=-E_2=13{,}61\,\mathrm{eV}/4=3{,}40\,\mathrm{eV}=328\,\mathrm{kJ\,mol^{-1}}$. Das Photon braucht mindestens $328\,\mathrm{kJ\,mol^{-1}}$, also darf die Wellenlänge höchstens $119\,627/328\,\mathrm{nm}=365\,\mathrm{nm}$ betragen (Seriengrenze der Balmer-Serie, nahes UV).
+
+4.  $\lambda=119\,627/40\,\mathrm{nm}=2991\,\mathrm{nm}\approx3\,\mu\mathrm m$: Infrarot, vermutlich eine Molekülschwingung.
+
+5.  Elektron: $\lambda=h/(mv)=6{,}626\cdot10^{-34}/(9{,}109\cdot10^{-31}\cdot10^6)\,\mathrm m=0{,}727\,\mathrm{nm}$. Proton: $6{,}626\cdot10^{-34}/(1{,}673\cdot10^{-27}\cdot10^6)\,\mathrm m=3{,}96\cdot10^{-13}\,\mathrm m$, etwa $1836$-mal kleiner.
+
+6.  Aus $m\,v\,r_n=nh/2\pi$ folgt $\lambda=h/(mv)=2\pi r_n/n$, also $n\lambda=2\pi r_n$.
+
+### 9.3 Selbsttests mit Musterantworten
+
+**Radius, Geschwindigkeit, Energie**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Welches Postulat braucht das Bohrsche Modell, und warum? Wie hängen $r_n$, $v_n$, $E_n$ von $n$ ab?
+>
+> 2.  Warum rücken die Energieniveaus zusammen, obwohl die Bahnen auseinanderrücken? Was bedeutet $E=0$?
+>
+> **Muster:** (1) Auf erlaubten Bahnen strahlt das Elektron nicht, sonst stürzte es nach der klassischen Elektrodynamik in den Kern. $r_n\propto n^2$, $v_n\propto1/n$, $E_n\propto-1/n^2$. (2) $E_n\propto-1/n^2$, der Abstand benachbarter Niveaus fällt wie $1/n^2-1/(n+1)^2$, während $r$ mit $n^2$ wächst. $E=0$ ist die Seriengrenze, das Elektron ist vom Atom getrennt.
+
+**Strahlung und Lichtquanten**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Schreibe $c=\lambda\nu$, $E=h\nu$ und $E=mc^2$ mit Größen und Einheiten auf.
+>
+> 2.  Wie rechnet man die Energie von Licht der Wellenlänge $\lambda$ aus?
+>
+> **Muster:** (1) $c$ in m/s, $\lambda$ in m, $\nu$ in Hz; $h=6{,}626\cdot10^{-34}\,\mathrm{J\,s}$, $E$ in J; $m$ in kg. (2) $\nu=c/\lambda$, dann $E=h\nu=hc/\lambda$.
+
+**Anregungsarten von Molekülen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Woher kommen die Linien des Wasserstoffspektrums, und was haben die Linien einer Serie gemeinsam?
+>
+> 2.  Ordne die vier Anregungsarten nach der Energie und nenne den Strahlungsbereich.
+>
+> **Muster:** (1) Elektron fällt von höherer auf tiefere Bahn, die Energiedifferenz wird als Licht abgegeben. Eine Serie hat dieselbe untere Bahn. (2) Typischerweise Translation $<$ Rotation (Mikrowellen) $<$ Schwingung (Infrarot) $<$ elektronische Anregung (UV, sichtbar).
+
+**Welle-Teilchen-Dualismus**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was besagt der Dualismus, und welche Gleichung gehört dazu? Wann darf man $p=mv$ setzen?
+>
+> 2.  Wie deutet der Dualismus die Bohrsche Bedingung?
+>
+> **Muster:** (1) Jedes bewegte Objekt ist als Welle beschreibbar, $\lambda=h/p$; $p=mv$ nur für $v\ll c$. (2) Auf die Bahn $n$ passen genau $n$ Wellenlängen ($n\lambda=2\pi r_n$), die Welle läuft in sich selbst zurück.
+
+### 9.4 Rechenbeispiele und weitere Ergänzungen
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Erste Linie der Balmer-Serie
+> $\tilde\nu=R_\mathrm H(\tfrac14-\tfrac19)=15\,233\,\mathrm{cm^{-1}}$, also $\lambda=1/\tilde\nu=656{,}5\,\mathrm{nm}$ (rot) und $E=119\,627/656{,}5\,\mathrm{kJ\,mol^{-1}}=182\,\mathrm{kJ\,mol^{-1}}$.
+
+### 9.5 Typische Fehler und Wissensfragen
+
+> [!ACHTUNG] Typische Fehler
+> - Das Bohrsche Modell gilt *nicht* für Mehrelektronenatome und ist kein Beweis der Quantenmechanik.
+>
+> - Bahnen rücken mit $n^2$ auseinander, Energien rücken mit $1/n^2$ zusammen. Die Ionisierungsenergie ist positiv, $E_1$ negativ.
+>
+> - $p=mv$ nur für $v\ll c$. $E=hc/\lambda$ braucht $\lambda$ in Metern.
+>
+> - Zentrifugalkraft ist die Scheinkraft, im Modell wirkt die Zentripetalkraft.
+
+| Frage | Antwort |
+|:---|:---|
+| Welches Postulat braucht Bohr? | Auf erlaubten Bahnen strahlt das Elektron nicht. |
+| Wie hängen $r_n$, $v_n$, $E_n$ von $n$ ab? | $n^2$, $1/n$, $-1/n^2$. |
+| Was ist eine Serie? | Übergänge auf dieselbe untere Bahn (Lyman 1, Balmer 2, Paschen 3). |
+| Energie von Licht der Wellenlänge $\lambda$? | $\nu=c/\lambda$, $E=h\nu=hc/\lambda$. |
+| Welche Anregung gehört zu Infrarot? | Schwingung (Rotation: Mikrowellen, elektronisch: UV und sichtbar). |
+| Was besagt der Dualismus? | Bewegtes Objekt ist als Welle beschreibbar, $\lambda=h/p$. |
