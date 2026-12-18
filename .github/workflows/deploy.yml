@@ -5,9 +5,6 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
-  # Neue Vorlesungsunterlagen kommen aus eskopp/Skripte, ohne dass hier etwas gepusht wird.
-  schedule:
-    - cron: '17 4 * * *'
 
 permissions:
   contents: read
@@ -21,41 +18,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Skripte-Repository holen
-        uses: actions/checkout@v7
-        with:
-          repository: eskopp/Skripte
-          path: skripte
-      - name: Hauptdateien der Dokumente suchen
-        id: documents
-        working-directory: skripte
-        run: |
-          set -euo pipefail
-          {
-            echo "files<<EOF"
-            grep -rl --include='skript.tex' --include='lernskript.tex' --include='lernzettel.tex' '^\\documentclass' . | sed 's|^\./||' | sort
-            echo "EOF"
-          } >> "$GITHUB_OUTPUT"
-      # Dieselbe Action und derselbe Stand wie im Build-Workflow von eskopp/Skripte. Schlägt ein Dokument fehl,
-      # bricht der Aufbau ab und die bisherige Seite bleibt unverändert online.
-      - name: PDFs bauen
-        timeout-minutes: 20
-        uses: xu-cheng/latex-action@6549dc21effb2730855a1281407ecfcececc6c1b # v4.1.0
-        with:
-          root_file: ${{ steps.documents.outputs.files }}
-          work_in_root_file_dir: true
-          working_directory: skripte
-          texlive_version: latest
-      - name: pdfinfo installieren
-        run: sudo apt-get install --yes --no-install-recommends poppler-utils
       - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
       - run: npm ci
       - run: npm run build
-        env:
-          SKRIPTE_DIR: ${{ github.workspace }}/skripte
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
