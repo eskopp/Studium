@@ -6,11 +6,12 @@ Das Grundpraktikum liegt separat in `Grundpraktikum-der-Physik-1`.
 
 ## Aufbau
 
-- `src/content/docs/`: die Artikel, ein Ordner je Bereich und Modul, Startseite in `src/content/docs/index.mdx`. Ein Modul hat Reiter aus den Ordnern `skript/`, `uebung/`, `hausaufgaben/` und `praktikum/`, es gibt nur die mit Inhalt
+- `src/content/docs/`: die Artikel, ein Ordner je Bereich und Modul, Startseite in `src/content/docs/index.mdx`. Artikel haben die kurze URL `/<modul>/<artikel>/`. Ein Modul hat Abschnitte aus den Ordnern `skript/`, `uebung/`, `hausaufgaben/` und `praktikum/`, es gibt nur die mit Inhalt
 - `src/components/`: interaktive Widgets für einzelne Artikel (`Dichte.astro`, `Torsion.astro`) und die Karten für die Vorlesungsunterlagen (`Dokumente.astro`, `UnterlagenListe.astro`)
 - `scripts/`: `skripte.mjs` erzeugt die Seiten zu den Vorlesungsunterlagen (siehe unten), die zwei JSON-Dateien daneben ordnen die Fächer und Dokumentarten zu
 - `public/`: Dateien, die unverändert veröffentlicht werden (Favicon, Logo, `CNAME`, Bilder)
-- `astro.config.mjs`: Konfiguration des Themes (Name, Logo, Bearbeiten-Link)
+- `astro.config.mjs`: Konfiguration des Themes (Name, Logo, Bearbeiten-Link, Fußzeile), `redirects.json`: alte Adressen und ihre neuen Ziele
+- `scripts/inhalt-vergleich.mjs`: vergleicht ein gebautes `dist/` mit einem früheren Stand und meldet fehlende Inhalte
 - `.github/workflows/deploy.yml`: baut die Seite bei jedem Push auf `main` und veröffentlicht sie auf GitHub Pages
 
 ## Vorlesungsunterlagen aus eskopp/Skripte
