@@ -86,7 +86,9 @@ Abbildung 1.1: Folie „Schwefel: Vorkommen“. *Eigene Aufnahme in der Vorlesun
 An der Tafel steht zusätzlich: „Vorkommen: elementar, Sulfide, Sulfate“. Der Dozent nannte außerdem technische Anwendungen von Schwefel, zum Beispiel in der Pharmaindustrie für bestimmte Medikamente <span class="zeit">[Aufn. 0:40]</span>.
 
 > [!UNSICHER] Noch nicht sicher
-> In meiner Mitschrift steht zu den Mineralen „Wichtig: $\mathrm{CaSO_4}$, Pyrit, Bleiglanz“ und in Blau als Aufgabe an mich selbst „Ergänzen, warum wichtig, + Einsatz“. Ich habe dazu in der Aufnahme keine verständliche Aussage gefunden, warum diese Minerale wichtig sind. Die Anwendungen unten sind deshalb meine Ergänzung aus der Literatur und kein Vorlesungsinhalt.
+> In meiner Mitschrift steht zu den Mineralen „Wichtig: $\mathrm{CaSO_4}$, Pyrit, Bleiglanz“ und in Blau als Aufgabe an mich selbst „Ergänzen, warum wichtig, + Einsatz“. Ich habe dazu in der Aufnahme keine verständliche Aussage gefunden, warum diese Minerale wichtig sind. Die Anwendungen im Kasten „[Wofür die Minerale gebraucht werden](#ref-minerale)“ sind deshalb meine Ergänzung aus der Literatur und kein Vorlesungsinhalt.
+
+<a id="ref-minerale"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Wofür die Minerale gebraucht werden** (übliche Angaben, nicht aus der Vorlesung): Pyrit war früher ein Rohstoff für Schwefelsäure (Röstung zu $\mathrm{SO_2}$), Bleiglanz ist das wichtigste Bleierz, Zinkblende das wichtigste Zinkerz. Gips dient als Baustoff, Anhydrit ist das wasserfreie Calciumsulfat (Gips minus Kristallwasser). Auch Erdöl und Erdgas enthalten Schwefelverbindungen, die man abtrennen muss (Kapitel [5](#chap-claus)).
@@ -206,7 +208,7 @@ Abbildung 3.1: Folie zu den Modifikationen des Schwefels. *Eigene Aufnahme in de
 Alle Pfeile auf der Folie sind Gleichgewichtspfeile. Der $\alpha$-Schwefel ist bei Raumtemperatur die stabile Form <span class="zeit">[Aufn. Zusammenfassung; auf der Folie nicht ausdrücklich]</span>.
 
 > [!ACHTUNG] Vorsicht
-> Die Folie nennt keine Temperatur für den Übergang $\lambda\rightarrow\mu$. Die Zusammenfassung der Aufnahme hat dazu nichts. Ich trage hier keine ein, die Literaturwerte stehen unten in der Ergänzung.
+> Die Folie nennt keine Temperatur für den Übergang $\lambda\rightarrow\mu$. Die Zusammenfassung der Aufnahme hat dazu nichts. Ich trage hier keine ein, die Literaturwerte stehen in der [Ergänzung „Literaturwerte“](#ref-literaturwerte).
 
 ### 3.2 Was beim Erhitzen passiert
 
@@ -221,6 +223,8 @@ Man erhitzt den festen Schwefel langsam:
 4.  Bei $444\,^\circ\mathrm{C}$ siedet der Schwefel. Im Dampf liegen Moleküle verschiedener Größe im Gleichgewicht vor, von $\mathrm{S_8}$ bis $\mathrm{S_2}$.
 
 Die Beschreibung der Ringöffnung (Punkt 3) stammt aus der Zusammenfassung und der Literatur. Die Folie nennt nur die Namen „dünnflüssig“ und „hochviskos“.
+
+<a id="ref-literaturwerte"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Literaturwerte** (gerundet, nicht aus der Vorlesung): Die Umwandlungstemperatur $\alpha\rightarrow\beta$ liegt bei etwa $95{,}3\,^\circ\mathrm{C}$ (die Folie nennt $95{,}6\,^\circ\mathrm{C}$), der Schmelzpunkt des $\beta$-Schwefels bei etwa $119{,}6\,^\circ\mathrm{C}$ (Folie: $119\,^\circ\mathrm{C}$), der Siedepunkt bei etwa $444{,}6\,^\circ\mathrm{C}$ (Folie: $444\,^\circ\mathrm{C}$). Die Ringöffnung beginnt in der Schmelze bei etwa $160\,^\circ\mathrm{C}$. Die Viskosität hat bei etwa $190\,^\circ\mathrm{C}$ ein Maximum und nimmt bei weiterem Erhitzen wieder ab, weil die Ketten kürzer werden. Die Abweichungen von $0{,}3$ bis $0{,}6\,\mathrm{K}$ sind kleiner als die Genauigkeit der Folie und hier nur der Vollständigkeit halber genannt.
@@ -351,11 +355,13 @@ Oxidationszahlen (Kapitel [6](#chap-oxidationsstufen)): Schwefel geht von $\mat
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Das Chlor-Beispiel ausgeschrieben:** $\mathrm{Cl_2 + 2\,OH^- \rightarrow Cl^- + ClO^- + H_2O}$ (gilt für kalte, verdünnte Lauge; in heißer, konzentrierter Lauge entsteht Chlorat: $\mathrm{3\,Cl_2 + 6\,OH^- \rightarrow 5\,Cl^- + ClO_3^- + 3\,H_2O}$). Chlor hat links $\mathrm{0}$, rechts $\mathrm{-I}$ (Chlorid) und $\mathrm{+I}$ (Hypochlorit). Ein Element wird also gleichzeitig oxidiert und reduziert.
 
+<a id="ref-technische-ausfuehrung"></a>
+
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Technische Ausführung** (übliche Angaben, nicht aus der Vorlesung): In der ersten Stufe verbrennt man in einer Brennkammer bei hoher Temperatur nur etwa ein Drittel des $\mathrm{H_2S}$ zu $\mathrm{SO_2}$. In der zweiten Stufe reagiert das Gemisch bei deutlich niedrigerer Temperatur an einem Katalysator, üblich ist aktives Aluminiumoxid ($\mathrm{Al_2O_3}$). Wegen des Gleichgewichts schaltet man mehrere Katalysatorstufen hintereinander. Der Dozent nannte als Ziel einen energiesparenden, wirtschaftlichen Prozess.
 
 > [!UNSICHER] Noch nicht sicher
-> Der Katalysator ist im Transkript verstümmelt. Um <span class="zeit">[Aufn. 0:42]</span> sagt der Dozent sinngemäß, die zweite Stufe benötige einen Katalysator, „und der Katalysator ist ein Wasser“, und eine zweite Stimme ruft „Wasser“. Im Versuch (Abschnitt [7.1](#sec-claus-versuch)) spricht der Dozent von zusätzlichem Wasser, das „reingespült“ wird, und davon, was sich dort bildet, „wo das Wasser runtergelaufen ist“ (<span class="zeit">[Aufn. 0:49]</span> bis <span class="zeit">[Aufn. 0:51]</span>). Ich lese das so: Im Versuch ist *Wasser* der Katalysator der zweiten Stufe. Das ist eine Deutung aus einem stark gestörten Transkript und nicht gesichert. Die Folie sagt nur „Stufe 2 benötigt Katalysator“. Das Aluminiumoxid in der Ergänzung oben ist der in der Technik übliche Katalysator und keine Aussage der Vorlesung.
+> Der Katalysator ist im Transkript verstümmelt. Um <span class="zeit">[Aufn. 0:42]</span> sagt der Dozent sinngemäß, die zweite Stufe benötige einen Katalysator, „und der Katalysator ist ein Wasser“, und eine zweite Stimme ruft „Wasser“. Im Versuch (Abschnitt [7.1](#sec-claus-versuch)) spricht der Dozent von zusätzlichem Wasser, das „reingespült“ wird, und davon, was sich dort bildet, „wo das Wasser runtergelaufen ist“ (<span class="zeit">[Aufn. 0:49]</span> bis <span class="zeit">[Aufn. 0:51]</span>). Ich lese das so: Im Versuch ist *Wasser* der Katalysator der zweiten Stufe. Das ist eine Deutung aus einem stark gestörten Transkript und nicht gesichert. Die Folie sagt nur „Stufe 2 benötigt Katalysator“. Das Aluminiumoxid im Kasten „[Technische Ausführung](#ref-technische-ausfuehrung)“ ist der in der Technik übliche Katalysator und keine Aussage der Vorlesung.
 
 <a id="chap-oxidationsstufen"></a>
 
@@ -414,6 +420,8 @@ $$
 
 ### 6.4 Sulfid, Sulfit, Sulfat
 
+<a id="ref-ionen-tabelle"></a>
+
 | Ion                      | Name       | Oxidationszahl                       |
 |:-------------------------|:-----------|:-------------------------------------|
 | $\mathrm{S^{2-}}$      | Sulfid     | $\mathrm{-II}$        |
@@ -422,7 +430,7 @@ $$
 | $\mathrm{S_2O_3^{2-}}$ | Thiosulfat | Mittel $\mathrm{+II}$ |
 
 > [!UNSICHER] Noch nicht sicher
-> Die Aufnahme enthält an dieser Stelle (<span class="zeit">[Aufn. 1:00]</span> bis <span class="zeit">[Aufn. 1:05]</span>) eine Gegenüberstellung der Endungen, die ich nicht rekonstruieren kann (das Transkript enthält „nicht mit D, das wären Sulfide“). Auch „$\mathrm{A_2X_3}$“ und „5 plus 5“ aus der Aufnahme kann ich keiner Verbindung und keiner Rechnung zuordnen. Ich interpretiere sie nicht. Die Tabelle oben ist die übliche Nomenklatur aus der Literatur.
+> Die Aufnahme enthält an dieser Stelle (<span class="zeit">[Aufn. 1:00]</span> bis <span class="zeit">[Aufn. 1:05]</span>) eine Gegenüberstellung der Endungen, die ich nicht rekonstruieren kann (das Transkript enthält „nicht mit D, das wären Sulfide“). Auch „$\mathrm{A_2X_3}$“ und „5 plus 5“ aus der Aufnahme kann ich keiner Verbindung und keiner Rechnung zuordnen. Ich interpretiere sie nicht. Die [Tabelle der Ionen und Oxidationszahlen](#ref-ionen-tabelle) ist die übliche Nomenklatur aus der Literatur.
 
 > [!MERKE] Merke
 > **Eigene Empfehlung** (Namensregel, keine Regel für Oxidationszahlen; Ausnahmen gibt es, zum Beispiel Thiosulfat): Die Endungen merken: *-id* für den Anion des Elements (Sulfid), *-it* für die niedrigere Stufe mit Sauerstoff (Sulfit, $\mathrm{+IV}$), *-at* für die höhere (Sulfat, $\mathrm{+VI}$). Die Säure zum Sulfat heißt Schwefelsäure, die zum Sulfit schweflige Säure.
@@ -596,7 +604,7 @@ Alle Inhalte, die der Dozent oder meine Mitschrift hervorgehoben haben. **D**: D
 | Kräfte im Kristall | Atombindung im Ring, Dispersionskräfte zwischen den Ringen, Van-der-Waals-Kristall | **D:** Klammer an der Tafel. **M:** abgeschrieben, nicht markiert. | [2](#chap-struktur) |
 | Claus-Prozess | $\mathrm{3\,H_2S+\frac 32 O_2\rightarrow\frac 38 S_8+3\,H_2O}$, Stufe 2 mit Katalysator | **D:** <span class="zeit">[Aufn. 0:40]</span> und <span class="zeit">[Aufn. 0:48]</span> „ganz wichtige Geschichte“, „Kreuzchen“. **M:** unterstrichen, rotes Kreuz im Kreis. | [5.2](#sec-claus) |
 | Komproportionierung | mittlere Stufe aus zwei entfernten | **D:** <span class="zeit">[Aufn. 0:46]</span> „sehr wichtig“ (Zuordnung nach Transkript unsicher). **M:** ausgeschrieben, ohne Markierung. | [5.2](#sec-claus) |
-| Disproportionierung | $\mathrm{Cl_2+2OH^-\rightarrow Cl^-+ClO^-+H_2O}$ | **M:** rotes Kreuz im Kreis. **D:** <span class="zeit">[Aufn. 0:46]</span> wie oben, nicht gesichert. | [5.2](#sec-claus) |
+| Disproportionierung | $\mathrm{Cl_2+2OH^-\rightarrow Cl^-+ClO^-+H_2O}$ | **M:** rotes Kreuz im Kreis. **D:** <span class="zeit">[Aufn. 0:46]</span> wie bei der Komproportionierung (Zeile darüber), nicht gesichert. | [5.2](#sec-claus) |
 
 <a id="chap-weitere-uebungen"></a>
 

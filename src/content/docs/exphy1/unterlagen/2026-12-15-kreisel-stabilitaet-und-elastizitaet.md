@@ -88,7 +88,7 @@ Die Eulerschen Gleichungen „brauchen wir und werden wir heute brauchen“, um 
 > \mathbf{I}\,\dot{\boldsymbol{\omega}}+\boldsymbol{\omega}\times\boldsymbol{L}=\boldsymbol{M}.
 > $$
 >
-> Die linke Seite steht im körperfesten System $K$, das äußere Drehmoment $\boldsymbol{M}$ im Laborsystem $L$ (Klammern „in K“ und „in L“ an der Tafel). Die Gleichung ist deshalb noch keine Gleichung in einem einzigen System, „aber das Beste, was wir machen können“ <span class="zeit">[Aufn. 0:04]</span>. Für eine Rechnung in Komponenten muss man das Drehmoment ebenfalls ins körperfeste System umrechnen, indem man den im Laborsystem gegebenen Vektor mit der Drehmatrix des Körpers in dieses System dreht. Die Komponentengleichungen unten gelten nur, wenn alle Größen im selben System stehen.
+> Die linke Seite steht im körperfesten System $K$, das äußere Drehmoment $\boldsymbol{M}$ im Laborsystem $L$ (Klammern „in K“ und „in L“ an der Tafel). Die Gleichung ist deshalb noch keine Gleichung in einem einzigen System, „aber das Beste, was wir machen können“ <span class="zeit">[Aufn. 0:04]</span>. Für eine Rechnung in Komponenten muss man das Drehmoment ebenfalls ins körperfeste System umrechnen, indem man den im Laborsystem gegebenen Vektor mit der Drehmatrix des Körpers in dieses System dreht. Die Komponentengleichungen in [Abschnitt 4.2](#ref-euler-ausgang) gelten nur, wenn alle Größen im selben System stehen.
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > Im Hauptachsensystem lauten die Eulerschen Gleichungen in Komponenten
@@ -239,7 +239,7 @@ Der Dozent bat die Studierenden, das Rad nach der Vorlesung selbst anzuwerfen un
 
 <figure id="abb-tafelpraez">
 
-<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/tafel_praezession.jpg" alt="Tafel zur Präzession (siehe Abschnitt [3.2](#sec-herleitung)): Wegen …, , die Präzessionskreisfrequenz, der Kinderkreisel und die Bemerkung zur Gültig" style="width:98%" loading="lazy" />
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/tafel_praezession.jpg" alt="Tafel zur Präzession (siehe Abschnitt 3.2): Wegen …, , die Präzessionskreisfrequenz, der Kinderkreisel und die Bemerkung zur Gültig" style="width:98%" loading="lazy" />
 
 <figcaption>
 
@@ -351,11 +351,13 @@ $$
 \omega_P=\frac{m\,g\,r}{I\,\omega}.
 $$
 
-Dabei ist $I$ das Trägheitsmoment des Kinderkreisels um seine Figurenachse <span class="zeit">[Aufn. 0:28]</span>. Allgemein gilt $\omega_P=M/(I\omega\sin\alpha)$, für waagerechte Achse ($\alpha=90^\circ$) also $M/(I\omega)$. Die Präzessionsfrequenz hängt damit in der Näherung der langsamen Präzession *nicht* vom Neigungswinkel $\alpha$ ab. Das gilt für $\sin\alpha\neq0$: Bei senkrechter Achse ($\alpha=0$) ist $M=0$, und die Kürzung ist nicht zulässig. Die exakte Gleichung weiter unten enthält $\cos\vartheta$ und zeigt eine kleine Winkelabhängigkeit. Bei gleichem Trägheitsmoment präzessiert ein schwererer Kreisel oder einer mit größerem Hebelarm schneller, ein schnellerer Kreisel (größeres $\omega$) präzessiert langsamer.
+Dabei ist $I$ das Trägheitsmoment des Kinderkreisels um seine Figurenachse <span class="zeit">[Aufn. 0:28]</span>. Allgemein gilt $\omega_P=M/(I\omega\sin\alpha)$, für waagerechte Achse ($\alpha=90^\circ$) also $M/(I\omega)$. Die Präzessionsfrequenz hängt damit in der Näherung der langsamen Präzession *nicht* vom Neigungswinkel $\alpha$ ab. Das gilt für $\sin\alpha\neq0$: Bei senkrechter Achse ($\alpha=0$) ist $M=0$, und die Kürzung ist nicht zulässig. Die exakte Gleichung im Kasten „[Wie gut ist die Näherung?](#ref-naeherung-praezession)“ enthält $\cos\vartheta$ und zeigt eine kleine Winkelabhängigkeit. Bei gleichem Trägheitsmoment präzessiert ein schwererer Kreisel oder einer mit größerem Hebelarm schneller, ein schnellerer Kreisel (größeres $\omega$) präzessiert langsamer.
 
 ### 3.4 Gültigkeit: $\omega_P\ll\omega$
 
 Der Dozent sagte, die Rechnung gelte für Präzessionskreisfrequenzen, die *sehr viel kleiner* sind als die Kreisfrequenz der Drehung <span class="zeit">[Aufn. 0:28]</span>. Andernfalls muss man die beiden Winkelgeschwindigkeiten als *Vektoren* zur Gesamtwinkelgeschwindigkeit $\boldsymbol{\omega}_P+\boldsymbol{\omega}_F$ addieren, wobei $\omega_F$ die Winkelgeschwindigkeit des Körpers um seine Figurenachse ist. „Das kompliziert die ganze Geschichte etwas“, das behandelte er nicht <span class="zeit">[Aufn. 0:29]</span>. Als Beispiel nannte er die Scheibe im Bohrer, bei der die Präzession bei hoher Drehzahl sehr viel kleiner war <span class="zeit">[Aufn. 0:29]</span>.
+
+<a id="ref-naeherung-praezession"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Wie gut ist die Näherung?** Für einen symmetrischen Kreisel mit den Trägheitsmomenten $I_1$ (um eine Querachse durch den festen Aufhängepunkt) und $I_3$ (um die Figurenachse) gilt für die gleichförmige Präzession unter dem Winkel $\vartheta$ zur Vertikalen die exakte Gleichung
@@ -400,6 +402,8 @@ Abbildung 4.1: Folie 84: Instabile freie Achsen. Rotation um Achsen mit mittler
 </figure>
 
 Das wollen wir mit den Eulerschen Gleichungen verstehen <span class="zeit">[Aufn. 0:34]</span>.
+
+<a id="ref-euler-ausgang"></a>
 
 ### 4.2 Aufgabe und Eulersche Gleichungen für $\boldsymbol{M}=\boldsymbol{0}$
 
@@ -517,7 +521,7 @@ $$
 \omega_a=\alpha\,\exp\!\bigl(\sqrt{AC}\;\omega_b\,t\bigr).
 $$
 
-Die Störung wächst also *exponentiell*. Der Dozent schloss daraus „rasche Einstellung einer Drehung um die $a$-Achse“ (so steht es an der Tafel, Abbildung [4.4](#abb-fall2)) <span class="zeit">[Aufn. 0:47]</span>. Das gilt nur für den Anfang der Bewegung, siehe den roten Kasten weiter unten.
+Die Störung wächst also *exponentiell*. Der Dozent schloss daraus „rasche Einstellung einer Drehung um die $a$-Achse“ (so steht es an der Tafel, Abbildung [4.4](#abb-fall2)) <span class="zeit">[Aufn. 0:47]</span>. Das gilt nur für den Anfang der Bewegung, siehe den roten Kasten „[Korrektur zur Tafel](#ref-fall2-korrektur)“ am Ende von Abschnitt 4.5.
 
 <figure id="abb-fall2">
 
@@ -532,6 +536,8 @@ Abbildung 4.4: Tafel zu Fall 2: „$\omega$ nahezu gleich $b$-Achse (mittleres 
 </figure>
 
 Der Dozent sagte dazu, ein Körper, der anfangs um die Achse mittleren Trägheitsmoments gedreht wird, neige dazu, in die Achse des kleinsten Trägheitsmoments hinüberzugehen <span class="zeit">[Aufn. 0:47]</span>. Sicher ist: Die $b$-Achse ist **keine stabile Achse** <span class="zeit">[Aufn. 0:47]</span>, die kleine Störung wächst zunächst exponentiell. Das ist die Antwort auf meine Notiz „auch keine Ahnung, bitte Tafelbild einfügen“.
+
+<a id="ref-fall2-korrektur"></a>
 
 > [!ACHTUNG] Vorsicht
 > **Korrektur zur Tafel.** Die Aussage „Einstellung einer Drehung um die $a$-Achse“ gilt nur für die ersten Momente der Linearisierung. Für einen idealen Körper ohne Reibung bleiben Drehimpuls und Rotationsenergie erhalten, und die Drehung *stellt sich nicht dauerhaft auf die $a$-Achse ein*. Ich habe die Eulerschen Gleichungen mit $I_a=1$, $I_b=2$, $I_c=3$, $\omega_b=1\,\mathrm{s^{-1}}$ und $\omega_a(0)=10^{-3}\,\mathrm{s^{-1}}$ numerisch über $60\,\mathrm{s}$ integriert: Der Anteil $\omega_a^2/\omega^2$ wächst bis höchstens $0{,}75$ und fällt wieder auf $10^{-6}$ zurück. Das Vorzeichen von $\omega_b$ wechselt, der Körper schlägt periodisch um. Das ist das typische Verhalten für Anfangsbedingungen nahe der $b$-Achse, nicht das einzig mögliche: Exakt auf der $b$-Achse und ohne Störung bleibt die Drehung bestehen, und Anfangsbedingungen nahe der $a$- oder $c$-Achse geben nur kleine Schwingungen. Die Stabilität der Achsen mit kleinstem und größtem Trägheitsmoment gilt außerdem nicht nur in der Linearisierung, sondern auch für die vollständige Dynamik, denn sie folgt aus den Erhaltungsgrößen (Drehimpulskugel und Energieellipsoid).
@@ -787,7 +793,9 @@ Das Drehmoment ist also während der Bewegung keine Konstante <span class="zeit"
 
 ### 6.5 Nutation der Erdachse
 
-Die Erdachse macht neben der Präzession noch eine **Nutationsbewegung** <span class="zeit">[Aufn. 1:12]</span>. Der Dozent sagte, ihre Periode sei wesentlich kleiner, sie liege unter einem Jahr <span class="zeit">[Aufn. 1:12]</span>. Das ist eine Aussage aus der Vorlesung und keine gesicherte Tatsache, nach der Literatur passt sie nur auf kurzperiodische Anteile (siehe den Kasten unten). Der Dozent verglich es mit dem Kreisel, den er angestoßen hatte, damit er nickt <span class="zeit">[Aufn. 1:12]</span>. Die Erde ist außerdem nicht mit der Sonne allein: Weitere Planeten und der Mond sorgen für periodische Störungen, sodass die Erdachse eine Nutation hat, die der Präzessionsbewegung überlagert ist <span class="zeit">[Aufn. 1:13]</span>. Eine Formel dazu gab es nicht; die Nutation des freien symmetrischen Kreisels haben wir ausgerechnet, „das können die Erdachsen natürlich auch“ <span class="zeit">[Aufn. 1:13]</span>.
+Die Erdachse macht neben der Präzession noch eine **Nutationsbewegung** <span class="zeit">[Aufn. 1:12]</span>. Der Dozent sagte, ihre Periode sei wesentlich kleiner, sie liege unter einem Jahr <span class="zeit">[Aufn. 1:12]</span>. Das ist eine Aussage aus der Vorlesung und keine gesicherte Tatsache, nach der Literatur passt sie nur auf kurzperiodische Anteile (siehe den Kasten „[Noch nicht sicher](#ref-nutation-unsicher)“ in diesem Abschnitt). Der Dozent verglich es mit dem Kreisel, den er angestoßen hatte, damit er nickt <span class="zeit">[Aufn. 1:12]</span>. Die Erde ist außerdem nicht mit der Sonne allein: Weitere Planeten und der Mond sorgen für periodische Störungen, sodass die Erdachse eine Nutation hat, die der Präzessionsbewegung überlagert ist <span class="zeit">[Aufn. 1:13]</span>. Eine Formel dazu gab es nicht; die Nutation des freien symmetrischen Kreisels haben wir ausgerechnet, „das können die Erdachsen natürlich auch“ <span class="zeit">[Aufn. 1:13]</span>.
+
+<a id="ref-nutation-unsicher"></a>
 
 > [!UNSICHER] Noch nicht sicher
 > Das Transkript sagt „Periode färbt unter einem Jahr“, gemeint ist vermutlich „liegt unter einem Jahr“. Das passt nicht zur Literatur: Der wichtigste Anteil der Nutation der Erdachse hat eine Periode von rund $18{,}6$ Jahren, die vor allem durch die gegen die Erdbahn geneigte Mondbahn entsteht, mit einer Amplitude von etwa $9{,}2''$ in der Schiefe der Ekliptik (Spektrum Lexikon der Geowissenschaften, Stichwort Nutation; auch Williams 1994 nennt die $18{,}6$-jährige Nutation). Daneben gibt es kürzerperiodische Anteile mit deutlich kleineren Amplituden. Der Dozent nannte keine genauen Perioden. Ob er die kurzen Anteile meinte oder sich verkürzt ausdrückte, lässt sich aus der Aufnahme nicht klären.
@@ -888,7 +896,9 @@ Auf der Folie steht dazu, was in dieser Stunde nur mündlich erklärt wurde: Der
 
 ### 7.5 Querkontraktion
 
-Bei den üblichen Materialien geht eine Verlängerung durch Zugkraft mit einer **Querkontraktion** einher (der Dozent sagte „automatisch“; für auxetische Materialien trifft das nicht zu, siehe unten) <span class="zeit">[Aufn. 1:21]</span>. Das kann man gut an einem Gummibärchen beobachten: Zieht man es auseinander, wird es nicht nur länger, sondern auch dünner <span class="zeit">[Aufn. 1:21]</span>. Das gilt auch bei gewöhnlichen Festkörpern. Zur Längenänderung $\Delta L$ gehört eine Querkontraktion $\Delta D$ der Dicke $D$ <span class="zeit">[Aufn. 1:21]</span>.
+Bei den üblichen Materialien geht eine Verlängerung durch Zugkraft mit einer **Querkontraktion** einher (der Dozent sagte „automatisch“; für auxetische Materialien trifft das nicht zu, siehe [Poissonzahl](#ref-poissonzahl) in diesem Abschnitt) <span class="zeit">[Aufn. 1:21]</span>. Das kann man gut an einem Gummibärchen beobachten: Zieht man es auseinander, wird es nicht nur länger, sondern auch dünner <span class="zeit">[Aufn. 1:21]</span>. Das gilt auch bei gewöhnlichen Festkörpern. Zur Längenänderung $\Delta L$ gehört eine Querkontraktion $\Delta D$ der Dicke $D$ <span class="zeit">[Aufn. 1:21]</span>.
+
+<a id="ref-poissonzahl"></a>
 
 Beides verknüpft man über die **Poissonzahl** $\mu$. Das Minuszeichen in der Definition sorgt dafür, dass $\mu$ für die üblichen Materialien positiv ist: Wird die Länge größer ($\Delta L/L>0$), nimmt die Dicke ab ($\Delta D/D<0$) <span class="zeit">[Aufn. 1:21]</span>. Es gibt auch Materialien mit negativer Poissonzahl (auxetische Materialien), die beim Dehnen dicker werden. Für einen stabilen isotropen linear-elastischen Körper mit endlichen positiven elastischen Moduln liegt $\mu$ zwischen $-1$ und $\tfrac12$ (Literaturwissen, nicht aus der Vorlesung).
 
@@ -1376,7 +1386,7 @@ Hinweis: Für die schräge Lage ($\sin\alpha\neq0$) kürzt sich $\sin\alpha$ in 
 **Was passiert danach? Korrektur zur Tafel**
 
 > [!VERTIEFUNG] Freiwillige Vertiefung: Warum die mittlere Achse? Eine Anschauung über Energie und Drehimpuls
-> Im körperfesten System sind zwei Größen erhalten: der Betrag des Drehimpulses ($L_a^2+L_b^2+L_c^2=L^2$, eine Kugel) und die Energie ($\sum L_i^2/2I_i=E$, ein Ellipsoid). Jede Bewegung des Vektors $\boldsymbol{L}$ liegt auf der Schnittkurve von Kugel und Ellipsoid. Nahe der Achse mit dem kleinsten oder größten Trägheitsmoment sind diese Schnittkurven kleine geschlossene Kurven um die Achse: Die Drehung bleibt in der Nähe. Nahe der mittleren Achse kreuzen sich die Schnittkurven (ein Sattelpunkt), und kleine Abweichungen laufen weit weg. Das ist die geometrische Entsprechung der Vorzeichen $+$ und $-$ in den drei Gleichungen oben. Weil diese Schnittkurven die ganze nichtlineare Bewegung beschreiben, folgt die Stabilität der Drehung um die Achse mit kleinstem oder größtem Trägheitsmoment auch ohne Linearisierung, und die Instabilität der mittleren Achse ebenso. Ich habe diese Anschauung nicht in der Vorlesung gesehen und nicht als Skizze ausgearbeitet, sie ist Standardstoff der Mechanik.
+> Im körperfesten System sind zwei Größen erhalten: der Betrag des Drehimpulses ($L_a^2+L_b^2+L_c^2=L^2$, eine Kugel) und die Energie ($\sum L_i^2/2I_i=E$, ein Ellipsoid). Jede Bewegung des Vektors $\boldsymbol{L}$ liegt auf der Schnittkurve von Kugel und Ellipsoid. Nahe der Achse mit dem kleinsten oder größten Trägheitsmoment sind diese Schnittkurven kleine geschlossene Kurven um die Achse: Die Drehung bleibt in der Nähe. Nahe der mittleren Achse kreuzen sich die Schnittkurven (ein Sattelpunkt), und kleine Abweichungen laufen weit weg. Das ist die geometrische Entsprechung der Vorzeichen $+$ und $-$ in den drei Gleichungen von [Abschnitt 4.2](#ref-euler-ausgang). Weil diese Schnittkurven die ganze nichtlineare Bewegung beschreiben, folgt die Stabilität der Drehung um die Achse mit kleinstem oder größtem Trägheitsmoment auch ohne Linearisierung, und die Instabilität der mittleren Achse ebenso. Ich habe diese Anschauung nicht in der Vorlesung gesehen und nicht als Skizze ausgearbeitet, sie ist Standardstoff der Mechanik.
 
 **Was passiert danach? Korrektur zur Tafel**
 

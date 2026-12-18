@@ -133,7 +133,7 @@ Abbildung 1.1: Der magnetisch schwebende Kreisel auf seiner Basis mit durchsicht
 **Ausblick: Paul-Falle.** Elektrisch gibt es so etwas auch, und dafür gab es einen Nobelpreis: die Paul-Falle, in der ein elektrisches Wechselfeld ein Sattelpotenzial erzeugt, in dem ein geladenes Teilchen in der Mitte stabil gehalten wird <span class="zeit">[Aufn. 0:06:18]</span>. Der Vorführende beschrieb sie mit zwei Ringen, „zwischen dem mittleren Ring und dem äußeren Ring“ <span class="zeit">[Aufn. 0:06:26]</span>.
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
-> **Paul-Falle genauer.** In der klassischen dreidimensionalen Paul-Falle sitzt eine *Ringelektrode* (Querschnitt hyperbolisch) in der Mitte zwischen *zwei Endkappenelektroden* (oben und unten, ebenfalls hyperbolisch geformt). Zwischen Ringelektrode und Endkappen liegt eine Wechselspannung (Radiofrequenz), gegebenenfalls mit einer Gleichspannung. Das erzeugt ein Quadrupolfeld, das in einem Moment in radialer Richtung fokussiert und in axialer defokussiert und im nächsten umgekehrt. Weil es keine statische Konfiguration gibt, die in allen Richtungen bindet (Earnshaw), erreicht man die Bindung *dynamisch*: Die Bewegungsgleichungen sind Mathieu-Gleichungen mit den Parametern $a$ (Gleichspannung) und $q$ (Wechselspannung). Stabil ist die Bewegung nur in begrenzten Bereichen der $a$-$q$-Ebene (Stabilitätsdiagramm), im Grenzfall schneller Wechselspannung beschreibt ein gemitteltes Pseudopotenzial die langsame (säkulare) Bewegung. Nobelpreis für Physik 1989: eine Hälfte an Norman F. Ramsey, die andere Hälfte gemeinsam an Hans G. Dehmelt und Wolfgang Paul „für die Entwicklung der Ionenfallentechnik“. Die Aussage des Dozenten „dafür gab es einen Nobelpreis“ stimmt damit, die Geometrie „zwei Ringe“ habe ich oben richtiggestellt (genau konnte ich die Beschreibung im Transkript nicht verstehen).
+> **Paul-Falle genauer.** In der klassischen dreidimensionalen Paul-Falle sitzt eine *Ringelektrode* (Querschnitt hyperbolisch) in der Mitte zwischen *zwei Endkappenelektroden* (oben und unten, ebenfalls hyperbolisch geformt). Zwischen Ringelektrode und Endkappen liegt eine Wechselspannung (Radiofrequenz), gegebenenfalls mit einer Gleichspannung. Das erzeugt ein Quadrupolfeld, das in einem Moment in radialer Richtung fokussiert und in axialer defokussiert und im nächsten umgekehrt. Weil es keine statische Konfiguration gibt, die in allen Richtungen bindet (Earnshaw), erreicht man die Bindung *dynamisch*: Die Bewegungsgleichungen sind Mathieu-Gleichungen mit den Parametern $a$ (Gleichspannung) und $q$ (Wechselspannung). Stabil ist die Bewegung nur in begrenzten Bereichen der $a$-$q$-Ebene (Stabilitätsdiagramm), im Grenzfall schneller Wechselspannung beschreibt ein gemitteltes Pseudopotenzial die langsame (säkulare) Bewegung. Nobelpreis für Physik 1989: eine Hälfte an Norman F. Ramsey, die andere Hälfte gemeinsam an Hans G. Dehmelt und Wolfgang Paul „für die Entwicklung der Ionenfallentechnik“. Die Aussage des Dozenten „dafür gab es einen Nobelpreis“ stimmt damit, die Geometrie „zwei Ringe“ habe ich in diesem Kasten richtiggestellt (genau konnte ich die Beschreibung im Transkript nicht verstehen).
 
 **Ausblick: Laserpinzette.** Die Laserpinzette hält kleine Teilchen im Intensitätsmaximum eines Laserstrahls <span class="zeit">[Aufn. 0:06:49]</span>. Der Vorführende sagte, mit zwei gekreuzten Laserstrahlen könne man kleine Tröpfchen in der Mitte fixieren und mit drei Strahlen in alle drei Raumrichtungen <span class="zeit">[Aufn. 0:07:03]</span>. Beides sei „nichts anderes als das Schaffen eines stabilen Gleichgewichts aus labilen Zuständen“ <span class="zeit">[Aufn. 0:07:16]</span>. Die Einzelheiten kommen später in der Vorlesung <span class="zeit">[Aufn. 0:07:25]</span>.
 
@@ -308,6 +308,8 @@ $$
 
 <span class="zeit">[Aufn. 0:23:17]</span>.
 
+<a id="ref-vorzeichen-folie12"></a>
+
 > [!ACHTUNG] Vorsicht
 > **Vorzeichen auf Folie 12 und an der Tafel.** Folie 12 und die Tafel schreiben $p=-\sigma=-E|z|/r$ mit einem zusätzlichen Minuszeichen vor dem Betrag. Das ist ein Vorzeichenfehler: Wegen $\sigma=-E|z|/R_\mathrm{K}<0$ unterhalb der neutralen Faser ist $p=-\sigma=+E|z|/R_\mathrm{K}>0$. Die Dozentenaussage „es braucht einen Druck“ stimmt, nur das Vorzeichen des Ausdrucks ist verrutscht. Die Folie selbst ist unverändert im Bild gezeigt.
 
@@ -327,11 +329,11 @@ $$
 
 <figure id="abb-tafel-biegung">
 
-<img src="/abbildungen/exphy1/2026-12-16-elastizitaet-reibung-und-hydrostatik/tafel_biegung_dehnung.jpg" alt="Tafel zur Biegung: , erforderliche Zugspannung , unterhalb der neutralen Faser (so steht es an der Tafel, mit dem Vorzeichenfehler, siehe oben) und di" style="width:85%" loading="lazy" />
+<img src="/abbildungen/exphy1/2026-12-16-elastizitaet-reibung-und-hydrostatik/tafel_biegung_dehnung.jpg" alt="Tafel zur Biegung: , erforderliche Zugspannung , unterhalb der neutralen Faser (so steht es an der Tafel, mit dem Vorzeichenfehler, siehe Abschnitt 3.3) und di" style="width:85%" loading="lazy" />
 
 <figcaption>
 
-Abbildung 3.3: Tafel zur Biegung: $\Delta\ell(z)=z\varphi=z\ell/r$, erforderliche Zugspannung $\sigma=E\,\Delta\ell/\ell=E\,z/r$, unterhalb der neutralen Faser (so steht es an der Tafel, mit dem Vorzeichenfehler, siehe oben) $p=-\sigma=-E|z|/r$ und die Kraft auf die rechteckige Schicht. *Eigene Aufnahme, 13:30 Uhr.*
+Abbildung 3.3: Tafel zur Biegung: $\Delta\ell(z)=z\varphi=z\ell/r$, erforderliche Zugspannung $\sigma=E\,\Delta\ell/\ell=E\,z/r$, unterhalb der neutralen Faser (so steht es an der Tafel, mit dem Vorzeichenfehler, siehe [Vorzeichen auf Folie 12](#ref-vorzeichen-folie12) in Abschnitt 3.3) $p=-\sigma=-E|z|/r$ und die Kraft auf die rechteckige Schicht. *Eigene Aufnahme, 13:30 Uhr.*
 
 </figcaption>
 
@@ -357,13 +359,15 @@ Abbildung 3.4: Tafel: $\mathrm{d}M_y=z\,\mathrm{d}F=\frac{bE}{r}z^2\mathrm{d}z$ 
 
 ### 3.5 Das Gleichgewicht und die größte Krümmung
 
-Der Körper antwortet mit einem Gegenmoment, bis sich ein Gleichgewicht einstellt, hoffentlich bevor der Balken bricht (die Vorhersage der Bruchstelle gilt nur für den idealen homogenen Balken, siehe unten) <span class="zeit">[Aufn. 0:29:46]</span>. Das innere Moment $Ebd^{3}/(12R_\mathrm{K})$ muss dem äußeren Moment der Kraft $\boldsymbol{F}_0$ am Hebelarm $L-x$ entsprechen <span class="zeit">[Aufn. 0:30:29]</span>. Die Tafel schreibt mit einem Minuszeichen. Es gehört zur vorzeichenbehafteten Krümmung: Zählt man die Durchbiegung $y$ nach oben und biegt sich der Balken nach unten, ist $y''=-1/R_\mathrm{K}<0$. Mit dieser Konvention lautet die Tafelgleichung
+Der Körper antwortet mit einem Gegenmoment, bis sich ein Gleichgewicht einstellt, hoffentlich bevor der Balken bricht (die Vorhersage der Bruchstelle gilt nur für den idealen homogenen Balken, siehe den Kasten „[Die Biegung ist am Einspannpunkt am größten](#ref-biegung-einspannpunkt)“) <span class="zeit">[Aufn. 0:29:46]</span>. Das innere Moment $Ebd^{3}/(12R_\mathrm{K})$ muss dem äußeren Moment der Kraft $\boldsymbol{F}_0$ am Hebelarm $L-x$ entsprechen <span class="zeit">[Aufn. 0:30:29]</span>. Die Tafel schreibt mit einem Minuszeichen. Es gehört zur vorzeichenbehafteten Krümmung: Zählt man die Durchbiegung $y$ nach oben und biegt sich der Balken nach unten, ist $y''=-1/R_\mathrm{K}<0$. Mit dieser Konvention lautet die Tafelgleichung
 
 $$
 \frac{E\,b\,d^{3}}{12\,R_\mathrm{K}}=-(L-x)\,F_0\quad\Longleftrightarrow\quad\frac{1}{R_\mathrm{K}}=-\frac{12\,F_0}{E\,b\,d^{3}}\,(L-x).
 $$
 
 Die Krümmung ist am **Einspannpunkt $x=0$** am größten <span class="zeit">[Aufn. 0:31:42]</span>: Dort ist der Hebelarm $L-x=L$ am längsten. Für den Betrag gilt $1/R_\mathrm{K}=12F_0(L-x)/(Ebd^3)$. Im Skript steht $R_\mathrm{K}>0$ für den Betrag des Krümmungsradius, $\sigma>0$ für Zug und $p>0$ für Druck. Die Vorzeichen des Drehmoments und der Krümmung hängen von der Wahl der Achsen ab, die Beträge nicht.
+
+<a id="ref-biegung-einspannpunkt"></a>
 
 > [!WICHTIG] Besonders wichtig
 > **Die Biegung ist am Einspannpunkt am größten.** Dort ist das Moment der äußeren Kraft maximal, deshalb auch die Krümmung $1/R_\mathrm{K}\propto(L-x)$, die Dehnung der Randfaser $\varepsilon=d/(2R_\mathrm{K})$ und damit, *für den idealisierten homogenen Balken ohne lokale Materialfehler, Kerben oder Eigenspannungen*, auch die größte Randspannung. Dort setzt der Bruch zuerst an. Im realen Bauteil kann ein Fehler an anderer Stelle früher versagen.
@@ -432,7 +436,7 @@ Abbildung 4.2: Tafel zur elastischen Hysterese: Arbeit zur Dehnung eines Körper
 
 </figure>
 
-Außerhalb des linearen Bereichs ist $\int_{0}^{\varepsilon_A}\sigma\,\mathrm{d}\varepsilon$ die Arbeit je Volumen, um den Körper auszudehnen. Bei Wegnahme der Spannung gewinnt man nur $\int_{\varepsilon_B}^{\varepsilon_A}\sigma\,\mathrm{d}\varepsilon$ zurück (Folie 16). Die Differenz ist die **Fläche der Hystereseschleife**: Die Arbeit, die bei einem vollen Durchlauf an elastischer Energie verloren geht, ist $V_0\oint\sigma\,\mathrm{d}\varepsilon$ <span class="zeit">[Aufn. 0:33:50]</span>. Dabei ist $\oint\sigma\,\mathrm{d}\varepsilon$ die *dissipierte Energiedichte* (Energie je Ausgangsvolumen, Einheit $\mathrm{J/m^3}$) und $V_0\oint\sigma\,\mathrm{d}\varepsilon$ die dissipierte *Energie* des Körpers. Die Energie ist nicht weg, sagte der Dozent, sie gehe in die plastischen Verformungen des Körpers <span class="zeit">[Aufn. 0:34:02]</span> (zur genaueren Einordnung siehe den grünen Kasten unten).
+Außerhalb des linearen Bereichs ist $\int_{0}^{\varepsilon_A}\sigma\,\mathrm{d}\varepsilon$ die Arbeit je Volumen, um den Körper auszudehnen. Bei Wegnahme der Spannung gewinnt man nur $\int_{\varepsilon_B}^{\varepsilon_A}\sigma\,\mathrm{d}\varepsilon$ zurück (Folie 16). Die Differenz ist die **Fläche der Hystereseschleife**: Die Arbeit, die bei einem vollen Durchlauf an elastischer Energie verloren geht, ist $V_0\oint\sigma\,\mathrm{d}\varepsilon$ <span class="zeit">[Aufn. 0:33:50]</span>. Dabei ist $\oint\sigma\,\mathrm{d}\varepsilon$ die *dissipierte Energiedichte* (Energie je Ausgangsvolumen, Einheit $\mathrm{J/m^3}$) und $V_0\oint\sigma\,\mathrm{d}\varepsilon$ die dissipierte *Energie* des Körpers. Die Energie ist nicht weg, sagte der Dozent, sie gehe in die plastischen Verformungen des Körpers <span class="zeit">[Aufn. 0:34:02]</span> (zur genaueren Einordnung siehe den grünen Kasten „[Was Hysterese bedeutet und was nicht](#ref-hysterese-einordnung)“).
 
 <figure id="abb-folie-arbeit">
 
@@ -460,6 +464,8 @@ Abbildung 4.3: Folie 16: Außerhalb des linearen Bereichs gilt $\int_0^{\vareps
 
 > [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Federenergie im Stahlstab
 > Stahl ($E=210\,\mathrm{GPa}$, Näherungswert) wird um $\varepsilon=10^{-3}$ gedehnt. Dann ist $W/V=\tfrac12E\varepsilon^{2}=\tfrac12\cdot210\cdot10^{9}\cdot10^{-6}\,\mathrm{J/m^3}=1{,}05\cdot10^{5}\,\mathrm{J/m^3}$. Das sind $0{,}105\,\mathrm{J}$ je Kubikzentimeter. Die zugehörige Spannung ist $\sigma=E\varepsilon=210\,\mathrm{MPa}$.
+
+<a id="ref-hysterese-einordnung"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Was Hysterese bedeutet und was nicht** (eigene Einordnung, nicht aus der Vorlesung). Eine Hysterese entsteht, wenn der Zustand nicht allein von der augenblicklichen Dehnung abhängt, sondern vom Weg dorthin. Die Fläche der Schleife ist die in einem Zyklus *dissipierte* Energiedichte. Sie wird in Wärme umgesetzt. Man muss mehrere Ursachen unterscheiden:
@@ -770,7 +776,7 @@ $$
 
 ### 6.4 Die Kraft auf ein Flüssigkeitsteilchen
 
-Wie groß ist die *Druckkraft* auf ein beliebig herausgegriffenes Flüssigkeitsteilchen <span class="zeit">[Aufn. 1:02:25]</span>? (Die Druckkraft ist nur der Anteil der Kraft, der vom Druck der Umgebung kommt. Die *Gesamtkraft* enthält zusätzlich Körperkräfte wie das Gewicht, siehe unten.) Man betrachtet einen kleinen Quader mit den Kanten $\mathrm{d}x$, $\mathrm{d}y$, $\mathrm{d}z$ (Folie 31). In $x$-Richtung wirkt links der Druck $p$ auf die Fläche $\mathrm{d}y\,\mathrm{d}z$, rechts der Druck $p+\frac{\partial p}{\partial x}\mathrm{d}x$ (lineare Näherung) <span class="zeit">[Aufn. 1:03:05]</span>. Die resultierende Kraftkomponente ist <span class="zeit">[Aufn. 1:04:18]</span>
+Wie groß ist die *Druckkraft* auf ein beliebig herausgegriffenes Flüssigkeitsteilchen <span class="zeit">[Aufn. 1:02:25]</span>? (Die Druckkraft ist nur der Anteil der Kraft, der vom Druck der Umgebung kommt. Die *Gesamtkraft* enthält zusätzlich Körperkräfte wie das Gewicht, siehe [Kapitel 7](#chap-schweredruck).) Man betrachtet einen kleinen Quader mit den Kanten $\mathrm{d}x$, $\mathrm{d}y$, $\mathrm{d}z$ (Folie 31). In $x$-Richtung wirkt links der Druck $p$ auf die Fläche $\mathrm{d}y\,\mathrm{d}z$, rechts der Druck $p+\frac{\partial p}{\partial x}\mathrm{d}x$ (lineare Näherung) <span class="zeit">[Aufn. 1:03:05]</span>. Die resultierende Kraftkomponente ist <span class="zeit">[Aufn. 1:04:18]</span>
 
 $$
 F_x=p\,\mathrm{d}y\,\mathrm{d}z-\Bigl(p+\frac{\partial p}{\partial x}\,\mathrm{d}x\Bigr)\mathrm{d}y\,\mathrm{d}z=-\frac{\partial p}{\partial x}\,\underbrace{\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z}_{=\mathrm{d}V}.

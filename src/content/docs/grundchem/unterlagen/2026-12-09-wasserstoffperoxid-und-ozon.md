@@ -155,7 +155,7 @@ $$
 \Delta G = \Delta H - T\,\Delta S.
 $$
 
-Bei $\Delta G<0$ läuft sie freiwillig in Richtung der Produkte. Im Gleichgewicht ist $\Delta G=0$. Die Gleichgewichtskonstante $K$ hängt mit der Standardgröße zusammen:
+Bei $\Delta G<0$ läuft sie freiwillig in Richtung der Produkte, sofern Temperatur und Druck konstant sind. Das Kriterium gilt nur unter diesen Bedingungen. Im Gleichgewicht ist $\Delta G=0$. Die Gleichgewichtskonstante $K$ hängt mit der Standardgröße zusammen:
 
 $$
 \Delta G^\circ = -RT\ln K.
@@ -447,7 +447,7 @@ Sauerstoff hat in $\mathrm{H_2O_2}$ die Oxidationszahl $-1$ <span class="zeit">[
 $\mathrm{H_2O_2}$ ist *stärker sauer* als $\mathrm{H_2O}$ <span class="zeit">[Aufn. 0:24]</span>. Die Protonen lassen sich leichter abspalten.
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
-> Der *p*$K_\mathrm{s}$-Wert liegt bei etwa $11{,}6$, der von Wasser bei etwa $15{,}7$. Beide Stoffe sind schwache Säuren. Das ist wichtig für die Laborsynthese (siehe unten).
+> Der *p*$K_\mathrm{s}$-Wert liegt bei etwa $11{,}6$, der von Wasser bei etwa $15{,}7$. Beide Stoffe sind schwache Säuren. Das ist wichtig für die Laborsynthese (siehe [Abschnitt 4.4.1](#ref-laborsynthese)).
 
 #### 4.2.2 Metastabilität und Zerfall
 
@@ -458,6 +458,8 @@ $$
 $$
 
 Als Katalysatoren nannte die Vorlesung fein verteilte Metalle und Braunstein $\mathrm{MnO_2}$ <span class="zeit">[Aufn. 0:25]</span>. Die Thermodynamik und die Kinetik dazu stehen in Abschnitt [2.1](#sec-kinetik): Die Reaktion ist stark exotherm ($\approx-98\,\mathrm{kJ\,mol^{-1}}$), aber kinetisch gehemmt.
+
+<a id="ref-flaschengeist"></a>
 
 #### 4.2.3 Das Flaschengeist-Experiment
 
@@ -473,13 +475,15 @@ Prof. Scharff erinnerte an das Flaschengeist-Experiment, das in einem früheren 
 > Hier ist $\mathrm{H_2O_2}$ das Reduktionsmittel (Sauerstoff geht von $-1$ nach $0$), Mangan wird von $+7$ nach $+4$ reduziert.
 
 > [!UNSICHER] Unsichere Rekonstruktion
-> Was beim „Flaschengeist-Experiment“ genau abläuft, wurde in der Vorlesung nur angedeutet. Der Text oben gibt wieder, was der Dozent sagte. Die Aufnahme ist an dieser Stelle schwer zu verstehen.
+> Was beim „Flaschengeist-Experiment“ genau abläuft, wurde in der Vorlesung nur angedeutet. Der Text von [Abschnitt 4.2.3](#ref-flaschengeist) vor diesem Kasten gibt wieder, was der Dozent sagte. Die Aufnahme ist an dieser Stelle schwer zu verstehen.
 
 ### 4.3 Salze: Peroxide
 
 Wenn $\mathrm{H_2O_2}$ eine (schwache) Säure ist, muss es Salze geben <span class="zeit">[Aufn. 0:25]</span>. Beispiele sind Natriumperoxid $\mathrm{Na_2O_2}$ und Bariumperoxid $\mathrm{BaO_2}$. Natriumperoxid entsteht laut Vorlesung durch Umsetzung von Natronlauge mit $\mathrm{H_2O_2}$, und Bariumperoxid fällt aus Lösungen von Bariumsalzen aus. Sauerstoff hat darin die Oxidationszahl $-1$ im Peroxid-Ion $\mathrm{O_2^{2-}}$. (Die Aufnahme ist an dieser Stelle schwer zu verstehen, die Herstellungswege sind daher nur sinngemäß wiedergegeben.)
 
 ### 4.4 Herstellung
+
+<a id="ref-laborsynthese"></a>
 
 #### 4.4.1 Laborsynthese und frühere Darstellung
 
@@ -798,7 +802,7 @@ Prof. Scharff erwähnte ein neues Hallenbad in der Nähe, das mit Ozon arbeitet 
 
 <figure>
 
-<img src="/abbildungen/grundchem/2026-12-09-wasserstoffperoxid-und-ozon/tafel_rechts.jpg" alt="Rechte Tafel: Perchlorsäure und Perchlorat (Kapitel [6](#chap-mesomerie)), „Stärkere Ox.-Mittel als“ , , , die Bildungsgleichungen für Ozon und darunt" style="width:98%" loading="lazy" />
+<img src="/abbildungen/grundchem/2026-12-09-wasserstoffperoxid-und-ozon/tafel_rechts.jpg" alt="Rechte Tafel: Perchlorsäure und Perchlorat (Kapitel 6), „Stärkere Ox.-Mittel als“ , , , die Bildungsgleichungen für Ozon und darunt" style="width:98%" loading="lazy" />
 
 <figcaption>
 
@@ -986,7 +990,7 @@ Nach dem Ozon zog Prof. Scharff zwei weitere Beispiele heran, um zu zeigen, wie 
 
 ### 6.1 Benzol
 
-Aus der Schule kennt man die Kekulé-Formel mit drei Doppelbindungen im Sechsring <span class="zeit">[Aufn. 0:43]</span>. Wenn sie wörtlich stimmte, müssten die Bindungen abwechselnd kurz (Doppelbindung) und lang (Einfachbindung) sein. Tatsächlich sind alle sechs Bindungen gleich lang <span class="zeit">[Aufn. 0:44]</span>. Auch hier verteilen sich die Elektronen auf den ganzen Ring. Solche mesomeren Grenzstrukturen *stabilisieren* das Molekül <span class="zeit">[Aufn. 0:45]</span>. Man spricht vom *aromatischen Zustand* <span class="zeit">[Aufn. 0:46]</span>. Prof. Scharff sagte, das gelte auch für das Ozon <span class="zeit">[Aufn. 0:45]</span>. Gemeint ist die stabilisierende Wirkung der verteilten Elektronen (siehe die Richtigstellung unten).
+Aus der Schule kennt man die Kekulé-Formel mit drei Doppelbindungen im Sechsring <span class="zeit">[Aufn. 0:43]</span>. Wenn sie wörtlich stimmte, müssten die Bindungen abwechselnd kurz (Doppelbindung) und lang (Einfachbindung) sein. Tatsächlich sind alle sechs Bindungen gleich lang <span class="zeit">[Aufn. 0:44]</span>. Auch hier verteilen sich die Elektronen auf den ganzen Ring. Solche mesomeren Grenzstrukturen *stabilisieren* das Molekül <span class="zeit">[Aufn. 0:45]</span>. Man spricht vom *aromatischen Zustand* <span class="zeit">[Aufn. 0:46]</span>. Prof. Scharff sagte, das gelte auch für das Ozon <span class="zeit">[Aufn. 0:45]</span>. Gemeint ist die stabilisierende Wirkung der verteilten Elektronen (siehe die [Richtigstellung: Ozon ist nicht aromatisch](#ref-ozon-nicht-aromatisch)).
 
 Eine Folge davon ist, dass man an Benzol nicht einfach etwas *addieren* kann <span class="zeit">[Aufn. 0:46]</span>. An gewöhnliche Doppelbindungen kann man zum Beispiel Brom addieren. Das passiert bei Benzol nicht, denn dabei würde der stabilisierte Ring zerstört. Die typische Reaktion aromatischer Verbindungen ist die *Substitution* <span class="zeit">[Aufn. 0:47]</span>: Ein Wasserstoffatom wird abgelöst, und an seine Stelle tritt ein anderes Atom oder eine Gruppe. Der Ring bleibt erhalten.
 
@@ -996,6 +1000,8 @@ Eine Folge davon ist, dass man an Benzol nicht einfach etwas *addieren* kann <sp
 > Die Stabilisierung lässt sich messen. Die Hydrierung von Cyclohexen setzt etwa $-120\,\mathrm{kJ\,mol^{-1}}$ frei. Für drei isolierte Doppelbindungen erwartet man $3\cdot(-120)=-360\,\mathrm{kJ\,mol^{-1}}$. Die Hydrierung von Benzol setzt aber nur etwa $-208\,\mathrm{kJ\,mol^{-1}}$ frei. Die Differenz von rund $150\,\mathrm{kJ\,mol^{-1}}$ ist die *Resonanzenergie* (Stabilisierungsenergie) des Benzols.
 >
 > In der Hückel-Näherung (siehe Kapitel [5](#chap-ozon)) ergeben sich für die sechs $\pi$-Elektronen die Energien $\alpha+2\beta$, zweimal $\alpha+\beta$, zweimal $\alpha-\beta$ und $\alpha-2\beta$. Die drei bindenden Orbitale sind besetzt, $E_\pi=6\alpha+8\beta$. Drei lokalisierte Doppelbindungen hätten $6\alpha+6\beta$. Der Gewinn ist $2\,|\beta|$.
+
+<a id="ref-ozon-nicht-aromatisch"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Richtigstellung: Ozon ist nicht aromatisch.** Delokalisierte Elektronen stabilisieren sowohl Benzol als auch Ozon. *Aromatisch* ist aber ein engerer Begriff. Er verlangt ein *ringförmiges*, ebenes, durchgehend konjugiertes System mit $4n+2$ $\pi$-Elektronen (Hückel-Regel), bei Benzol mit $n=1$ also sechs. Ozon ist offenkettig und hat vier $\pi$-Elektronen. Es ist delokalisiert und dadurch stabilisiert, aber nicht aromatisch. Die Aussage „das gilt auch für das Ozon“ trifft deshalb nur auf die Stabilisierung durch Delokalisierung zu. Die typische Reaktivität der Aromaten (Substitution statt Addition) gilt für Ozon nicht.
@@ -1341,7 +1347,7 @@ In der Vorlesung liefen mehrere Versuche. Dieses Kapitel rekonstruiert jeden aus
 | Döbereiner-Feuerzeug | Katalysator senkt die Aktivierungsenergie | <span class="zeit">[Aufn. 1:11]</span> | $2\,\mathrm{H_2}+\mathrm{O_2}\to 2\,\mathrm{H_2O}$ |
 | Chromperoxid | Nachweis von Chrom mit $\mathrm{H_2O_2}$ | <span class="zeit">[Aufn. 1:16]</span> | $\mathrm{Cr_2O_7^{2-}}+4\,\mathrm{H_2O_2}+2\,\mathrm{H^+}\to 2\,\mathrm{CrO_5}+5\,\mathrm{H_2O}$ |
 | Oszillierende Reaktion | Rückkopplung, Farbwechsel | <span class="zeit">[Aufn. 1:20]</span> | Kapitel [7](#chap-oszillationen) |
-| $\mathrm{KMnO_4}$ mit Glycerin | Oxidationsmittel gegen Reduktionsmittel | <span class="zeit">[Aufn. 1:22]</span> | siehe unten |
+| $\mathrm{KMnO_4}$ mit Glycerin | Oxidationsmittel gegen Reduktionsmittel | <span class="zeit">[Aufn. 1:22]</span> | siehe [Abschnitt 8.5](#ref-kmno4-glycerin) |
 
 ### 8.1 Zigarette in flüssigem Sauerstoff
 
@@ -1504,11 +1510,15 @@ $$
 4\,\mathrm{CrO_5} + 12\,\mathrm{H^+} \longrightarrow 4\,\mathrm{Cr^{3+}} + 7\,\mathrm{O_2} + 6\,\mathrm{H_2O}.
 $$
 
+<a id="ref-kmno4-glycerin"></a>
+
 ### 8.5 Kaliumpermanganat und Glycerin
 
 **Idee.** Kaliumpermanganat $\mathrm{KMnO_4}$ enthält Mangan in der Oxidationsstufe $+7$ und „viel Sauerstoff“ <span class="zeit">[Aufn. 1:22]</span>. Es ist ein starkes Oxidationsmittel. Dazu braucht man einen Partner, der oxidiert werden kann: ein Reduktionsmittel. Prof. Scharff nannte *Glycerin*, das „im Wein drin“ ist und süß schmeckt <span class="zeit">[Aufn. 1:22]</span>. Als ein Reduktionsmittel zum Permanganat gegeben wurde, passierte „schon mal etwas“ <span class="zeit">[Aufn. 1:23]</span>.
 
-**Beobachtung (Augenzeuge).** Nach einer Wartezeit begann das Gemisch zu rauchen und brannte dann sehr hell. Das ist die Beobachtung des Autors vor Ort. Sie ist auf der Aufnahme nicht zu hören, passt aber zu dem, was die Literatur für diese Reaktion beschreibt (siehe unten).
+**Beobachtung (Augenzeuge).** Nach einer Wartezeit begann das Gemisch zu rauchen und brannte dann sehr hell. Das ist die Beobachtung des Autors vor Ort. Sie ist auf der Aufnahme nicht zu hören, passt aber zu dem, was die Literatur für diese Reaktion beschreibt (siehe die [Ergänzung direkt darunter](#ref-kmno4-literatur)).
+
+<a id="ref-kmno4-literatur"></a>
 
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > Bei der Reaktion von Kaliumpermanganat mit Glycerin tritt typischerweise nach einer Wartezeit (Induktionsperiode) eine starke Selbsterhitzung ein, die zu Rauch und einer Flamme führt. Die vereinfachte Gleichung lautet
