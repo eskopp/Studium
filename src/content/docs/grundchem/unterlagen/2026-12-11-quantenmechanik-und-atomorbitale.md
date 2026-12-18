@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 11.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
-weight: 1
+title: "Vorlesung 11.12.2026: Quantenmechanik, Atomorbitale und stehende Wellen"
+description: "Lösung der Schrödinger-Gleichung: Produktansatz, Quantenzahlen, Bornsche Deutung der Wellenfunktion, Gestalt der Atomorbitale und Knotenflächen, dazu ein Exkurs zum Kundtschen Rohr."
+weight: 3
+datum: 2026-12-11
 ---
 
 - **Thema:** Quantenmechanik, Atomorbitale und stehende Wellen
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -2089,3 +2094,212 @@ Diese Quellen stehen für die Herkunft der Begriffe. Ich habe den Inhalt dort ni
 - Die Folien zeigen keine Beschriftung ($n$, $l$); die Zuordnung zu Orbitalen beruht auf Knotenzählung (Abschnitt [7.5](#sec-forbitale) und Kapitel [7](#chap-formen)).
 
 - Was der Dozent mit „$\Theta-\Phi$“ meinte, kann nur er selbst klären (Kapitel [5](#chap-separation)).
+
+<a id="chap-weitere-uebungen"></a>
+
+## 16 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 16.1 Übungsaufgaben
+
+Eigene Übungen. Sie sagen nichts darüber, was geprüft wird. A1 übt die vom Dozent genannten Quantenzahlen. Zuerst ohne Blick in die Lösungen rechnen.
+
+1.  Welche Tripel $(n,l,m)$ sind erlaubt? (a) $(2,2,0)$, (b) $(3,1,-2)$, (c) $(4,3,-3)$, (d) $(1,0,0)$. Wie viele Orbitale und Elektronen hat die Schale $n=3$?
+
+2.  Gib für $5p$ und für $3d_{z^2}$ die radialen Knoten, Winkelknoten und die Gesamtzahl an.
+
+3.  Ein Elektron hat $v=2{,}19\cdot10^6\,\mathrm{m/s}$. Berechne $\lambda$ und vergleiche sie mit dem Umfang $2\pi a_0$ ($a_0=0{,}0529\,\mathrm{nm}$).
+
+4.  Wie groß ist die Wahrscheinlichkeit, das 1s-Elektron bei $r<3\,a_0$ zu finden?
+
+5.  Welche Werte von $L_z$ sind für ein $3d$-Elektron erlaubt (größter Wert in $\mathrm{J\,s}$)? Wie groß ist $\left|\mathbf L\right|$?
+
+6.  Bei $E=-3{,}4\,\mathrm{eV}$ und bei $E=+3{,}4\,\mathrm{eV}$ im Feld eines Protons: Wann ist die Energie im behandelten Wasserstoffproblem gequantelt?
+
+### 16.2 Lösungen
+
+1.  (a) Nein, $l=2>n-1=1$. (b) Nein, $\left|m\right|=2>l=1$. (c) Ja ($4f$). (d) Ja ($1s$). Schale $n=3$: $1+3+5=9=n^2$ Orbitale, $2n^2=18$ Elektronen.
+
+2.  $5p$: radial $5-1-1=3$, Winkel $1$, gesamt $4$. $3d_{z^2}$: radial $0$, Winkel $2$ (zwei Kegel), gesamt $2$.
+
+3.  $\lambda=h/(m\,v)\approx3{,}32\cdot10^{-10}\,\mathrm m=0{,}332\,\mathrm{nm}$. Umfang $2\pi\cdot0{,}0529\,\mathrm{nm}=0{,}332\,\mathrm{nm}$: genau eine Wellenlänge passt auf die Bahn ($n=1$, Bohrsches Modell).
+
+4.  $P=1-\mathrm{e}^{-6}(1+6+18)=1-25\,\mathrm{e}^{-6}\approx0{,}938$, also etwa $94\,\%$.
+
+5.  $m=-2,\dots,+2$, also $L_z=-2\hbar,\dots,+2\hbar$, der größte ist $2\hbar=2{,}11\cdot10^{-34}\,\mathrm{J\,s}$. $\left|\mathbf L\right|=\sqrt6\,\hbar\approx2{,}45\,\hbar$ ist größer als $2\hbar$.
+
+6.  Bei $-3{,}4\,\mathrm{eV}$ (gebunden): erlaubt sind nur $E_n=-13{,}6\,\mathrm{eV}/n^2$, hier $n=2$. Bei $+3{,}4\,\mathrm{eV}$ ist das Elektron nicht gebunden, es gibt Lösungen für jede Energie.
+
+<a id="sec-zusammenfassung"></a>
+
+### 16.3 Selbsttests mit Musterantworten
+
+**Die dreidimensionale Schrödinger-Gleichung**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was besagt der Dualismus, und welche Gleichung verbindet beide Seiten? Schreibe die Schrödinger-Gleichung mit allen Größen auf. *Antwort: oben.*
+>
+> 2.  Für welche Zustände ist im Wasserstoffproblem die Energie gequantelt, und warum?
+>
+> **Muster:** (1) Das Elektron verhält sich je nach Versuch wie Teilchen oder Welle, verbunden durch $\lambda=h/p$; Gleichung (2) mit $x,y,z$ in m, $\psi$ in $\mathrm m^{-3/2}$, $h$ in J s, $m$ in kg, $E$, $V$ in J. (2) Gebundene Zustände ($E<0$), weil nur dafür endliche, normierbare Lösungen existieren und das nur bei $E_n$ gelingt.
+
+**Punktwolke, Kontur und die Grenze der Anschauung**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was bedeuten $\psi$, $\left|\psi\right|^2$ und $\left|\psi\right|^2\mathrm{d}\tau$? Welche Einheit hat jede Größe?
+>
+> 2.  Warum gibt es keine Kontur, die $100\,\%$ der Aufenthaltswahrscheinlichkeit umschließt?
+>
+> 3.  Wo liegt beim 1s-Orbital das Maximum von $\left|\psi\right|^2$ und wo das von $D(r)$? Warum unterscheiden sie sich?
+>
+> **Muster:** (1) $\psi$: Wellenfunktion ($\mathrm m^{-3/2}$, kann negativ sein); $\left|\psi\right|^2$: Dichte ($\mathrm m^{-3}$); $\left|\psi\right|^2\mathrm{d}\tau$: Wahrscheinlichkeit im Volumen, dimensionslos. (2) $P(r<R)<1$ für jedes endliche $R$, eine 100-Prozent-Kontur läge im Unendlichen. (3) $\left|\psi\right|^2$ am Kern, $D(r)$ bei $a_0$, weil das Volumen der Schale mit $r^2$ wächst und am Kern null ist.
+
+**Die drei Quantenzahlen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was legen $n$, $l$ und $m$ jeweils physikalisch fest? Warum hat $p_x$ keinen scharfen Wert von $L_z$, aber einen von $\left|\mathbf L\right|$?
+>
+> 2.  Was ist an den Tafelzeilen „$R(r)=$ Abstand“ und „$\Theta-\Phi$“ falsch?
+>
+> **Muster:** (1) $n$: Energie und Größe; $l$: Betrag $\sqrt{l(l+1)}\hbar$ und Form; $m$: $L_z=m\hbar$. $p_x$ ist Mischung aus $m=\pm1$, hat also kein scharfes $L_z$, gehört aber zu $l=1$ und hat daher $\left|\mathbf L\right|=\sqrt2\hbar$. (2) $R(r)$ ist eine Funktion und kein Abstand, zwischen $\Theta$ und $\Phi$ steht ein Produkt.
+
+**Vom Winkelanteil zur Orbitalgestalt am Beispiel $3d_{z^2}$**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Welche Formen haben s-, p- und d-Orbitale? Welches d-Orbital fällt heraus?
+>
+> 2.  Beantworte die Prüfungsfrage zum Vorzeichen der Lappen in zwei Sätzen.
+>
+> **Muster:** (1) s Kugel, p Hantel mit Knotenebene, d vier Lappen mit wechselndem Vorzeichen, $d_{z^2}$ Keulen und Ring. (2) Es ist das Vorzeichen der Wellenfunktion, nicht die Ladung. Das relative Vorzeichen entscheidet bei Überlagerung über bindend oder antibindend.
+
+**Knotenflächen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was ist eine Knotenfläche? Welche Knotenzahlen hat $4d$, und warum gilt $l$ Winkelknoten nur für reelle Orbitale?
+>
+> **Muster:** Fläche mit $\psi=0$, $\psi$ wechselt das Vorzeichen. $4d$: radial $1$, Winkel $2$, gesamt $3$. Bei komplexen $Y_l^m$ hat die Dichte nur die Kegel, die Ebenen gibt es nur im Real- und Imaginärteil.
+
+### 16.4 Rechenbeispiele und weitere Ergänzungen
+
+**Welle-Teilchen-Dualismus**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> Die Gleichung hinter dem Dualismus ist die de-Broglie-Beziehung
+>
+> $$
+> \lambda=\frac hp,\qquad \lambda\approx\frac h{m\,v}\quad(v\ll c).
+> 
+> $$
+>
+> Dabei ist $\lambda$ die Wellenlänge in $\mathrm m$, $h=6{,}626\cdot10^{-34}\,\mathrm{J\,s}$ das Plancksche Wirkungsquantum, $p$ der Impuls in $\mathrm{kg\,m/s}$, $m$ die Masse und $v$ die Geschwindigkeit. Die Näherung $p=m\,v$ gilt nur weit unter der Lichtgeschwindigkeit $c$. Für das Elektron im Wasserstoffatom ($v\approx2{,}19\cdot10^6\,\mathrm{m/s}$, etwa $1\,\%$ von $c$) ist sie erlaubt: $\lambda\approx0{,}332\,\mathrm{nm}$.
+
+**Radialteil und Winkelteil**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> **Kugelkoordinaten.** Ein Punkt hat den Abstand $r\ge0$ vom Ursprung, den Polarwinkel $\theta\in[0,\pi]$ zur $z$-Achse und den Azimutwinkel $\varphi\in[0,2\pi)$ in der $xy$-Ebene:
+>
+> $$
+> x=r\sin\theta\cos\varphi,\qquad y=r\sin\theta\sin\varphi,\qquad z=r\cos\theta .
+> $$
+>
+> Das Volumenelement ist $\mathrm{d}\tau=r^2\sin\theta\,\mathrm{d}r\,\mathrm{d}\theta\,\mathrm{d}\varphi$. Der Faktor $r^2\sin\theta$ erklärt, warum die radiale Verteilung $D(r)$ den Faktor $r^2$ enthält.
+>
+> **Woher die Quantenzahlen kommen.** (a) Nach einem Umlauf um die $z$-Achse muss $\Phi(\varphi+2\pi)=\Phi(\varphi)$ gelten, also $\Phi_m\propto\mathrm{e}^{\mathrm{i}m\varphi}$ mit ganzem $m$. Das ist dieselbe Bedingung wie bei der stehenden Welle auf der Kreisbahn. (b) Die Winkelgleichung hat auf der ganzen Kugel nur dann endliche Lösungen, wenn $l=0,1,2,\dots$ und $\left|m\right|\le l$ ist. (c) Für gebundene Zustände ($E<0$) hat die Radialgleichung nur dann im Unendlichen verschwindende Lösungen, wenn $E=E_n$ und $l\le n-1$ ist.
+
+**Die drei Quantenzahlen**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> - $n$ legt beim Wasserstoffatom die Energie $E_n=-13{,}6\,\mathrm{eV}/n^2$ und die Größe des Orbitals fest. Bei Atomen mit mehreren Elektronen hängt die Energie auch von $l$ ab.
+>
+> - $l$ legt den *Betrag* des Bahndrehimpulses fest: $\left|\mathbf L\right|=\sqrt{l(l+1)}\,\hbar$. Das gilt für alle Orbitale zu diesem $l$, auch für die reellen wie $p_x$ und $p_y$.
+>
+> - $m$ legt die *Komponente* des Bahndrehimpulses längs der $z$-Achse fest:
+>
+> <a id="gl-lz"></a>
+>
+>   $$
+>   L_z=m\,\hbar,\qquad m=-l,\dots,+l .
+>
+>     
+>   $$
+>
+>   Dabei ist $\hbar=h/2\pi=1{,}055\cdot10^{-34}\,\mathrm{J\,s}$. Das Orbital $Y_l^m\propto\mathrm{e}^{\mathrm{i}m\varphi}$ ist eine Eigenfunktion von $\hat L_z=-\mathrm{i}\hbar\,\partial/\partial\varphi$ mit dem Eigenwert $m\hbar$. Für $l=1$ gibt es drei erlaubte Einstellungen der $z$-Komponente: $-\hbar$, $0$, $+\hbar$. Der Name „Magnetquantenzahl“ kommt daher, dass ein Magnetfeld in $z$-Richtung die Energie der Zustände je nach $m$ verschiebt (Zeeman-Effekt). Ohne Magnetfeld haben alle $m$ eines $l$ dieselbe Energie, deshalb ist die Ausrichtung der Orbitale im Raum zunächst willkürlich.
+>
+> **Gültigkeit:** $L_z=m\hbar$ hat nur bei den komplexen $Y_l^m$ einen scharfen Wert. Die reellen Orbitale $p_x$, $p_y$, $d_{xy}$ und andere sind Mischungen aus $+m$ und $-m$. Bei ihnen ist $\left|\mathbf L\right|$ weiterhin bestimmt, aber $L_z$ nicht. Alle reellen Orbitale mit $m=0$ haben dagegen ein scharfes $L_z=0$: das s-Orbital, $p_z$ und $d_{z^2}$.
+
+**Winkelfunktionen**
+
+> [!VERTIEFUNG] Freiwillige Vertiefung: Tafel der Winkelfunktionen
+> Die Tabelle der Winkelfunktionen mit Maßstabsfaktor $N$ und die Nachprüfung stehen weiter oben (Kapitel „Die Formen der Atomorbitale“). Sie ist laut Dozent nicht zu lernen.
+
+**Vom Winkelanteil zur Orbitalgestalt am Beispiel $3d_{z^2}$**
+
+> [!VERTIEFUNG] Freiwillige Vertiefung: Rechnung zu $3d_{z^2}$
+> Zum Verständnis genügt: $f(\theta)\propto3\cos^2\theta-1$ ist bei $\theta=0^\circ$ positiv (Keulen), bei $90^\circ$ negativ (Ring) und null bei $\cos\theta=\pm1/\sqrt3$, also $54{,}74^\circ$ und $125{,}26^\circ$ (zwei Kegel). Wertetabelle, Polardiagramm und Nachrechnung stehen in der Langfassung (Kapitel „Konstruktion des $3d_{z^2}$-Orbitals“).
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): de-Broglie-Wellenlänge eines beschleunigten Elektrons
+> Ein Elektron wird aus der Ruhe mit $U=100\,\mathrm V$ beschleunigt. Aus $e\,U=\tfrac12m\,v^2$ folgt $p=\sqrt{2\,m\,e\,U}$ und
+>
+> $$
+> \lambda=\frac{h}{\sqrt{2\,m\,e\,U}}=\frac{6{,}626\cdot10^{-34}}{\sqrt{2\cdot9{,}109\cdot10^{-31}\cdot1{,}602\cdot10^{-19}\cdot100}}\,\mathrm m\approx0{,}123\,\mathrm{nm}.
+> $$
+>
+> Gültigkeit: $v\approx5{,}9\cdot10^6\,\mathrm{m/s}$ ist nur etwa $2\,\%$ von $c$, die Näherung $p=m\,v$ ist erlaubt. Die Wellenlänge liegt in der Größe von Atomabständen.
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Wahrscheinlichkeit im 1s-Orbital
+> Für $R=a_0$ gibt Gleichung (5) $P(r<a_0)=1-\mathrm{e}^{-2}(1+2+2)=1-5\,\mathrm{e}^{-2}\approx0{,}323$. Das Elektron ist mit etwa $32\,\%$ innerhalb der ersten Bohrschen Bahn und mit $68\,\%$ außerhalb.
+
+### 16.5 Weitere Abbildungen
+
+**Stehende Welle und Quantelung**
+
+<figure>
+
+<img src="/abbildungen/grundchem/2026-12-11-quantenmechanik-und-atomorbitale/zusatz-01.svg" alt="Eigene Zeichnung zur Folie. Die graue Linie ist die Bahn, die farbige die Welle. Rechts springt sie nach einem Umlauf." loading="lazy" />
+
+<figcaption>
+
+Abbildung 16.1: Eigene Zeichnung zur Folie. Die graue Linie ist die Bahn, die farbige die Welle. Rechts springt sie nach einem Umlauf.
+
+</figcaption>
+
+</figure>
+
+**Form, Ausrichtung und Vorzeichen**
+
+<figure>
+
+<img src="/abbildungen/grundchem/2026-12-11-quantenmechanik-und-atomorbitale/zusatz-02.svg" alt="Eigene Zeichnung: Polarplot einiger Winkelfunktionen. Der Abstand vom Ursprung ist der Betrag der Winkelfunktion, die Farbe ihr Vorzeichen (rot , blau" loading="lazy" />
+
+<figcaption>
+
+Abbildung 16.2: Eigene Zeichnung: Polarplot einiger Winkelfunktionen. Der Abstand vom Ursprung ist der Betrag der Winkelfunktion, die Farbe ihr Vorzeichen (rot $+$, blau $-$). Das ist die Winkelfunktion allein und keine Wahrscheinlichkeitskontur.
+
+</figcaption>
+
+</figure>
+
+### 16.6 Typische Fehler und Wissensfragen
+
+> [!ACHTUNG] Typische Fehler
+> - $\psi$ ist keine Wahrscheinlichkeit. Erst $\int\left|\psi\right|^2\mathrm{d}\tau$ über ein Volumen ist eine.
+>
+> - Das Maximum von $D(r)$ ist nicht der Ort der größten Dichte.
+>
+> - Die Quantelung gilt im Wasserstoffproblem für gebundene Zustände, nicht für $E>0$. Streuzustände sind nicht auf $1$ normierbar.
+>
+> - $n$ ist nicht die Zahl der Knotenflächen. Nicht alle d-Orbitale haben dieselbe Form.
+
+| Frage | Antwort |
+|:---|:---|
+| Warum haben Orbitallappen verschiedene Vorzeichen? | Vorzeichen von $\psi$, nicht Ladung. |
+| Wie viele Orbitale gehören zu $n=3$? | $n^2=9$ ($1+3+5$). |
+| Was legen $n$, $l$, $m$ fest? | Größe und Energie, Form und $\left\vert \mathbf L\right\vert $, Ausrichtung und $L_z$. |
+| Knoten von $4d$? | radial $1$, Winkel $2$, gesamt $3$. |
+| Was bedeutet $\left\vert \psi\right\vert ^2\mathrm{d}\tau$? | Wahrscheinlichkeit, das Elektron im Volumen $\mathrm{d}\tau$ zu finden (dimensionslos). |
+| Warum keine 100-Prozent-Kontur? | $P(r<R)<1$ für jedes endliche $R$. |

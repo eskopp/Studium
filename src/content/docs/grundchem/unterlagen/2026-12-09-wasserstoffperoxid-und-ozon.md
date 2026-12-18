@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 09.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
-weight: 1
+title: "Vorlesung 09.12.2026: Sauerstoff, Wasserstoffperoxid, Ozon und chemische Oszillationen"
+description: "Sauerstoff, Wasserstoffperoxid und Ozon mit den physikalischen Grundlagen dahinter: Thermodynamik und Kinetik, Molekülorbitaltheorie, Magnetismus und chemische Oszillationen."
+weight: 2
+datum: 2026-12-09
 ---
 
 - **Thema:** Sauerstoff, Wasserstoffperoxid, Ozon und chemische Oszillationen
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1822,3 +1827,101 @@ Versuche zuerst alle Fragen selbst. Die Lösungen stehen am Ende des Kapitels. R
 32. Chrom bleibt bei $+6$. Die beiden Peroxogruppen (O mit $-1$) stammen von $\mathrm{H_2O_2}$. Gleichung: $\mathrm{Cr_2O_7^{2-}}+4\,\mathrm{H_2O_2}+2\,\mathrm{H^+}\to2\,\mathrm{CrO_5}+5\,\mathrm{H_2O}$.
 
 33. $c_\mathrm{fl}=1140/32\approx35{,}6\,\mathrm{mol\,L^{-1}}$. Verhältnis $35{,}6/0{,}0087\approx4100$.
+
+<a id="chap-weitere-uebungen"></a>
+
+## 11 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 11.1 Übungsaufgaben
+
+Eigene Übungen, sie sagen nichts darüber, was geprüft wird. A1 übt die vom Dozent genannte Oxidationszahl.
+
+1.  Bestimme die Oxidationszahlen von Schwefel in $\mathrm{H_2S_2O_8}$, Chrom in $\mathrm{CrO_5}$, Chlor in $\mathrm{HClO_4}$, Mangan in $\mathrm{KMnO_4}$ und von $\mathrm O$ in $\mathrm{O_3}$.
+
+2.  Gib die Bindungsordnung von $\mathrm O_2$ aus $(n_\mathrm b-n_\mathrm a)/2$ an (acht bindende, vier antibindende Elektronen) und berechne $\mu=\sqrt{n(n+2)}\,\mu_\mathrm B$ für zwei ungepaarte Elektronen.
+
+3.  Berechne $\Delta H$ der Ozonbildung $3\,\mathrm O_2\rightleftharpoons2\,\mathrm O_3$ aus $+494$ und $-210\,\mathrm{kJ\,mol^{-1}}$ und erkläre, warum man dauernd Energie zuführen muss.
+
+4.  Wie viel mal höher ist die Sauerstoffkonzentration in flüssigem Sauerstoff ($1140\,\mathrm{g\,L^{-1}}$, $M=32\,\mathrm{g\,mol^{-1}}$) als in Luft ($0{,}0087\,\mathrm{mol\,L^{-1}}$)?
+
+5.  Ordne die $\mathrm{O{-}O}$-Bindungslängen $1{,}49$, $1{,}278$ und $1{,}21\,\text{\AA}$ den Stoffen $\mathrm{H_2O_2}$, $\mathrm{O_3}$, $\mathrm O_2$ zu und begründe die Reihenfolge.
+
+### 11.2 Lösungen
+
+1.  $\mathrm S$: $+6$ (zwei Peroxo-$\mathrm O$ mit $-1$, sechs $\mathrm O$ mit $-2$, zwei $\mathrm H$ $+1$: $2+2S-2-12=0$). $\mathrm{Cr}$ in $\mathrm{CrO_5}$: $+6$ (zwei Peroxogruppen, ein Oxo-$\mathrm O$). $\mathrm{Cl}$ in $\mathrm{HClO_4}$: $+7$. $\mathrm{Mn}$ in $\mathrm{KMnO_4}$: $+7$ ($1+x-8=0$). $\mathrm O$ in $\mathrm O_3$: $0$.
+
+2.  $\mathrm{BO}=(8-4)/2=2$. $\mu=\sqrt{2\cdot4}\,\mu_\mathrm B=2{,}83\,\mu_\mathrm B$, paramagnetisch.
+
+3.  $+494-210\,\mathrm{kJ\,mol^{-1}}=+284\,\mathrm{kJ\,mol^{-1}}$ für zwei Mol $\mathrm O_3$. Endotherm und ein Gleichgewicht, ohne ständige Energiezufuhr (Entladung, UV) kommt kein Ozon heraus.
+
+4.  $1140/32\approx35{,}6\,\mathrm{mol\,L^{-1}}$, geteilt durch $0{,}0087$ ergibt etwa $4100$.
+
+5.  $\mathrm{H_2O_2}$ ($\mathrm O{-}\mathrm O$ einfach) $1{,}49\,\text{\AA}$, $\mathrm O_3$ ($1{,}5$-fach) $1{,}278\,\text{\AA}$, $\mathrm O_2$ (doppelt) $1{,}21\,\text{\AA}$. Je höher die Bindungsordnung, desto kürzer die Bindung.
+
+### 11.3 Selbsttests mit Musterantworten
+
+**Oxidationszahlen und Redox**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was ändert ein Katalysator, was nicht? Was heißt metastabil?
+>
+> 2.  Wie bestimmt man die Oxidationszahl von $\mathrm O$ in $\mathrm{H_2O_2}$? Wie unterscheidet sie sich von der Formalladung?
+>
+> **Muster:** (1) Er senkt $E_\mathrm A$ und beschleunigt Hin- und Rückreaktion, er ändert $\Delta H$, $\Delta G$ und das Gleichgewicht nicht. Metastabil: thermodynamisch instabil, kinetisch gehemmt. (2) Valenzelektronen minus zugeordnete Elektronen ($6-7=-1$), Bindungselektronen gehen ganz an das elektronegativere Atom, bei der Formalladung je zur Hälfte.
+
+**Wasserstoffperoxid**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Beschreibe Aufbau und Oxidationszahl von $\mathrm{H_2O_2}$ und nenne zwei Herstellungswege.
+>
+> 2.  Warum ist $\mathrm{H_2O_2}$ redox-amphoter, und wann zerfällt es?
+>
+> **Muster:** (1) Open-book-Struktur, nicht flach, $\mathrm O$ bei $-1$; Labor $\mathrm{BaO_2}+\mathrm{H_2SO_4}$, technisch Anthrachinonverfahren. (2) $\mathrm O$ bei $-1$ kann nach $-2$ reduziert oder nach $0$ oxidiert werden. Der Zerfall (Disproportionierung) läuft mit Katalysatoren wie $\mathrm{MnO_2}$ schnell.
+
+**Chemische Oszillationen und Versuche**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum ist Ozon gewinkelt mit zwei gleich langen Bindungen, und wie nennt man diesen Sachverhalt?
+>
+> 2.  Warum ist $\mathrm O_2$ paramagnetisch, $\mathrm O_3$ diamagnetisch? Warum ist Ozon nicht aromatisch?
+>
+> **Muster:** (1) Zwei gleichwertige Grenzformeln verteilen die $\pi$-Elektronen auf beide Bindungen, Mesomerie, 1,5-fach-Bindung ($1{,}278\,\text{\AA}$). (2) $\mathrm O_2$ hat zwei ungepaarte Elektronen in $\pi^*$, $\mathrm O_3$ nur gepaarte. Ozon ist offenkettig mit vier $\pi$-Elektronen, Aromatizität braucht einen Ring mit $4n+2$.
+
+### 11.4 Rechenbeispiele und weitere Ergänzungen
+
+**Grundlagen: Kinetik, Oxidationszahlen, Redox**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> Für einen Elementarschritt $\mathrm A+\mathrm B\to$ Produkte gilt $v=k\,[\mathrm A][\mathrm B]$. Bei mehrstufigen oder katalysierten Reaktionen folgt das Geschwindigkeitsgesetz nicht aus der Gleichung, die Ordnungen sind experimentell zu bestimmen. Meist wächst die Geschwindigkeit mit den Konzentrationen. Flüssiger Sauerstoff hat etwa $36\,\mathrm{mol\,L^{-1}}$, Luft etwa $0{,}0087\,\mathrm{mol\,L^{-1}}$ Sauerstoff, das sind rund $4000$-mal mehr. An Oberflächen wächst die Fläche je Masse beim Zerteilen.
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Zerfallsenthalpie von $\mathrm{H_2O_2}$
+> Mit $\Delta_\mathrm fH^\circ(\mathrm{H_2O_2},\mathrm l)=-187{,}8\,\mathrm{kJ\,mol^{-1}}$ und $\Delta_\mathrm fH^\circ(\mathrm{H_2O},\mathrm l)=-285{,}8\,\mathrm{kJ\,mol^{-1}}$ gilt für $2\,\mathrm{H_2O_2}\to2\,\mathrm{H_2O}+\mathrm O_2$ ($\Delta_\mathrm fH^\circ(\mathrm O_2)=0$): $\Delta H=2(-285{,}8)-2(-187{,}8)\,\mathrm{kJ\,mol^{-1}}=-196\,\mathrm{kJ\,mol^{-1}}$, also $-98\,\mathrm{kJ\,mol^{-1}}$ je Mol $\mathrm{H_2O_2}$. Stark exotherm, trotzdem metastabil.
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Wellenlängengrenze für die Spaltung von $\mathrm O_2$
+> Für ein Mol Photonen gilt $\lambda=N_\mathrm A hc/\Delta H=119\,627\,\mathrm{kJ\,mol^{-1}}\cdot\,\mathrm{nm}/\Delta H$. Mit $\Delta H=494\,\mathrm{kJ\,mol^{-1}}$ ergibt sich $\lambda\le242\,\mathrm{nm}$, das passt zur Folie.
+
+### 11.5 Typische Fehler und Wissensfragen
+
+> [!ACHTUNG] Typische Fehler
+> - Oxidationszahl $\ne$ Formalladung: Bindungselektronen ganz zum elektronegativeren Atom gegen je zur Hälfte. In $\mathrm O_3$ ist jedes $\mathrm O$ bei Oxidationszahl $0$, die Formalladungen sind $+1$, $0$, $-1$.
+>
+> - Ozon ist *nicht aromatisch* (offenkettig, vier $\pi$-Elektronen, Aromatizität braucht einen Ring mit $4n+2$). Es wechselt nicht zwischen den Grenzformeln hin und her.
+>
+> - Ein Katalysator verschiebt das Gleichgewicht nicht. „Perchlorat reagiert nicht“ ist kinetisch (inert) gemeint.
+>
+> - Tafelhalbgleichung $\mathrm{H_2O_2}\to\mathrm O_2+2\,\mathrm H^++2\,e^-$ ist die saure Schreibweise, alkalisch mit $\mathrm{OH^-}$.
+
+| Frage | Antwort |
+|:---|:---|
+| Oxidationszahl von $\mathrm O$ in $\mathrm{H_2O_2}$? | $-1$ ($6-7$ Elektronen). |
+| Warum redox-amphoter? | $-1$ kann nach $-2$ reduziert oder nach $0$ oxidiert werden. |
+| Zwei Herstellungswege für $\mathrm{H_2O_2}$? | $\mathrm{BaO_2}+\mathrm{H_2SO_4}$ (Labor), Anthrachinonverfahren (technisch). |
+| Struktur von Ozon? | Gewinkelt, kein Ring, zwei gleich lange Bindungen ($1{,}278\,\text{\AA}$), Mesomerie. |
+| Magnetismus von $\mathrm O_2$ und $\mathrm O_3$? | $\mathrm O_2$ paramagnetisch, $\mathrm O_3$ diamagnetisch. |
+| Warum muss man zur Bildung von Ozon Energie zuführen? | $3\,\mathrm O_2\rightleftharpoons2\,\mathrm O_3$ ist endotherm ($+284\,\mathrm{kJ\,mol^{-1}}$), die Konzentration hält man nur durch ständige Zufuhr aufrecht. |

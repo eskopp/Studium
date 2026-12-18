@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zum Vortrag 09.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
+title: "Vortrag 09.12.2026: Chiralitätsinduzierte Spinselektivität in supraleitenden Einzelmolekül-Kontakten"
+description: "Chiralität und chiralitätsinduzierte Spinselektivität (CISS) und ein Experiment, das CISS an einzelnen Molekülen mit einem supraleitenden Rastertunnelmikroskop misst. Der Vortrag war größtenteils auf Englisch."
 weight: 1
+datum: 2026-12-09
 ---
 
 - **Thema:** Chiralitätsinduzierte Spinselektivität in supraleitenden Einzelmolekül-Kontakten
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1195,3 +1200,96 @@ Ein Strom fließt durch das Heptahelicen zur Cobaltocen-Spitze. Nach der Rechnun
 #### Zu Aufgabe 14
 
 Eine Spinpolarisation, bei der Spin up auf der einen und Spin down auf der anderen Seite des Moleküls aufgestaut ist, ist selbst ein Nichtgleichgewichtszustand, auch wenn der Strom sehr klein ist. Das widerspricht dem Bild des Gleichgewichts. Prof. Kröger sagte dazu, die Onsager-Casimir-Reziprozitätsrelationen verböten CISS im linearen Transportbereich. Das ist eine Kurzfassung. Die Relationen verknüpfen die Leitfähigkeit bei einem Feld mit der bei umgekehrtem Feld. Für Zwei-Kontakt-Anordnungen folgt daraus nach der Literatur, dass ein mit dem Spintransport verbundener Magnetwiderstand im linearen Bereich bei vollständiger Umkehr von Feld oder Magnetisierung verschwindet. Ein spinpolarisierter Strom eines chiralen Systems ist damit nicht grundsätzlich ausgeschlossen. Entscheidend sind die Messanordnung, die Zahl der Kontakte, magnetische oder nichtmagnetische Elektroden, Relaxation und der Bereich der Spannung. Die Gruppe misst bei sehr kleiner Spannung nahe am Gleichgewicht und beobachtet einen Effekt. Ob und wie das mit der Reziprozität vereinbar ist, bleibt eine offene Frage.
+
+<a id="chap-weitere-uebungen"></a>
+
+## 10 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 10.1 Übungsaufgaben
+
+Eigene Übungen. Zum Vortrag gab es keinen Prüfungshinweis.
+
+1.  Ein Strom besteht aus $I_\uparrow=3\,\mathrm{nA}$ und $I_\downarrow=1\,\mathrm{nA}$. Berechne $P$.
+
+2.  Das berechnete elektrische Feld der Folie ist $E=0{,}01$ in atomaren Einheiten ($1\ \mathrm{a.u.}=5{,}142\cdot10^{11}\,\mathrm{V/m}$). Rechne es in $\mathrm{V/nm}$ um und gib die Spannung über $1\,\mathrm{nm}$ an.
+
+3.  Wie groß ist die thermische Besetzung eines YSR-Zustands bei $\varepsilon=1\,\mathrm{meV}$ und $5\,\mathrm K$ nach $1/(e^{\varepsilon/k_\mathrm BT}+1)$?
+
+4.  Für $\kappa=0{,}5$ und $\kappa=1$: Wo liegt der YSR-Zustand relativ zu $\Delta$?
+
+5.  Welche Spannungen gehören zur Hauptresonanz und zur thermischen Replik eines YSR-Zustands?
+
+6.  Warum liegt $\alpha$ weit unter $1$? Nenne die Erklärung des Referenten.
+
+### 10.2 Lösungen
+
+1.  $P=(3-1)/(3+1)=0{,}5$.
+
+2.  $0{,}01\cdot5{,}142\cdot10^{11}\,\mathrm{V/m}=5{,}14\cdot10^9\,\mathrm{V/m}=5{,}14\,\mathrm{V/nm}$. Über $1\,\mathrm{nm}$ also etwa $5\,\mathrm V$ (ein Volt über etwa $0{,}19\,\mathrm{nm}$).
+
+3.  $k_\mathrm BT=0{,}431\,\mathrm{meV}$, $\varepsilon/k_\mathrm BT=2{,}32$, $1/(e^{2{,}32}+1)\approx0{,}089$, also etwa $9\,\%$.
+
+4.  $\kappa=0{,}5$: $\varepsilon=\Delta\cdot0{,}75/1{,}25=0{,}6\,\Delta$. $\kappa=1$: $\varepsilon=0$, mitten in der Lücke. Für $\kappa\to0$ liegt er an der Kante $\varepsilon\to\Delta$.
+
+5.  Hauptresonanz bei $eV=\Delta+\varepsilon$, thermische Replik bei $eV=\Delta-\varepsilon$ (kleinere Spannung).
+
+6.  Die Kontakte sind schwer zu handhaben, die Moleküle liegen dicht, und es gibt nur etwa zehn Spektren je Spitze <span class="zeit">[Aufn. 35:08]</span>. Außerdem ist $\alpha$ ein Fitparameter und die Grenzfälle $\pm1$ sind idealisiert, erwartet waren nur Unterschiede.
+
+### 10.3 Selbsttests mit Musterantworten
+
+**Der CISS-Effekt**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was ist ein Racemat, und warum ist es optisch inaktiv?
+>
+> 2.  Definiere CISS und $P$. Was ist geklärt, was offen?
+>
+> **Muster:** (1) Gemisch beider Enantiomere zu gleichen Teilen, die Drehungen der Polarisationsebene heben sich auf. (2) Bevorzugte Spinrichtung beim Transport durch ein chirales Molekül, $P=(I_\uparrow-I_\downarrow)/(I_\uparrow+I_\downarrow)$. Der Effekt ist seit 1999 beobachtet, sein mikroskopischer Ursprung ist offen, das Spulenbild ist nur anschaulich.
+
+**Rastertunnelspektroskopie mit supraleitender Spitze**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum beweist die Kennlinienänderung bei Magnetisierungsumkehr nicht CISS?
+>
+> 2.  Welche zwei Eigenschaften der YSR-Zustände braucht das Experiment? Was ist $\Delta$?
+>
+> **Muster:** (1) Das Kontaktpotential der Moleküle hängt vom Enantiomer und von der Magnetisierung ab und ändert den Widerstand auch ohne CISS. (2) Ein einzelnes Paar in der Lücke, spinpolarisiert. $\Delta$ ist die BCS-Lücke, die kleinste Anregungsenergie des Supraleiters.
+
+**Offene Fragen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was misst $\alpha$, und wie lauten die Erwartungen für $M$ und $P$?
+>
+> 2.  Was ist am Ergebnis bei $B=0$ überraschend, und wie erklärt es die Gruppe? Ist das gesichert?
+>
+> **Muster:** (1) Fitparameter für die Spinpolarisation des Tunnelstroms, nicht direkt gemessen. $\alpha=\pm1$ sind idealisierte Grenzfälle ($M$, $P$), erwartet waren nur Unterschiede. (2) $\alpha\ne0$ schon ohne Feld, bei beiden positiv. Erklärung: inneres Austauschfeld aus der Polarisation am Molekülende. Nicht bestätigt, nur Idee der Gruppe.
+
+### 10.4 Rechenbeispiele und weitere Ergänzungen
+
+**Rastertunnelspektroskopie mit supraleitender Spitze**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> Für einen klassischen Spin ist $\varepsilon=\Delta\,\frac{1-\kappa^2}{1+\kappa^2}$ mit der Kopplung $\kappa\propto JS$ und der Zustandsdichte im Normalzustand (Konventionen für $\kappa$ uneinheitlich). Für $\kappa\to0$ liegt der Zustand an der Lückenkante $\varepsilon\to\Delta$, für $\kappa=1$ bei null.
+
+**Der Parameter $\alpha$**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> **Gültigkeit.** Wären die Ströme ohne Gewichtung gleich groß, wäre $\alpha$ genau $P$. Im allgemeinen Fall ist $\alpha$ ein Fitparameter, nicht unmittelbar eine gemessene Polarisation. Für $\alpha=1$ ist $I=I^\uparrow_{t\to s}-I^\downarrow_{s\to t}$ (das Bild von $M$), für $\alpha=-1$ ist $I=I^\downarrow_{t\to s}-I^\uparrow_{s\to t}$.
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Größenordnung der Spulenaufspaltung
+> Für $B=0{,}3\,\mathrm T$, $g=2$ und $\mu_\mathrm B=57{,}9\,\mu\mathrm{eV}/\mathrm T$ ist $g\mu_\mathrm BB=2\cdot57{,}9\cdot0{,}3\,\mu\mathrm{eV}\approx35\,\mu\mathrm{eV}$. Bei $5\,\mathrm K$ ist $k_\mathrm{B}T=86{,}2\,\mu\mathrm{eV}/\mathrm K\cdot5\,\mathrm K=431\,\mu\mathrm{eV}$. Die Aufspaltung ist etwa zwölfmal kleiner als $k_\mathrm{B}T$.
+
+### 10.5 Wissensfragen mit Antworten
+
+| Frage | Antwort |
+|:---|:---|
+| Was ist ein Racemat, warum optisch inaktiv? | Beide Enantiomere zu gleichen Teilen, die Drehungen heben sich auf. |
+| Definiere CISS und $P$. | Bevorzugte Spinrichtung beim Transport durch ein chirales Molekül, $P=(I_\uparrow-I_\downarrow)/(I_\uparrow+I_\downarrow)$. |
+| Was ist geklärt, was offen? | Effekt seit 1999 beobachtet, mikroskopischer Ursprung offen. |
+| Warum beweist die Kennlinienänderung bei Magnetisierungsumkehr nicht CISS? | Das Kontaktpotential hängt vom Enantiomer und von der Magnetisierung ab und ändert den Widerstand auch ohne CISS. |
+| Welche zwei Eigenschaften der YSR-Zustände braucht das Experiment? | Ein einzelnes Paar in der Lücke, spinpolarisiert. |
+| Was misst $\alpha$, was ist überraschend? | Fitparameter der Spinpolarisation des Tunnelstroms. $\alpha\neq0$ schon bei $B=0$, Erklärung (Idee der Gruppe): inneres Austauschfeld, nicht bestätigt. |

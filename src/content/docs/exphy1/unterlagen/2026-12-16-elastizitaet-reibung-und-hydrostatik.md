@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 16.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
-weight: 1
+title: "Vorlesung 16.12.2026: Elastizität, Reibung und Hydrostatik"
+description: "Torsion und Biegung, elastische Hysterese und Härte, die drei Arten der Reibung und ruhende Flüssigkeiten bis zum Weinheber, dazu ein Exkurs zu den wiederholten Kreiselversuchen."
+weight: 3
+datum: 2026-12-16
 ---
 
 - **Thema:** Elastizität, Reibung und Hydrostatik
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1299,3 +1304,117 @@ Folgende Aussagen habe ich selbst nachgerechnet (symbolisch mit sympy und numeri
 - Zahlenwerte aus der Literatur: Schermodul von Stahl $80\,\mathrm{GPa}$, Elastizitätsmodul $210\,\mathrm{GPa}$ (gängige Näherungswerte, nur in Beispielen und Aufgaben benutzt), Dichte von Wasser $1000\,\mathrm{kg/m^3}$ und von Quecksilber $13\,600\,\mathrm{kg/m^3}$.
 
 Die Folien und Tafelbilder gehören dem Dozenten beziehungsweise den genannten Autoren. Die Lizenz des Repositories gilt nicht für sie.
+
+<a id="chap-weitere-uebungen"></a>
+
+## 11 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 11.1 Aufgaben
+
+1.  Ein Draht ($G=80\,\mathrm{GPa}$) mit $R=0{,}2\,\mathrm{mm}$ und $L=0{,}5\,\mathrm m$ wird mit $2\cdot10^{-4}\,\mathrm{N\,m}$ verdrillt. Berechne $D_r$ und $\varphi$.
+
+2.  Ein Balken ($E=70\,\mathrm{GPa}$, $b=2\,\mathrm{cm}$, $d=1\,\mathrm{cm}$, $L=0{,}5\,\mathrm m$) wird am Ende mit $F_0=20\,\mathrm N$ belastet. Berechne $y(L)$ und $\sigma_{\max}$.
+
+3.  Aluminium wird um $\varepsilon=2\cdot10^{-3}$ gedehnt ($E=70\,\mathrm{GPa}$). Berechne $\sigma$ und $W/V$.
+
+4.  Ein Klotz rutscht bei $\alpha_{\max}=22^\circ$. Berechne $\mu_H$. Welcher Winkel gilt bei $\mu_H=0{,}9$?
+
+5.  Ein Rad ($r=0{,}25\,\mathrm m$) rollt auf einer schiefen Ebene bei $1{,}5^\circ$ gerade an. Berechne $\mu_R$ und für $F_N=800\,\mathrm N$ die Kraft $F_R$ auf waagerechter Bahn.
+
+6.  Eine Flüssigkeit rotiert mit $\omega=10\,\mathrm{s^{-1}}$. Wie groß ist der Höhenunterschied zwischen $r=0$ und $r=5\,\mathrm{cm}$?
+
+7.  Eine Presse hat $A_1=5\,\mathrm{cm^2}$ und $A_2=250\,\mathrm{cm^2}$. Wie groß ist $F_2$ bei $F_1=80\,\mathrm N$, und welchen Weg macht der große Kolben bei $10\,\mathrm{cm}$ Weg des kleinen?
+
+8.  Berechne die Kraft auf einen Damm mit $L=30\,\mathrm m$ und $H=8\,\mathrm m$ sowie die Höhe des Angriffspunkts.
+
+**Lösungen.**
+
+1.  $D_r=\frac\pi2\cdot80\cdot10^9\cdot(0{,}2\cdot10^{-3})^4/0{,}5=4{,}02\cdot10^{-4}\,\mathrm{N\,m/rad}$, $\varphi=2\cdot10^{-4}/4{,}02\cdot10^{-4}=0{,}50\,\mathrm{rad}$ (etwa $28{,}5^\circ$).
+
+2.  $y(L)=4\cdot20\cdot0{,}5^3/(70\cdot10^9\cdot0{,}02\cdot10^{-6})=7{,}14\,\mathrm{mm}$. $\sigma_{\max}=6\cdot20\cdot0{,}5/(0{,}02\cdot10^{-4})=30\,\mathrm{MPa}$.
+
+3.  $\sigma=140\,\mathrm{MPa}$, $W/V=\frac12\cdot70\cdot10^9\cdot4\cdot10^{-6}=1{,}4\cdot10^5\,\mathrm{J/m^3}$.
+
+4.  $\mu_H=\tan22^\circ=0{,}404$. Für $0{,}9$ ist $\alpha_{\max}=42{,}0^\circ$.
+
+5.  $\mu_R=0{,}25\cdot\tan1{,}5^\circ=6{,}5\,\mathrm{mm}$, $F_R=\mu_RF_N/r=6{,}5\cdot10^{-3}\cdot800/0{,}25=21\,\mathrm N$.
+
+6.  $\Delta z=\omega^2R^2/(2g)=100\cdot0{,}0025/19{,}62=1{,}27\,\mathrm{cm}$.
+
+7.  $F_2=80\cdot250/5=4000\,\mathrm N$, Weg $s_2=10\,\mathrm{cm}\cdot5/250=0{,}2\,\mathrm{cm}$.
+
+8.  $F=\frac12\cdot1000\cdot9{,}81\cdot30\cdot64=9{,}42\cdot10^6\,\mathrm N$, Angriffspunkt $8/3=2{,}67\,\mathrm m$.
+
+### 11.2 Selbsttests mit Musterantworten
+
+**Torsion eines Drahtes**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Woher kommen die drei Potenzen von $r$ im Integral?
+>
+> 2.  Was ändert sich am Richtmoment, wenn man den Draht doppelt so lang macht?
+>
+> **Muster:** (1) $\mathrm dA\propto r$ (Umfang), $\tau\propto r$ (Scherwinkel $\propto r\varphi$), Hebelarm $r$. (2) $D_r\propto1/L$, es halbiert sich.
+
+**Biegung eines Balkens**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum ist die Krümmung bei $x=0$ am größten?
+>
+> 2.  Welche Schicht wird bei der Biegung weder gedehnt noch gestaucht?
+>
+> **Muster:** (1) Das Moment der Kraft $F_0$ ist $(L-x)F_0$, am Einspannpunkt ist der Hebelarm am längsten. (2) Die neutrale Faser bei $z=0$.
+
+**Arbeit, elastische Hysterese und Härte**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was bedeutet die Fläche der Hystereseschleife?
+>
+> 2.  Wie groß ist $W/V$ für $\sigma=E\varepsilon$?
+>
+> **Muster:** (1) Die bei einem Durchlauf dissipierte Energiedichte (Energie je Ausgangsvolumen). Sie wird in Wärme umgesetzt, bei plastischer Verformung oder bei viskoelastischem Verhalten. (2) $\frac12E\varepsilon^2$.
+
+**Reibung zwischen festen Körpern**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum rutschen ein leichter und ein schwerer Klotz aus demselben Material beim gleichen Winkel?
+>
+> 2.  Welche Einheit hat $\mu_R$, und warum?
+>
+> **Muster:** (1) Die Masse kürzt sich in $mg\sin\alpha=\mu_Hmg\cos\alpha$, $\mu_H=\tan\alpha_{\max}$. (2) Meter, weil $\mu_RF_N$ ein Drehmoment ist.
+
+**Ruhende Flüssigkeiten: Paraboloid und statischer Druck**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum steht die Oberfläche einer idealen Flüssigkeit senkrecht zur Gesamtkraft?
+>
+> 2.  Wann ist der Druck in einer ruhenden Flüssigkeit konstant, und was gilt mit Schwerkraft?
+>
+> **Muster:** (1) Eine Kraftkomponente parallel zur Oberfläche würde die Teilchen verschieben, bis sie verschwindet. (2) Ohne Körperkräfte ist $-\nabla p\,\mathrm dV=0$, also $\nabla p=0$. Mit Schwerkraft gilt $\nabla p=\rho\boldsymbol{g}$, der Druck nimmt nach oben ab.
+
+**Schweredruck und Anwendungen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum ist die Kraft auf die Staumauer nicht $\rho gH\cdot LH$?
+>
+> 2.  Wie groß ist die Kraft auf den Boden eines Gefäßes mit $A=0{,}01\,\mathrm{m^2}$ bei $H=0{,}5\,\mathrm m$ Wasser?
+>
+> **Muster:** (1) Der Druck ist oben null und wächst linear, nur der Mittelwert $\frac12\rho gH$ zählt. (2) $\rho gHA=1000\cdot9{,}81\cdot0{,}5\cdot0{,}01=49\,\mathrm N$.
+
+### 11.3 Wissensfragen mit Antworten
+
+| Frage | Antwort |
+|:---|:---|
+| Wie lautet das Richtmoment eines Drahtes? | $D_r=\frac\pi2G R^4/L$, $\propto R^4$, $\propto1/L$. |
+| Was ist die neutrale Faser? | Die Schicht des gebogenen Balkens, die ihre Länge behält, bei $z=0$. |
+| Wo ist die Krümmung des Balkens am größten? | Am Einspannpunkt $x=0$, größter Hebelarm $L-x$. |
+| Was ist die Fläche der Hystereseschleife? | Verlorene Arbeit je Volumen, geht in plastische Verformung. |
+| Welche Dimension hat $\mu_R$? | Meter, weil $\mu_RF_N$ ein Drehmoment ist. |
+| Wie bestimmt man $\mu_H$? | Schiefe Ebene, $\mu_H=\tan\alpha_{\max}$. |
+| Warum ist die Oberfläche einer ruhenden Flüssigkeit waagerecht? | Sie steht senkrecht zur Gesamtkraft, sonst würden die Teilchen verschoben. |
+| Warum ist der Druck in einer ruhenden Flüssigkeit konstant? | $\boldsymbol{F}=-\nabla p\,\mathrm dV=0$, also $\nabla p=0$. |
+| Wie funktioniert die hydraulische Presse? | Isotroper Druck, $F_1/F_2=A_1/A_2$. |
+| Wovon hängt der Schweredruck ab? | Nur von der Höhe der Säule, $p=\rho gH$. |
+| Wie groß ist die Kraft auf die Staumauer? | $F=\frac12\rho gLH^2$, Angriffspunkt $H/3$. |

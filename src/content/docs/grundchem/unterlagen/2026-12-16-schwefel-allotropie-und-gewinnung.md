@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 16.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
-weight: 1
+title: "Vorlesung 16.12.2026: Schwefel: Struktur, Allotropie und industrielle Gewinnung"
+description: "Struktur und Allotropie des Schwefels, Gewinnung nach Frasch und Claus, Schwefelwasserstoff sowie Oxidationsstufen und Sauerstoffsäuren des Schwefels."
+weight: 4
+datum: 2026-12-16
 ---
 
 - **Thema:** Schwefel: Struktur, Allotropie und industrielle Gewinnung
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -592,3 +597,86 @@ Alle Inhalte, die der Dozent oder meine Mitschrift hervorgehoben haben. **D**: D
 | Claus-Prozess | $\mathrm{3\,H_2S+\frac 32 O_2\rightarrow\frac 38 S_8+3\,H_2O}$, Stufe 2 mit Katalysator | **D:** <span class="zeit">[Aufn. 0:40]</span> und <span class="zeit">[Aufn. 0:48]</span> „ganz wichtige Geschichte“, „Kreuzchen“. **M:** unterstrichen, rotes Kreuz im Kreis. | [5.2](#sec-claus) |
 | Komproportionierung | mittlere Stufe aus zwei entfernten | **D:** <span class="zeit">[Aufn. 0:46]</span> „sehr wichtig“ (Zuordnung nach Transkript unsicher). **M:** ausgeschrieben, ohne Markierung. | [5.2](#sec-claus) |
 | Disproportionierung | $\mathrm{Cl_2+2OH^-\rightarrow Cl^-+ClO^-+H_2O}$ | **M:** rotes Kreuz im Kreis. **D:** <span class="zeit">[Aufn. 0:46]</span> wie oben, nicht gesichert. | [5.2](#sec-claus) |
+
+<a id="chap-weitere-uebungen"></a>
+
+## 11 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 11.1 Eigene Übungsaufgaben
+
+1.  Bestimme die Oxidationszahl von $\mathrm{S}$ in $\mathrm{SO_3}$, $\mathrm{Na_2S}$, $\mathrm{Na_2SO_4}$, $\mathrm{S_8}$.
+
+2.  Berechne die Elektronenbilanz der Reaktion $\mathrm{2\,H_2S+SO_2\rightarrow 3\,S+2\,H_2O}$.
+
+3.  Erkläre, warum Schwefel beim Erhitzen bei $119\,^\circ\mathrm{C}$ schmilzt und dabei die Ringe nicht zerstört werden.
+
+4.  Welche Oxidationszahlen haben die beiden Schwefelatome im Thiosulfat, und wie groß ist ihr Mittel?
+
+**Lösungen.**
+
+1.  $\mathrm{+VI}$, $\mathrm{-II}$, $\mathrm{+VI}$, $\mathrm{0}$.
+
+2.  Zwei $\mathrm{S}$ von $\mathrm{-II}$ nach $\mathrm{0}$: $4\,e^-$ abgegeben. Ein $\mathrm{S}$ von $\mathrm{+IV}$ nach $\mathrm{0}$: $4\,e^-$ aufgenommen.
+
+3.  Beim Schmelzen werden nur die schwachen Dispersionskräfte zwischen den Ringen überwunden, die Atombindungen im Ring sind viel stärker.
+
+4.  $\mathrm{+V}$ (zentral) und $\mathrm{-I}$ (endständig), Mittel $\mathrm{+II}$.
+
+### 11.2 Selbsttests mit Musterantworten
+
+**Der Schwefelring**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> Warum bildet Schwefel keine stabile Doppelbindung wie Sauerstoff? Wie sieht der Ring aus?\
+> **Antwort:** Die $3p$-Orbitale überlappen seitlich schlecht. Es entsteht ein gewellter Achterring aus Einfachbindungen.
+
+**Kräfte im Kristall**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> Welche Kräfte halten (a) den Ring, (b) den Kristall zusammen?\
+> **Antwort:** (a) Atombindung, (b) Dispersionskräfte.
+
+**Allotropie und Erhitzen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> Nenne die Reihenfolge beim Erhitzen mit Temperaturen.\
+> **Antwort:** $\alpha$ (rhombisch) $\xrightarrow{95{,}6}$ $\beta$ (monoklin) $\xrightarrow{119}$ $\lambda$ (dünnflüssig) $\rightarrow$ $\mu$ (hochviskos) $\xrightarrow{444}$ Dampf, Temperaturen in $^\circ\mathrm{C}$.
+
+**Gewinnung nach Frasch**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> Warum funktioniert das Frasch-Verfahren mit Wasser?\
+> **Antwort:** Schwefel schmilzt bei etwa $119\,^\circ\mathrm{C}$, und Wasser unter Druck kann heißer als das flüssig bleiben.
+
+**Schwefelwasserstoff und Claus-Prozess**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> Warum ist die Claus-Reaktion eine Komproportionierung?\
+> **Antwort:** Schwefel in $\mathrm{-II}$ und $\mathrm{+IV}$ wird zu $\mathrm{0}$ in der Mitte.
+
+**Oxidationsstufen und Sauerstoffsäuren**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> Bestimme die Oxidationszahl von $\mathrm{S}$ in $\mathrm{H_2SO_3}$ und $\mathrm{SO_3^{2-}}$.\
+> **Antwort:** Beide $\mathrm{+IV}$.
+
+### 11.3 Rechenbeispiele und weitere Ergänzungen
+
+**Allotropie und Erhitzen**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> Literaturwerte (gerundet): $95{,}3$, $119{,}6$ und $444{,}6\,^\circ\mathrm{C}$. Ringöffnung ab etwa $160\,^\circ\mathrm{C}$, Viskositätsmaximum bei etwa $190\,^\circ\mathrm{C}$. In Prüfungsantworten gelten die Werte der Folie.
+
+### 11.4 Wissensfragen mit Antworten
+
+1.  Warum gibt es kein stabiles $\mathrm{S_2}$ bei Raumtemperatur? *Schlechte $3p$-Überlappung, Ring aus Einfachbindungen.*
+
+2.  Kräfte im Kristall? *Atombindung im Ring, Dispersionskräfte zwischen den Ringen.*
+
+3.  Warum funktioniert Frasch? *Niedriger Schmelzpunkt, Wasser unter Druck heißer als $119\,^\circ\mathrm{C}$.*
+
+4.  Elektronenbilanz Claus, Stufe 2? *Zwei $\mathrm{S}$ $\mathrm{-II}\to\mathrm{0}$ geben $4\,e^-$ ab, ein $\mathrm{S}$ $\mathrm{+IV}\to\mathrm{0}$ nimmt $4\,e^-$ auf.*
+
+5.  Oxidationszahl von $\mathrm{S}$ in $\mathrm{Na_2SO_3}$? *$\mathrm{+IV}$.*

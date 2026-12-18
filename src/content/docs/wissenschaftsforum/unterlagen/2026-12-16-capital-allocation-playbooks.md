@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zum Vortrag 16.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
-weight: 1
+title: "Vortrag 16.12.2026: Corporate Capital Allocation Playbooks and Firm Communication"
+description: "Was Unternehmen öffentlich über ihre Regeln zum Einsatz von Geld sagen und was das über ihr späteres Verhalten verrät, ausgewertet mit einem Sprachmodell an rund 200\\,000 Telefonkonferenzen. Der Vortrag war auf Englisch."
+weight: 2
+datum: 2026-12-16
 ---
 
 - **Thema:** Corporate Capital Allocation Playbooks and Firm Communication
@@ -12,6 +13,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1584,3 +1589,186 @@ Dieses Kapitel fasst zusammen, was der Referent im Vortrag selbst hervorhob. Es 
 | Das Entscheidende: trennen, ob die Strategie oder die Kommunikation darüber wirkt | keine | D, <span class="zeit">[Aufn. 45:08]</span> bis <span class="zeit">[Aufn. 45:27]</span> | Abschnitt [6.1](#sec-endogen) |
 | Was die Ergebnisse nicht sagen (kein Beweis für Wirkung, keine Aussage über gute Regeln, keine Aussage über Unternehmen ohne genannte Regeln) und was sie sagen | keine | D, <span class="zeit">[Aufn. 50:25]</span> bis <span class="zeit">[Aufn. 51:21]</span>, Folie 34 | Abschnitt [6.4](#sec-grenzen) |
 | Drei Dinge zum Mitnehmen: genannte Regeln sind nützliche Information, Sprachmodelle können messen, was Texte sagen, andere stehen vor derselben Wahl | keine | D, <span class="zeit">[Aufn. 51:25]</span> bis <span class="zeit">[Aufn. 52:54]</span>, Folie 35 | Abschnitt [7.1](#sec-mitnahme) |
+
+<a id="chap-weitere-uebungen"></a>
+
+## 11 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 11.1 Aufgaben
+
+1.  Entscheide, ob es eine Entscheidung oder eine Regel ist, und bei Regeln, ob Prinzip, Priorität oder Plan: (a) „Letztes Jahr haben wir drei Firmen gekauft.“ (b) „Wir halten unsere Schulden niedrig genug, um flexibel zu bleiben.“ (c) „Zuerst das eigene Geschäft, dann Zukäufe.“ (d) „Wir werden die Forschungsausgaben erhöhen.“
+
+2.  Ein Unternehmen hätte nur fünf Verwendungen. Wie viele Fragen zu Prioritäten und zu Plänen entstünden?
+
+3.  Beantworte nach den Regeln des Modells mit Ja oder Nein: „Stellt das Management Forschung vor Dividenden?“ (a) Chef: „Forschung hat Vorrang, danach kommt die Dividende.“ (b) Chef: „Wir haben im letzten Jahr mehr in Dividenden als in Forschung gesteckt.“ (c) Ein Analyst fragt, ob Forschung vor Dividenden steht, der Chef weicht aus.
+
+4.  Von 20 000 Antworten sind 2 % Ja der Menschen. Ein Modell hat Recall 90 % und Precision 80 %. Berechne TP, FN, FP, die Trefferquote und die Trefferquote eines Immer-Nein-Modells.
+
+5.  Der Koeffizient des Index für die Forschungsausgaben ist 0,0090 (Anteil am Vermögen), das typische Unternehmen gibt 4 % des Vermögens aus. Um wie viele Prozentpunkte und um wie viel Prozent steigen die Ausgaben je Indexpunkt?
+
+6.  Ein Koeffizient ist $-0{,}0064$ mit $t=-4{,}24$. Berechne den Standardfehler. Ist das Ergebnis auf dem 1-Prozent-Niveau deutlich (Schwelle $\lvert t\rvert\approx2{,}58$, bei großen Stichproben)?
+
+7.  Der Koeffizient für die Kapitalrendite ist 0,0030 je Indexpunkt. Welche Änderung ergibt sich bei einem Sprung des Index von 2,0 auf 5,0, und warum ist das nur eine Schätzung im beobachteten Bereich?
+
+8.  Prognosefehler bei Unternehmen mit internem Nachfolger vor/nach dem Wechsel: 0,30/0,22. Bei Vergleichsunternehmen ohne Wechsel: 0,30/0,28. Berechne den Differenz-in-Differenzen-Effekt und nenne die nötige Annahme.
+
+9.  Welche Aussagen sind durch den Vortrag gedeckt? (a) Wer Regeln nennt, wird dadurch besser. (b) Genannte Regeln enthalten Information über künftiges Verhalten, die Entscheidungen und Zahlen nicht erklären. (c) Unternehmen mit niedrigem Index haben keine Regeln. (d) Der Index misst nicht, ob eine Regel gut ist.
+
+10. Von 50 000 Antworten sind 1 % Ja der Menschen. Ein Modell hat Recall 80 % und erzeugt bei 0,5 % der Nein-Antworten ein falsches Ja. Berechne TP, FN, FP, Precision, $F_1$ und die Trefferquote.
+
+11. Der Recall 80 % wurde an 120 Ja-Fällen gemessen. Berechne die Standardabweichung $\sqrt{x(1-x)/n}$ und ein ungefähres 95-Prozent-Intervall ($\pm1{,}96$ Standardabweichungen). Welche Annahme steckt darin?
+
+12. Angenommen (hypothetisch, klassisches additives Messfehlermodell), der wahre Index hat die Varianz 4 und das Rauschen die Varianz 1. Berechne die Dämpfung $\lambda$ und die gemessene Steigung, wenn die wahre $0{,}5$ ist.
+
+13. Unternehmen A hat die Indexwerte $1,2,3$ und die Ergebnisse $2,3,4$, Unternehmen B die Indexwerte $4,5,6$ und die Ergebnisse $6,7,8$. Berechne die Steigung (a) aller sechs Punkte, (b) mit Unternehmens-Effekt. Wie lesen Sie den Unterschied?
+
+14. Der Koeffizient für die Kapitalrendite mit Unternehmens-Effekt ist 0,0034 je Indexpunkt, die Standardabweichung des Index 2,39. Wie groß ist der Effekt je Standardabweichung (Euro je 100 Euro Kapital), und wie viel sind es für drei Punkte?
+
+15. Beurteile: (a) „Die Marktbewertung stieg, also verdienten die Unternehmen in der Krise mehr.“ (b) „Die Marge war nicht besser, also war die höhere Bewertung ein Irrtum.“ (c) „Es gibt einen einzigen Schock, also sind etwa 5 000 Unternehmen 5 000 unabhängige Beobachtungen.“
+
+#### Lösungen
+
+1.  (a) Entscheidung. (b) Regel, Prinzip. (c) Regel, Priorität. (d) Regel, Plan.
+
+2.  Prioritäten: $5\cdot4+5=25$. Pläne: $5\cdot2=10$.
+
+3.  (a) Ja: Rangfolge, auf die Zukunft gerichtet. (b) Nein: Vergangenheit, sagt zudem das Gegenteil. (c) Nein: Es gibt keine Aussage des Managements, nur eine Frage.
+
+4.  Ja: $0{,}02\cdot20\,000=400$. TP $=0{,}9\cdot400=360$, FN $=40$. Precision 80 %: $\mathrm{FP}=360\cdot0{,}2/0{,}8=90$. Fehler $130$, Trefferquote $1-130/20\,000=99{,}35\,\%$. Immer-Nein-Modell: $1-0{,}02=98\,\%$. Der Abstand zwischen 99,35 und 98 % ist klein, obwohl das Modell viele Ja findet.
+
+5.  0,0090 sind 0,9 Prozentpunkte des Vermögens. Relativ: $0{,}9/4=22{,}5\,\%$.
+
+6.  $\mathrm{SE}=0{,}0064/4{,}24\approx0{,}0015$. $\lvert t\rvert=4{,}24>2{,}58$: auf dem 1-Prozent-Niveau deutlich.
+
+7.  $3{,}0\cdot0{,}0030=0{,}009$, also 0,9 Euro je 100 Euro Kapital. Die Regression wurde nur im Bereich der beobachteten Indexwerte geschätzt und ist linear. Darüber hinaus gibt es keine Aussage.
+
+8.  $\widehat{\delta}=(0{,}22-0{,}30)-(0{,}28-0{,}30)=-0{,}08+0{,}02=-0{,}06$. Annahme: Ohne Wechsel hätten beide Gruppen dieselbe Entwicklung genommen (parallele Trends), und es gab keine Antizipation. Dann misst $\widehat\delta$ die Wirkung des ganzen Wechsels. Für die Wirkung der Kommunikation allein braucht man zusätzlich die Annahme, dass der Wechsel nur über die Kommunikation wirkt.
+
+9.  Gedeckt sind (b) und (d). (a) ist eine Ursachenaussage, (c) eine Aussage über Unternehmen ohne genannte Regeln, beide sagt die Studie ausdrücklich nicht.
+
+10. Ja: $0{,}01\cdot50\,000=500$. $\mathrm{TP}=0{,}8\cdot500=400$, $\mathrm{FN}=100$. Nein: $49\,500$, $\mathrm{FP}=0{,}005\cdot49\,500\approx248$. Precision $400/648\approx0{,}62$, Recall $0{,}8$, $F_1=2\cdot0{,}62\cdot0{,}8/(1{,}42)\approx0{,}70$. Trefferquote $1-(100+248)/50\,000\approx99{,}3\,\%$. Die Trefferquote klingt sehr gut, aber nur etwa 62 % der Modell-Ja stimmen.
+
+11. $\sqrt{0{,}8\cdot0{,}2/120}\approx0{,}0365$, das Intervall ist $80\,\%\pm7{,}2$ Prozentpunkte. Annahme: unabhängige Ja-Fälle und näherungsweise normalverteilter Anteil. Bei wenigen Fällen ist die Unsicherheit größer, bei abhängigen Fällen kann sie größer sein.
+
+12. $\lambda=4/(4+1)=0{,}8$, gemessen $0{,}5\cdot0{,}8=0{,}4$. Zufälliges Rauschen schwächt die Steigung ab.
+
+13. (a) $\sum(x-\bar x)(y-\bar y)=22$, $\sum(x-\bar x)^{2}=17{,}5$, Steigung $\approx1{,}26$. (b) Mit Unternehmens-Effekt ist in beiden Unternehmen $\tilde x=-1,0,1$ und $\tilde y=-1,0,1$, die Steigung ist $1$. Der Zusammenhang besteht auch innerhalb der Unternehmen, der gemeinsame Wert 1,26 ist zu groß, weil B auch ein höheres Niveau hat.
+
+14. $0{,}0034\cdot2{,}39\approx0{,}0081$, also etwa 0,81 Euro je 100 Euro Kapital je Standardabweichung. Für drei Punkte $3\cdot0{,}0034=0{,}0102$, also etwa 1,02 Euro.
+
+15. (a) Nein: Die Bewertung misst Erwartungen, die Marge das realisierte Ergebnis. (b) Nein: Eine Erwartung kann sich später erfüllen, die Folien zeigen es nicht. Der Befund betrifft die Wahrnehmung des Marktes. (c) Nein: Bei einem Schock, der alle trifft, sind die Unternehmen nicht unabhängig, die große Zahl täuscht Aussagekraft vor.
+
+### 11.2 Selbsttests mit Musterantworten
+
+**Die 67 Fragen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Nenne die sechs Verwendungen und unterscheide Entscheidung und Regel.
+>
+> 2.  Warum reicht Wörterzählen nicht? Nenne drei Gründe.
+>
+> 3.  Wie setzen sich die 67 Fragen zusammen, und wie läuft die Antwort des Modells ab?
+>
+> **Muster:** (1) Anlagen, Forschung, Übernahmen, Dividenden, Aktienrückkäufe, Schulden tilgen. Entscheidung: was getan wurde. Regel: was künftig unter welchen Umständen getan wird. (2) Gleiche Wörter bei entgegengesetzter Bedeutung, Vergangenheit statt Plan, Analysten statt Management. (3) $19+36+12$. Zitieren, begründen nur aus den Zitaten, Ja oder Nein, im Zweifel Nein.
+
+**Look-ahead und Kontamination**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum hat ein Immer-Nein-Modell hier 96,5 % Treffer, und warum ist das nutzlos?
+>
+> 2.  Definiere Precision, Recall und $F_1$. Welche der beiden Zahlen 97 % und 95 % ist welche?
+>
+> 3.  Warum fällt die Precision bei selteneren Ja-Fällen, obwohl der Detektor gleich bleibt?
+>
+> 4.  Nenne drei Gründe, warum die Prüfung mit 13 400 Antworten weniger aussagt, als die Zahl vermuten lässt.
+>
+> **Muster:** (1) Nur 3,5 % der Antworten sind Ja, es irrt nur bei diesen, findet aber kein einziges Ja (Recall 0). (2) Precision $=\mathrm{TP}/(\mathrm{TP}+\mathrm{FP})$ ist 97 %, Recall $=\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})$ ist 95 %. (3) Bei gleicher Untergrundrate $f$ wird der Anteil der falsch positiven an allen Modell-Ja größer, wenn es weniger echte Ja gibt. (4) Nur 469 Ja-Fälle, keine Auswertung je Frage, abhängige Antworten innerhalb eines Calls, unklare Trennung von Abstimmen und Prüfen, menschliche Referenz nicht fehlerfrei.
+
+**Statistische Signifikanz und wirtschaftliche Relevanz**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was bedeutet $\beta$ in der Regression, und was die $t$-Statistik?
+>
+> 2.  Warum ist der Test mit Unternehmens-Effekt strenger?
+>
+> 3.  Warum kann ein großer $t$-Wert zu einem kleinen Effekt gehören?
+>
+> **Muster:** (1) Änderung des Ergebnisses je Indexpunkt bei sonst gleichen Kontrollen. $t=\hat\beta/\mathrm{SE}$, Verhältnis von Signal zu Rauschen, großer Betrag heißt stärkere Evidenz gegen „wahrer Wert null“. (2) Feste Eigenschaften des Unternehmens fallen heraus, nur die Änderung innerhalb des Unternehmens zählt. (3) Bei unabhängigen Beobachtungen gilt $\mathrm{SE}\propto1/\sqrt{N}$: Bei sehr vielen Beobachtungen ist das Rauschen klein, auch ein winziger Effekt hebt sich ab. Die Größe sagt $\hat\beta$, der Betrag von $t$ nur, wie gut sich der Koeffizient mit null verträgt.
+
+**Krise: Marktbewertung gegen tatsächliche Leistung**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was bedeuten Koeffizient und $t$-Statistik?
+>
+> 2.  Warum ist die Aussage „1,4 % mehr Ausgaben“ problematisch?
+>
+> 3.  Warum ist der Vergleich desselben Unternehmens über die Zeit strenger?
+>
+> 4.  Welches Ergebnis ist am unsichersten, und warum?
+>
+> **Muster:** (1) Änderung des Ergebnisses je Indexpunkt, und wie gut sie sich mit null verträgt ($t=\beta/\mathrm{SE}$, großer Betrag: stärkere Evidenz gegen null, kein Beweis für Modell oder Ursache). (2) Es sind 1,36 Prozentpunkte des Vermögens, etwa $+54\,\%$ gegenüber dem Typischen. (3) Feste Eigenschaften des Unternehmens (zum Beispiel gutes Management) erklären dann nichts. (4) Die Krise (Frage 4), weil es nur ein Ereignis mit mäßiger statistischer Stärke ist.
+
+**Wie sicher ist das?**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was ist Endogenität? Nenne ein Beispiel.
+>
+> 2.  Warum helfen Ruhestandswechsel zu internen Nachfolgern?
+>
+> 3.  Was sagen die Ergebnisse *nicht*?
+>
+> **Muster:** (1) Die erklärende Größe hängt mit dem Fehlerterm zusammen, $\mathrm{Cov}(X,\varepsilon)\ne0$, zum Beispiel weil ein dritter Faktor beides erklärt (gutes Management macht klare Regeln und gute Leistung). Selbstwahl allein genügt nicht. (2) Die Strategie ändert sich dann vermutlich wenig, die Kommunikation schon. Das ist eine Annahme und kein Beweis. Parallele Trends allein isolieren die Wirkung der Kommunikation nicht, es braucht zusätzlich, dass der Wechsel nur über die Kommunikation wirkt. (3) Kein Beweis, dass Regeln wirken, keine Aussage über gute Regeln, keine Aussage über Unternehmen ohne genannte Regeln.
+
+### 11.3 Rechenbeispiele und weitere Ergänzungen
+
+**Regressionen lesen**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Aus Tabelle 2 (Folie 23)
+> Koeffizient $0{,}0136$, $t=17{,}54$, also $\mathrm{SE}=0{,}0136/17{,}54=0{,}00078$ bei $N=42\,672$. Die Bedeutung: 1,36 Euro mehr Ausgaben je 100 Euro Vermögen. Das ist auf dem 1-Prozent-Niveau deutlich, weil $t\gg2{,}58$.
+
+### 11.4 Weitere Abbildungen
+
+**Die Konfusionsmatrix**
+
+<figure>
+
+<img src="/abbildungen/wissenschaftsforum/2026-12-16-capital-allocation-playbooks/zusatz-01.svg" alt="Konfusionsmatrix der Validierung, rekonstruiert aus den Folien 16 und 17 (eigene Zeichnung, auf ganze Zahlen gerundet)." loading="lazy" />
+
+<figcaption>
+
+Abbildung 11.1: Konfusionsmatrix der Validierung, rekonstruiert aus den Folien 16 und 17 (eigene Zeichnung, auf ganze Zahlen gerundet).
+
+</figcaption>
+
+</figure>
+
+**Wie sicher ist das?**
+
+<figure>
+
+<img src="/abbildungen/wissenschaftsforum/2026-12-16-capital-allocation-playbooks/zusatz-02.svg" alt="Differenz-in-Differenzen mit erfundenen Zahlen (eigene Zeichnung). Die graue Linie zeigt, was ohne das Ereignis passiert wäre. Der Effekt ist der Abst" loading="lazy" />
+
+<figcaption>
+
+Abbildung 11.2: Differenz-in-Differenzen mit erfundenen Zahlen (eigene Zeichnung). Die graue Linie zeigt, was ohne das Ereignis passiert wäre. Der Effekt ist der Abstand der Behandlungsgruppe von dieser Linie nach dem Ereignis.
+
+</figcaption>
+
+</figure>
+
+### 11.5 Wissensfragen mit Antworten
+
+| Frage | Antwort |
+|:---|:---|
+| Nenne die sechs Verwendungen. | Anlagen, Forschung, Übernahmen, Dividenden, Aktienrückkäufe, Schulden tilgen. |
+| Entscheidung gegen Regel? | Entscheidung: was getan wurde. Regel: was künftig unter welchen Umständen getan wird (Prinzip, Priorität, Plan). |
+| Wie setzen sich die 67 Fragen zusammen? | $19+36+12$. $36=6\cdot5+6$, $12=6\cdot2$. |
+| Warum ist 99,7 % Trefferquote nicht aussagekräftig? | Ein Immer-Nein-Modell hat 96,5 %, weil nur 3,5 % Ja sind. Precision (97 %) und Recall (95 %) zählen. |
+| Was misst der Index nicht? | Nicht, ob die Regeln gut sind, nur wie ausdrücklich sie genannt werden. |
+| Was sagt ein großer Betrag von $t$? | Stärkere Evidenz gegen „wahrer Wert null“ unter den Modellannahmen, nicht die Größe des Effekts, nicht Kausalität. Die Größe steht im Koeffizienten. |
+| Marktbewertung gegen Leistung in der Krise? | Höhere Bewertung, aber nicht bessere operative Marge: Erwartung, nicht bewiesene Leistung. |
+| Wie viele Euro Gewinn bringen drei Indexpunkte je 100 Euro? | $3\cdot0{,}26=0{,}78$, etwa $+0{,}80$ Euro (7,50 nach etwa 8,30). |
+| Warum Zusammenhang, nicht Ursache? | Endogenität, $\mathrm{Cov}(X,\varepsilon)\ne0$: zum Beispiel ein dritter Faktor (gutes Management), der beides erklärt. Ruhestandswechsel zu Insidern sind eine Idee dagegen, noch offen. |
+| Was sagen die Ergebnisse und was nicht? | Sagen: Regeln enthalten zusätzliche Information. Nicht: Regeln wirken, sind gut, fehlen bei anderen. |

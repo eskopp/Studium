@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 15.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
-weight: 1
+title: "Vorlesung 15.12.2026: Kreiselbewegung, Stabilität freier Drehachsen und Elastizität"
+description: "Drehmomentfreier und schwerer Kreisel mit Präzession, Stabilität freier Drehachsen, Kreiselkompass, die Erde als Kreisel und das Hookesche Gesetz mit Querkontraktion, Kompression und Scherung."
+weight: 2
+datum: 2026-12-15
 ---
 
 - **Thema:** Kreiselbewegung, Stabilität freier Drehachsen und Elastizität
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1193,3 +1198,381 @@ Folgende Aussagen habe ich selbst nachgerechnet:
 - Zahlenwerte aus der Literatur: Elastizitätsmodul von Stahl $210\,\mathrm{GPa}$ und Poissonzahl $0{,}3$ (gängige Näherungswerte, nur in den Übungsaufgaben benutzt).
 
 Die Folien und Tafelbilder gehören dem Dozenten beziehungsweise den genannten Autoren. Die Lizenz des Repositories gilt nicht für sie.
+
+<a id="chap-weitere-uebungen"></a>
+
+## 12 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 12.1 Übungsaufgaben mit ausführlichen Musterlösungen
+
+Die Aufgaben sind eigene Aufgaben zum Stoff dieser Stunde. Sie stammen nicht vom Dozenten, und es sind keine Aufgaben aus bewerteten Übungsblättern. Sie wiederholen nicht die Selbsttests und nicht die Rechenbeispiele aus dem Text. Alle Zahlenwerte habe ich mit einem Programm nachgerechnet. Der Elastizitätsmodul von Stahl ($210\,\mathrm{GPa}$), von Aluminium ($70\,\mathrm{GPa}$) und die Poissonzahl von Stahl ($0{,}3$) sind gängige Literaturwerte, die in der Vorlesung nicht genannt wurden. Versuche jede Aufgabe zuerst ohne die Lösung.
+
+#### Aufgaben
+
+1.  <a id="aufg-kreisel"></a>**Spielkreisel.** Ein Spielkreisel hat die Masse $m=0{,}050\,\mathrm{kg}$ und das Trägheitsmoment $I=2{,}0\cdot10^{-5}\,\mathrm{kg\,m^2}$ um seine Figurenachse. Sein Massenmittelpunkt liegt $r=0{,}030\,\mathrm{m}$ über der Spitze, auf der er steht. Er dreht mit $20\,\mathrm{Hz}$ um seine Figurenachse und steht schräg.
+
+    1.  Berechne $\omega$, den Drehimpuls $L$ und die Präzessionskreisfrequenz $\omega_P$.
+
+    2.  Wie groß ist die Umlaufdauer der Präzession? Wie ändert sie sich, wenn die Drehfrequenz auf $40\,\mathrm{Hz}$ steigt?
+
+    3.  Prüfe die Bedingung $\omega_P\ll\omega$. Der Kreisel habe zusätzlich das Trägheitsmoment $I_1=3{,}0\cdot10^{-5}\,\mathrm{kg\,m^2}$ bezüglich einer Querachse durch den Aufhängepunkt und stehe unter $\vartheta=30^\circ$ zur Vertikalen. Vergleiche mit der exakten langsamen Lösung der Gleichung $I_1\cos\vartheta\,\omega_P^2-I\omega\,\omega_P+m g r=0$.
+
+2.  **Stabilität eines Quaders.** Ein Quader der Masse $m=0{,}50\,\mathrm{kg}$ hat die Kanten $0{,}050\,\mathrm{m}$, $0{,}10\,\mathrm{m}$ und $0{,}25\,\mathrm{m}$. Für eine Achse parallel zu einer Kante gilt $I=m(y^2+z^2)/12$, mit $y$ und $z$ als Längen der beiden anderen Kanten.
+
+    1.  Bestimme $I_a<I_b<I_c$ und die Hilfsgrößen $A$, $B$, $C$.
+
+    2.  Der Quader dreht nahe der Achse mit dem *kleinsten* Trägheitsmoment mit $20\,\mathrm{s^{-1}}$. Berechne Kreisfrequenz und Schwingungsdauer der kleinen Störung.
+
+    3.  Er dreht nun nahe der Achse mit dem *mittleren* Trägheitsmoment mit $\omega_b=20\,\mathrm{s^{-1}}$ und $\omega_c(0)=0$. Berechne die Wachstumsrate $\lambda$ und die Zeit, in der eine Störung auf das Zehnfache wächst.
+
+3.  **Aluminiumstab.** Ein Aluminiumstab ($E=70\,\mathrm{GPa}$) hat die Länge $L=0{,}50\,\mathrm{m}$ und den Durchmesser $d=8{,}0\,\mathrm{mm}$. Er wird mit $F=2{,}0\,\mathrm{kN}$ gezogen.
+
+    1.  Berechne $\sigma$, $\varepsilon$ und $\Delta L$.
+
+    2.  Berechne die Federkonstante $k$ des Stabes.
+
+4.  **Schub.** Ein Stahlblock ($E=210\,\mathrm{GPa}$, $\mu=0{,}3$) hat die Seitenfläche $5{,}0\,\mathrm{cm}\times5{,}0\,\mathrm{cm}$ und die Höhe $h=5{,}0\,\mathrm{cm}$. Auf die Deckfläche wirkt tangential die Kraft $1{,}0\,\mathrm{kN}$, die Grundfläche ist festgehalten.
+
+    1.  Berechne die Schubspannung, den Schubmodul und den Scherwinkel.
+
+    2.  Um welche Strecke verschiebt sich die Deckfläche gegen die Grundfläche?
+
+5.  **Kompression.** Ein Stahlklotz wird allseitig mit dem Überdruck $100\,\mathrm{MPa}$ belastet (Daten wie in Aufgabe 4). Berechne die relative Volumenänderung.
+
+6.  **Erde.** Um welchen Winkel ändert sich der Präzessionsazimut der Erdachse in $100$ Jahren, wenn die Periode $25\,850$ Jahre beträgt? Wie groß ist dann der räumliche Winkel zwischen der Achsenrichtung zu Beginn und nach $100$ Jahren (Neigung der Achse zum Pol der Ekliptik $23{,}5^\circ$)? Vergleiche den Azimutwinkel mit der Drehung der Erde in einer Sekunde.
+
+7.  **Fehler finden.** Ein Mitstudent schreibt: „Weil $\boldsymbol{M}\parallel\boldsymbol{L}$ ist, ändert sich $\boldsymbol{L}$ nur im Betrag.“ Und: „Der Quader stellt sich nach dem Umkippen auf die Achse des kleinsten Trägheitsmoments ein.“ Und: „Der Kreiselkompass zeigt zum magnetischen Nordpol.“ Finde und korrigiere die Fehler.
+
+#### Musterlösungen
+
+**Zu Aufgabe 1.**
+
+1.  Die Kreisfrequenz ist $\omega=2\pi\cdot20\,\mathrm{s^{-1}}=125{,}7\,\mathrm{s^{-1}}$. Der Drehimpuls ist $L=I\omega=2{,}0\cdot10^{-5}\cdot125{,}7\,\mathrm{kg\,m^2/s}=2{,}51\cdot10^{-3}\,\mathrm{kg\,m^2/s}$. Der Kreisel steht schräg, deshalb ist das Drehmoment $M=m g r\sin\alpha$ und $\left|\mathrm{d}\boldsymbol{L}\right|=L\sin\alpha\,\mathrm{d}\varphi$. Der Faktor $\sin\alpha$ kürzt sich, und es bleibt $\omega_P=m g r/(I\omega)=0{,}050\cdot9{,}81\cdot0{,}030/(2{,}51\cdot10^{-3})\,\mathrm{s^{-1}}=5{,}85\,\mathrm{s^{-1}}$.
+
+2.  $T=2\pi/\omega_P=1{,}07\,\mathrm{s}$. Bei $40\,\mathrm{Hz}$ verdoppelt sich $\omega$, also halbiert sich $\omega_P$ auf $2{,}93\,\mathrm{s^{-1}}$, und die Umlaufdauer verdoppelt sich auf $2{,}15\,\mathrm{s}$.
+
+3.  $\omega_P/\omega=5{,}85/125{,}7=0{,}047$, also $4{,}7\,\%$. Die Näherung ist noch brauchbar, aber nicht genau. Die exakte Gleichung ist $I_1\cos\vartheta\,\omega_P^2-I\omega\,\omega_P+m g r=0$ mit $I_1\cos30^\circ=2{,}60\cdot10^{-5}\,\mathrm{kg\,m^2}$, $I\omega=2{,}51\cdot10^{-3}\,\mathrm{kg\,m^2/s}$ und $m g r=1{,}47\cdot10^{-2}\,\mathrm{N\,m}$. Die kleine Lösung ist $6{,}26\,\mathrm{s^{-1}}$. Die Abweichung zur Näherung $5{,}85\,\mathrm{s^{-1}}$ beträgt $+7\,\%$. Das zeigt, dass $\omega_P/\omega\approx5\,\%$ nur eine grobe Genauigkeit liefert.
+
+Hinweis: Für die schräge Lage ($\sin\alpha\neq0$) kürzt sich $\sin\alpha$ in $M=m g r\sin\alpha$ gegen $\left|\mathrm{d}\boldsymbol{L}\right|=L\sin\alpha\,\mathrm{d}\varphi$. Die Formel $\omega_P=m g r/(I\omega)$ ist also für jeden Neigungswinkel gleich.
+
+**Zu Aufgabe 2.**
+
+1.  Achse parallel zur $0{,}25$-Kante: $I=0{,}5\,(0{,}05^2+0{,}10^2)/12=5{,}21\cdot10^{-4}\,\mathrm{kg\,m^2}$. Achse parallel zur $0{,}10$-Kante: $I=0{,}5\,(0{,}05^2+0{,}25^2)/12=2{,}71\cdot10^{-3}\,\mathrm{kg\,m^2}$. Achse parallel zur $0{,}05$-Kante: $I=0{,}5\,(0{,}10^2+0{,}25^2)/12=3{,}02\cdot10^{-3}\,\mathrm{kg\,m^2}$. Also $I_a=5{,}21\cdot10^{-4}$, $I_b=2{,}71\cdot10^{-3}$, $I_c=3{,}02\cdot10^{-3}$ (alles in $\,\mathrm{kg\,m^2}$). Damit $A=(I_b-I_c)/I_a=-0{,}600$, $B=(I_a-I_c)/I_b=-0{,}923$, $C=(I_a-I_b)/I_c=-0{,}724$.
+
+2.  Nahe der $a$-Achse ist $\ddot\omega_b+BC\,\omega_a^2\,\omega_b=0$. Die Kreisfrequenz ist $\sqrt{BC}\,\omega_a=\sqrt{0{,}668}\cdot20\,\mathrm{s^{-1}}=16{,}4\,\mathrm{s^{-1}}$. Die Schwingungsdauer ist $T=2\pi/16{,}4\,\mathrm{s}=0{,}384\,\mathrm{s}$. Ich habe das numerisch mit den vollständigen Eulerschen Gleichungen gegengeprüft: $T=0{,}384\,\mathrm{s}$.
+
+3.  Nahe der $b$-Achse ist $\ddot\omega_a-AC\,\omega_b^2\,\omega_a=0$. Es ist $AC=0{,}434$, $\sqrt{AC}=0{,}659$, also $\lambda=\sqrt{AC}\,\omega_b=13{,}2\,\mathrm{s^{-1}}$. Mit $\omega_c(0)=0$ ist $\dot\omega_a(0)=0$, also $\omega_a(t)=\omega_a(0)\cosh(\lambda t)$. Das Zehnfache ist erreicht bei $t=\operatorname{arcosh}(10)/\lambda=2{,}993/13{,}2\,\mathrm{s}=0{,}227\,\mathrm{s}$. Die numerische Lösung ergibt bei diesem Zeitpunkt den Faktor $10{,}0$.
+
+**Zu Aufgabe 3.**
+
+1.  Der Querschnitt ist $A=\pi d^2/4=5{,}03\cdot10^{-5}\,\mathrm{m^2}$. Die Spannung ist $\sigma=F/A=2000/5{,}03\cdot10^{-5}\,\mathrm{Pa}=39{,}8\,\mathrm{MPa}$. Die Dehnung ist $\varepsilon=\sigma/E=39{,}8\cdot10^{6}/70\cdot10^{9}=5{,}68\cdot10^{-4}$. Die Verlängerung ist $\Delta L=\varepsilon L=0{,}284\,\mathrm{mm}$.
+
+2.  $k=EA/L=70\cdot10^9\cdot5{,}03\cdot10^{-5}/0{,}50\,\mathrm{N/m}=7{,}04\cdot10^{6}\,\mathrm{N/m}$. Probe: $F/k=2000/7{,}04\cdot10^6\,\mathrm{m}=0{,}284\,\mathrm{mm}$.
+
+**Zu Aufgabe 4.**
+
+1.  Fläche $A=0{,}050\cdot0{,}050\,\mathrm{m^2}=2{,}5\cdot10^{-3}\,\mathrm{m^2}$. Schubspannung $\tau=F/A=1000/2{,}5\cdot10^{-3}\,\mathrm{Pa}=0{,}40\,\mathrm{MPa}$. Schubmodul $G=E/\bigl(2(1+\mu)\bigr)=210/2{,}6\,\mathrm{GPa}=80{,}8\,\mathrm{GPa}$. Scherwinkel $\alpha=\tau/G=0{,}40\cdot10^6/80{,}8\cdot10^9=4{,}95\cdot10^{-6}$.
+
+2.  Die Verschiebung der Deckfläche ist $\Delta x=\alpha\,h=4{,}95\cdot10^{-6}\cdot0{,}050\,\mathrm{m}=2{,}5\cdot10^{-7}\,\mathrm{m}=0{,}25\,\mathrm{\mu m}$ (kleine Winkel, $\tan\alpha\approx\alpha$).
+
+**Zu Aufgabe 5.** Das Kompressionsmodul ist $K=E/\bigl(3(1-2\mu)\bigr)=210/1{,}2\,\mathrm{GPa}=175\,\mathrm{GPa}$. Aus $K=-p/(\Delta V/V)$ folgt $\Delta V/V=-p/K=-100\cdot10^6/175\cdot10^9=-5{,}7\cdot10^{-4}$. Das Volumen sinkt um $0{,}057\,\%$. Die Kompressibilität ist $\kappa=5{,}71\cdot10^{-12}\,\mathrm{Pa^{-1}}$, und $\kappa\,p=5{,}7\cdot10^{-4}$ bestätigt das Ergebnis.
+
+**Zu Aufgabe 6.** Der Präzessionsazimut ändert sich in $100$ Jahren um $\Delta=360^\circ\cdot100/25\,850=1{,}39^\circ$. Das ist der Umlaufwinkel auf dem Präzessionskegel. Der räumliche Winkel $\gamma$ zwischen den beiden Achsenrichtungen ist kleiner, weil die Achse auf einem Kegel mit dem halben Öffnungswinkel $\varepsilon=23{,}5^\circ$ läuft. Für zwei Punkte auf dem Kegel gilt $\cos\gamma=\cos^2\varepsilon+\sin^2\varepsilon\,\cos\Delta$, also $\gamma=2\arcsin\bigl(\sin\varepsilon\,\sin(\Delta/2)\bigr)\approx\sin\varepsilon\cdot\Delta=0{,}399\cdot1{,}39^\circ=0{,}55^\circ$. In einer Sekunde dreht sich die Erde um $360^\circ/86\,164=4{,}18\cdot10^{-3}$ Grad, das sind $15{,}0''$. Der Azimut der Präzession in $100$ Jahren entspricht der Eigenrotation in etwa $5{,}5$ Minuten. Das zeigt noch einmal, dass $\omega_P\ll\omega$ ist.
+
+**Zu Aufgabe 7.**
+
+1.  „$\boldsymbol{M}\parallel\boldsymbol{L}$, $\boldsymbol{L}$ ändert nur den Betrag“ ist falsch. Es gilt $\boldsymbol{M}\perp\boldsymbol{L}$, und $\mathrm{d}\boldsymbol{L}=\boldsymbol{M}\,\mathrm{d}t$ steht senkrecht auf $\boldsymbol{L}$. Der Betrag $L$ bleibt konstant, nur die Richtung ändert sich. Wäre $\boldsymbol{M}\parallel\boldsymbol{L}$, würde nur der Betrag wachsen, und es gäbe keine Präzession.
+
+2.  Die Aussage ist falsch für einen idealen Körper. Die Drehung um die Achse mit dem mittleren Trägheitsmoment ist instabil, aber der Körper schlägt periodisch um und stellt sich nicht auf die $a$-Achse ein (Drehimpuls und Energie bleiben erhalten). Bei Energieverlust strebt die Drehung zur Achse mit dem *größten* Trägheitsmoment, nicht zur Achse mit dem kleinsten.
+
+3.  Der Kreiselkompass zeigt nach *geographisch* Nord, nicht zum magnetischen Nordpol. Die Vorlesung idealisiert das als Richtung der Erdachse, genauer ist es die horizontale Nordrichtung (Meridian), außerhalb des Äquators nicht dieselbe Richtung wie die Erdachse.
+
+<a id="sec-formeln"></a>
+
+### 12.2 Selbsttests mit Musterantworten
+
+**Typische Fehler**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Nenne eine Bewegung, die auch beim drehmomentfreien Kreisel auftritt, und eine, die nur beim schweren Kreisel auftritt. (b) In welche Richtung ändert sich $\boldsymbol{L}$, wenn ein Drehmoment $\boldsymbol{M}$ wirkt? (c) Wann sind $\boldsymbol{L}$ und $\boldsymbol{\omega}$ parallel?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) Die Nutation tritt auch beim drehmomentfreien Kreisel auf, die Präzession nur beim schweren Kreisel (mit Drehmoment). (b) In Richtung von $\boldsymbol{M}$, denn $\mathrm{d}\boldsymbol{L}=\boldsymbol{M}\,\mathrm{d}t$. (c) Wenn die Drehachse eine Hauptträgheitsachse ist oder der Körper kugelsymmetrisch ist.
+
+**Mathematisch: Warum bleibt $\boldsymbol{L}$ fest, und was nutiert?**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Warum bleibt die Drehimpulsachse beim kardanisch aufgehängten Kreisel im Raum fest? (b) Warum kann man die momentane Drehachse mit der Farbscheibe sichtbar machen? (c) In welchem Sinn ist „kräftefrei“ für den kardanischen Kreisel richtig, in welchem nicht?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) Alle drei Achsen schneiden sich im Massenmittelpunkt, es gibt kein Drehmoment, also gilt $\mathrm{d}\boldsymbol{L}/\mathrm{d}t=\boldsymbol{0}$. (b) Nahe dem Durchstoßpunkt der momentanen Drehachse ist die Bahngeschwindigkeit $v=\omega r$ klein, dort verwischen die Farben nicht. (c) Richtig für die *resultierende* Kraft (null, der Massenmittelpunkt ruht). Nicht richtig im Sinn „keine einzelnen Kräfte“: Die Schwerkraft und die Lagerkräfte wirken und heben sich auf. Entscheidend ist, dass das resultierende Drehmoment um den Massenmittelpunkt verschwindet.
+
+**Typische Fehler**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Wie lautet die Präzessionskreisfrequenz (für geneigte und waagerechte Achse), und was passiert, wenn man die Eigendrehzahl verdreifacht? (b) Warum ist $\boldsymbol{M}\perp\boldsymbol{L}$ und nicht $\boldsymbol{M}\parallel\boldsymbol{L}$? (c) Warum fällt das drehende Rad nicht?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) $\omega_P=M/(I\omega\sin\alpha)=mgr/(I\omega)$, für waagerechte Achse $M/(I\omega)$. Bei dreifacher Drehzahl wird $\omega_P$ auf ein Drittel kleiner. (b) $\boldsymbol{M}=\boldsymbol{r}\times m\boldsymbol{g}$ steht senkrecht auf $\boldsymbol{r}$, und $\boldsymbol{L}$ zeigt entlang von $\boldsymbol{r}$. (c) Das Drehmoment ändert $\boldsymbol{L}$ nur seitlich, $\mathrm{d}\boldsymbol{L}=\boldsymbol{M}\,\mathrm{d}t$ steht senkrecht auf $\boldsymbol{L}$. Die Achse wandert waagerecht im Kreis, statt nach unten zu kippen.
+
+**Was passiert danach? Korrektur zur Tafel**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Welche der drei Hauptachsen ist instabil, und woran sieht man das in der Gleichung? (b) Warum sind $A$, $B$, $C$ alle kleiner oder gleich null? (c) Was bedeutet „nahezu gleich $b$-Achse“? (d) Stellt sich ein idealer Körper nach dem Umkippen auf die $a$-Achse ein?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) Die mittlere ($b$-Achse). Die Gleichung der Störung hat ein Minus, $\ddot\omega_a-AC\,\omega_b^2\,\omega_a=0$, die Lösung ist eine Exponentialfunktion. Bei den anderen steht ein Plus, die Lösung ist eine Schwingung. (b) Weil $I_a<I_b<I_c$: In jedem Zähler wird von einem kleineren Trägheitsmoment ein größeres abgezogen, die Differenz ist negativ, und die Nenner sind positiv. (c) Die Komponente entlang der $b$-Achse ist groß, die beiden anderen sind klein gegen sie. (d) Nein. Der ideale Körper schlägt periodisch um. Nur bei Energieverlust strebt er gegen die $c$-Achse.
+
+**Typische Fehler**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Was heißt „unter Zwang“? (b) Wohin zeigt die Kreiselachse eines Kreiselkompasses nach dem Einstellen? (c) Welche Komponente von $\boldsymbol{M}$ dreht den Kreisel, und um welche Achse?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) Der Kreisel kann sich nur um die Achse $B$ drehen, deren Lage an die drehende Plattform gebunden ist. (b) Zur Drehachse der Plattform. Auf der Erde ist das in der idealisierten Darstellung der Vorlesung der geographische Norden (Erdachse), ein technischer Kompass zeigt die horizontale Nordrichtung (Meridian). (c) Die Komponente $\boldsymbol{M}_\parallel$ parallel zur $B$-Achse dreht den Kreisel um die $B$-Achse.
+
+**Zahlen zum Prüfen**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Warum präzediert die Erdachse? (b) Würde sie auch bei einer idealen Kugel präzedieren? (c) Warum zeigt die Erdachse im Jahr $14\,850$ n. Chr. nicht mehr zum Polarstern?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) Die Sonne (und der Mond) üben auf den geneigten Äquatorwulst ein Drehmoment aus, die rotierende Erde weicht wie ein schwerer Kreisel senkrecht aus. (b) Nein, bei einer idealen Kugel heben sich die Drehmomente auf, es braucht den Äquatorwulst. (c) Weil die Erdachse einen Kegel beschreibt (Platonisches Jahr, $25\,850$ Jahre), zeigt sie nach rund der halben Periode (von 1950 bis 14 850 sind es $12\,900$ Jahre) in eine ganz andere Richtung.
+
+**Typische Fehler**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> \(a\) Wie unterscheiden sich Zugspannung und Schubspannung? (b) Wie lautet $\kappa$ in $E$ und $\mu$? (c) Was passiert jenseits der Fließgrenze? (d) Warum wird ein Gummibärchen beim Dehnen dünner, und was misst die Poissonzahl?
+
+> [!ERGAENZUNG] Musterantwort (eigene Ergänzung)
+> \(a\) Die Zugspannung $\sigma=F_\perp/A$ hat eine Kraft senkrecht zur Fläche, die Schubspannung $\tau=F_\parallel/A$ eine tangentiale. (b) $\kappa=3(1-2\mu)/E$. (c) Die Verformung ist plastisch, der Körper geht nach Wegnahme der Kraft nicht mehr in die Ausgangsform zurück, und das Hookesche Gesetz gilt nicht mehr. (d) Bei einer Längsdehnung zieht sich der Körper quer zusammen (Querkontraktion). Die Poissonzahl $\mu=-(\Delta D/D)/(\Delta L/L)$ misst das Verhältnis der relativen Querkontraktion zur relativen Dehnung.
+
+### 12.3 Rechenbeispiele und weitere Ergänzungen
+
+**Typische Fehler**
+
+> [!ACHTUNG] Vorsicht
+> - „Der Kreisel fällt nicht, weil die Schwerkraft nicht wirkt.“ Falsch: Die Schwerkraft wirkt und erzeugt das Drehmoment. Es ändert aber $\boldsymbol{L}$ in eine seitliche Richtung, deshalb weicht der Kreisel seitlich aus.
+>
+> - Nutation und Präzession gleichsetzen. Die Nutation ist das Nicken um die *Drehimpulsachse* und braucht kein Drehmoment, die Präzession ist das Wandern der Figurenachse um die *Vertikale* und braucht ein Drehmoment.
+>
+> - $\boldsymbol{L}\parallel\boldsymbol{\omega}$ ohne Prüfung annehmen. Das gilt nur auf einer Hauptachse oder bei Kugelsymmetrie.
+
+**Mathematisch: Warum bleibt $\boldsymbol{L}$ fest, und was nutiert?**
+
+> [!VERTIEFUNG] Freiwillige Vertiefung: Die Nutationsfrequenz des symmetrischen Kreisels
+> Für einen symmetrischen Kreisel gelte $I_a=I_b=I_1$ und $I_c=I_3$ (Figurenachse $c$), und es sei $\boldsymbol{M}=\boldsymbol{0}$. Die dritte Eulersche Gleichung sagt $\dot\omega_3=0$, also ist $\omega_3$ konstant. Die ersten beiden werden zu
+>
+> $$
+> \dot\omega_1=-\lambda\,\omega_2,\qquad
+>   \dot\omega_2=+\lambda\,\omega_1,\qquad
+>   \lambda=\frac{I_3-I_1}{I_1}\,\omega_3.
+> $$
+>
+> Die Komponenten $(\omega_1,\omega_2)$ drehen sich also im körperfesten System mit der Kreisfrequenz $\lambda$ im Kreis. Der Vektor $\boldsymbol{\omega}$ läuft auf einem Kegel um die Figurenachse. Im Raum läuft die Figurenachse auf einem Kegel um $\boldsymbol{L}$ mit der Kreisfrequenz $L/I_1$. Beide Aussagen sind Standardergebnisse (Herleitung über die Eulerwinkel), die in der Vorlesung am 9. Dezember mit dem Nutationskegel gezeigt, aber hier nicht neu hergeleitet wurden.
+
+**Was passiert danach? Korrektur zur Tafel**
+
+> [!VERTIEFUNG] Freiwillige Vertiefung: Warum die mittlere Achse? Eine Anschauung über Energie und Drehimpuls
+> Im körperfesten System sind zwei Größen erhalten: der Betrag des Drehimpulses ($L_a^2+L_b^2+L_c^2=L^2$, eine Kugel) und die Energie ($\sum L_i^2/2I_i=E$, ein Ellipsoid). Jede Bewegung des Vektors $\boldsymbol{L}$ liegt auf der Schnittkurve von Kugel und Ellipsoid. Nahe der Achse mit dem kleinsten oder größten Trägheitsmoment sind diese Schnittkurven kleine geschlossene Kurven um die Achse: Die Drehung bleibt in der Nähe. Nahe der mittleren Achse kreuzen sich die Schnittkurven (ein Sattelpunkt), und kleine Abweichungen laufen weit weg. Das ist die geometrische Entsprechung der Vorzeichen $+$ und $-$ in den drei Gleichungen oben. Weil diese Schnittkurven die ganze nichtlineare Bewegung beschreiben, folgt die Stabilität der Drehung um die Achse mit kleinstem oder größtem Trägheitsmoment auch ohne Linearisierung, und die Instabilität der mittleren Achse ebenso. Ich habe diese Anschauung nicht in der Vorlesung gesehen und nicht als Skizze ausgearbeitet, sie ist Standardstoff der Mechanik.
+
+**Was passiert danach? Korrektur zur Tafel**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): der Quader aus Aufgabe 2 in Kapitel 9
+> Ein homogener Quader der Masse $m=1{,}0\,\mathrm{kg}$ hat die Kanten $0{,}1\,\mathrm{m}$, $0{,}2\,\mathrm{m}$, $0{,}3\,\mathrm{m}$. Für die Achse parallel zu einer Kante gilt $I=m(y^2+z^2)/12$ mit den Längen $y$ und $z$ der beiden anderen Kanten.
+>
+> - Achse parallel zur $0{,}3$-Kante: $I=(0{,}1^2+0{,}2^2)/12=4{,}17\cdot10^{-3}\,\mathrm{kg\,m^2}$. Das ist $I_a$.
+>
+> - Achse parallel zur $0{,}2$-Kante: $I=(0{,}1^2+0{,}3^2)/12=8{,}33\cdot10^{-3}\,\mathrm{kg\,m^2}$. Das ist $I_b$.
+>
+> - Achse parallel zur $0{,}1$-Kante: $I=(0{,}2^2+0{,}3^2)/12=10{,}83\cdot10^{-3}\,\mathrm{kg\,m^2}$. Das ist $I_c$.
+>
+> - $A=(I_b-I_c)/I_a=-0{,}600$, $B=(I_a-I_c)/I_b=-0{,}800$, $C=(I_a-I_b)/I_c=-0{,}385$.
+>
+> - Dreht der Quader nahe der $b$-Achse mit $\omega_b=10\,\mathrm{s^{-1}}$: $\lambda=\sqrt{AC}\,\omega_b=\sqrt{0{,}231}\cdot10\,\mathrm{s^{-1}}=4{,}80\,\mathrm{s^{-1}}$. Mit $\omega_c(0)=0$ ist $\omega_a(t)=\omega_a(0)\cosh(\lambda t)$. Das Zehnfache ist erreicht bei $t=\operatorname{arcosh}(10)/\lambda=0{,}62\,\mathrm{s}$.
+>
+> Instabil ist also die Drehung um die Achse parallel zur $0{,}2$-Kante, die Kante mit der mittleren Länge.
+
+**Was passiert danach? Korrektur zur Tafel**
+
+> [!ACHTUNG] Vorsicht
+> - Die *mittlere Achse* ist die mit dem *mittleren Trägheitsmoment*, nicht notwendig die mit der mittleren Kantenlänge. Bei einem Quader fällt beides zusammen, bei anderen Körpern nicht unbedingt.
+>
+> - $A$, $B$, $C$ sind keine Achsen und keine Trägheitsmomente, sondern dimensionslose Zahlen.
+>
+> - Die Rechnung gilt für *kleine* Störungen. Wie die Bewegung danach weitergeht, sagt sie nicht.
+>
+> - Die Stabilität der Achsen mit kleinstem und größtem Trägheitsmoment gilt nicht nur in der Linearisierung, sondern auch für die vollständige nichtlineare Dynamik. Sie folgt aus den Erhaltungsgrößen (siehe die Vertiefung). Eine Schwingung heißt hier „stabil“, weil die Abweichung klein bleibt.
+
+**Typische Fehler**
+
+> [!ACHTUNG] Vorsicht
+> - Ein Kreiselkompass zeigt *geographisch* Nord (die Meridianrichtung), nicht magnetisch Nord. Die Vorlesung idealisiert das als Richtung der Erdachse. Außerhalb des Äquators ist die horizontale Nordrichtung nicht dieselbe Richtung wie die Erdachse.
+>
+> - Der Zwang ist die feste Achse $B$, nicht die Schwerkraft.
+>
+> - Im betrachteten Plattformversuch kommt das Drehmoment aus der Lagerung (Zwangskraft), nicht aus der Schwerkraft. Ein technischer Kreiselkompass nutzt zusätzlich die Schwerkraft (siehe die Ergänzung).
+
+**Jahreszeiten: Das Drehmoment ist nicht konstant**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> Für eine *gleichförmige* Präzession braucht die einfache Formel ein konstantes oder geeignet gemitteltes wirksames Drehmoment. Für die Erde ist das ein über das Jahr (und die Mondbahn) gemitteltes Drehmoment. Bei der Mittelung muss die Geometrie berücksichtigt werden, zum Beispiel die Neigung der Erdachse gegen die Ekliptik. Das hat der Dozent nicht gesagt, es folgt aber aus seiner Bemerkung, dass das Drehmoment nicht konstant ist.
+
+**Zahlen zum Prüfen**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Wie klein ist $\omega_P$ gegen $\omega$ bei der Erde?
+> - Abplattung: $(12\,756-12\,713)/12\,756=0{,}34\,\%$.
+>
+> - $\omega_P=2\pi/(25\,850\,\mathrm{a})=7{,}70\cdot10^{-12}\,\mathrm{s^{-1}}$ (mit $1\,\mathrm{a}=365{,}25\,\mathrm{d}$).
+>
+> - Das sind $360^\circ/25\,850=0{,}0139^\circ$ pro Jahr oder $50{,}1''$ pro Jahr, in $100$ Jahren also $1{,}39^\circ$. Das ist die Änderung des Präzessionsazimuts (der Umlaufwinkel auf dem Kegel), nicht der räumliche Winkel zwischen den beiden Achsenrichtungen (siehe Aufgabe 6).
+>
+> - $\omega=2\pi/(86\,164\,\mathrm{s})=7{,}29\cdot10^{-5}\,\mathrm{s^{-1}}$ (Sterntag).
+>
+> - $\omega_P/\omega=1{,}1\cdot10^{-7}$. Die Bedingung $\omega_P\ll\omega$ ist für die Erde sehr gut erfüllt.
+
+**Das Hookesche Gesetz**
+
+> [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
+> **Verbindung zum Federgesetz.** Aus $F=E\,A\,\Delta L/L$ folgt $F=k\,\Delta L$ mit der Federkonstanten $k=EA/L$. Ein dickerer ($A$ größer) oder kürzerer ($L$ kleiner) Stab ist also eine steifere Feder.
+
+**Das Hookesche Gesetz**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): ein Stahldraht
+> Ein Stahldraht ($E=210\,\mathrm{GPa}$, Literaturwert) mit $L=2{,}0\,\mathrm{m}$ und $d=1{,}0\,\mathrm{mm}$ wird mit $F=100\,\mathrm{N}$ belastet. Der Querschnitt ist $A=\pi d^2/4=7{,}85\cdot10^{-7}\,\mathrm{m^2}$. Die Spannung ist $\sigma=F/A=127\,\mathrm{MPa}$, die Dehnung $\varepsilon=\sigma/E=6{,}06\cdot10^{-4}$, die Verlängerung $\Delta L=\varepsilon L=1{,}21\,\mathrm{mm}$.
+
+**Typische Fehler**
+
+> [!ACHTUNG] Vorsicht
+> - Bei der Zugspannung steht die Kraft *senkrecht* auf der Fläche, bei der Scherung *tangential*. Das ist der häufigste Verwechslungsfehler.
+>
+> - $\varepsilon$ und $\mu$ sind dimensionslos, $E$, $K$, $G$ und die Spannungen haben die Einheit $\mathrm{N/m^2}$, $\kappa$ hat $\mathrm{m^2/N}$.
+>
+> - Das Hookesche Gesetz gilt nur im Proportionalitätsbereich, nicht über die Fließgrenze hinaus.
+>
+> - Das Vorzeichen: $\mu$ ist für übliche Materialien positiv, obwohl in der Definition ein Minuszeichen steht.
+>
+> - Die Näherung $\Delta V/V=(1-2\mu)\varepsilon$ gilt nur für kleine Dehnungen, besonders bei $\mu$ nahe $0{,}5$ (Gummi) ist sie ungenau.
+
+### 12.4 Weitere Abbildungen
+
+**Anschaulich: Was macht ein Kreisel?**
+
+<figure id="abb-dreibewegungen">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-01.svg" alt="Die drei Bewegungen im Vergleich (eigene Skizze). Links die Eigenrotation, in der Mitte die Präzession um die Vertikale (durch ein äußeres Drehmoment)" loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.1: Die drei Bewegungen im Vergleich (eigene Skizze). Links die Eigenrotation, in der Mitte die Präzession um die Vertikale (durch ein äußeres Drehmoment), rechts die Nutation um die raumfeste Drehimpulsachse (ohne Drehmoment möglich).
+
+</figcaption>
+
+</figure>
+
+**Mathematisch: Herleitung der Präzessionsfrequenz**
+
+<figure id="abb-schwererkreisel">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-02.svg" alt="Der schwere Kreisel mit waagerechter Figurenachse (eigene Skizze, der Winkel ist stark vergrößert). Links: Hebelarm , Gewichtskraft und Drehimpuls . D" loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.2: Der schwere Kreisel mit waagerechter Figurenachse (eigene Skizze, der Winkel ist stark vergrößert). Links: Hebelarm $\boldsymbol{r}$, Gewichtskraft $m\boldsymbol{g}$ und Drehimpuls $\boldsymbol{L}$. Das Drehmoment $\boldsymbol{M}$ steht senkrecht auf $\boldsymbol{r}$ und $m\boldsymbol{g}$, also auch senkrecht auf $\boldsymbol{L}$. Rechts von oben: Nach endlicher Zeit ist $\boldsymbol{L}'$ gegen $\boldsymbol{L}$ gedreht, die endliche Differenz $\Delta\boldsymbol{L}=\boldsymbol{L}'-\boldsymbol{L}$ (Sehne) steht nicht exakt senkrecht auf $\boldsymbol{L}$. Die infinitesimale Änderung $\mathrm{d}\boldsymbol{L}=\boldsymbol{M}\,\mathrm{d}t$ ist tangential, steht senkrecht auf $\boldsymbol{L}$ und zeigt in Richtung von $\boldsymbol{M}$. Der Betrag von $\boldsymbol{L}$ bleibt gleich, nur die Richtung dreht sich.
+
+</figcaption>
+
+</figure>
+
+**Der Kinderkreisel: Neigung ändert nichts**
+
+<figure id="abb-projektion">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-03.svg" alt="Der geneigte Kreisel (eigene Skizze): Die Figurenachse und schließen den Winkel mit der Vertikalen ein. läuft auf einem Kreis mit dem Radius , nicht ." loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.3: Der geneigte Kreisel (eigene Skizze): Die Figurenachse und $\boldsymbol{L}$ schließen den Winkel $\alpha$ mit der Vertikalen ein. $\boldsymbol{L}$ läuft auf einem Kreis mit dem Radius $L\sin\alpha$, nicht $L$. Deshalb steht in $\left|\mathrm{d}\boldsymbol{L}\right|=L\sin\alpha\,\mathrm{d}\varphi$ der Faktor $\sin\alpha$, der sich gegen den Faktor in $M=mgr\sin\alpha$ kürzt (für $\sin\alpha\neq0$).
+
+</figcaption>
+
+</figure>
+
+**Anschaulich: Die Frage und das Video**
+
+<figure id="abb-stabilitaet">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-04.svg" alt="Stabilität der drei Hauptachsen (eigene Skizze, schematisch). Links der Quader mit den Achsen. Mitte: Nahe der Achse mit kleinstem oder größtem Träghe" loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.4: Stabilität der drei Hauptachsen (eigene Skizze, schematisch). Links der Quader mit den Achsen. Mitte: Nahe der Achse mit kleinstem oder größtem Trägheitsmoment schwingt die kleine Komponente der Winkelgeschwindigkeit. Rechts: Nahe der mittleren Achse wächst sie exponentiell, solange die Linearisierung gilt.
+
+</figcaption>
+
+</figure>
+
+**Anschaulich: Ein Kreisel, der 25 850 Jahre für einen Umlauf braucht**
+
+<figure id="abb-erdkegel">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-05.svg" alt="Der Präzessionskegel der Erdachse (eigene Skizze, nicht maßstäblich). Die Erdachse ist um gegen den Pol der Ekliptik geneigt und läuft auf einem Kegel" loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.5: Der Präzessionskegel der Erdachse (eigene Skizze, nicht maßstäblich). Die Erdachse ist um $23{,}5^\circ$ gegen den Pol der Ekliptik geneigt und läuft auf einem Kegel um ihn. Ursache ist das Drehmoment von Sonne und Mond auf den Äquatorwulst. Die Präzession ist rückläufig (retrograd), der Pfeil zeigt diesen Umlaufsinn von oben gesehen im Uhrzeigersinn.
+
+</figcaption>
+
+</figure>
+
+**Das Hookesche Gesetz**
+
+<figure id="abb-verformungen">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-06.svg" alt="Zugspannung mit Querkontraktion, Scherung und Kompression (eigene Skizze, die Verformungen sind stark übertrieben). Bei der Zugspannung steht die Kraf" loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.6: Zugspannung mit Querkontraktion, Scherung und Kompression (eigene Skizze, die Verformungen sind stark übertrieben). Bei der Zugspannung steht die Kraft senkrecht auf der Querschnittsfläche, bei der Scherung tangential zur Fläche.
+
+</figcaption>
+
+</figure>
+
+**Der Proportionalitätsbereich und die Fließgrenze**
+
+<figure id="abb-spannung-zusatz">
+
+<img src="/abbildungen/exphy1/2026-12-15-kreisel-stabilitaet-und-elastizitaet/zusatz-07.svg" alt="Schematische Skizze (eigene Zeichnung, nicht die Folie): Zugspannung gegen relative Dehnung." loading="lazy" />
+
+<figcaption>
+
+Abbildung 12.7: Schematische Skizze (eigene Zeichnung, nicht die Folie): Zugspannung gegen relative Dehnung.
+
+</figcaption>
+
+</figure>
+
+### 12.5 Wissensfragen mit Antworten
+
+| Frage | Antwort |
+|:---|:---|
+| Warum fällt das drehende Rad nicht? | $\mathrm{d}\boldsymbol{L}=\boldsymbol{M}\,\mathrm{d}t\perp\boldsymbol{L}$: $\boldsymbol{L}$ dreht seitlich weg, die Achse präzediert. |
+| Wie ändert sich $\omega_P$ bei doppelter Drehzahl? | Sie halbiert sich ($\omega_P\propto1/\omega$). |
+| Welche Achse ist instabil, warum? | Die mittlere: $\ddot\omega_a-AC\omega_b^2\omega_a=0$, Exponentialfunktion. |
+| Was bedeutet „nahezu gleich $b$-Achse“? | $\omega_b$ groß, $\omega_a,\omega_c$ klein, Produkte vernachlässigt. |
+| Wo steht der Kreiselkompass nach dem Einstellen? | Achse parallel zur Plattformachse (Erde: Nord, Meridian). |
+| Warum präzediert die Erdachse? | Drehmoment von Sonne und Mond auf den geneigten Äquatorwulst. |
+| Zugspannung gegen Schubspannung? | $\sigma=F_\perp/A$, $\tau=F_\parallel/A$. |
+| Wie lautet $K$ in $E$ und $\mu$? | $K=E/\bigl(3(1-2\mu)\bigr)$, $\kappa=1/K$. |
+
+> [!WICHTIG] Besonders wichtig
+> **Klausur:** 120 Minuten, nicht 90. Es gibt immer *genau eine* „Wir wissen was“-Aufgabe (auswendig Gelerntes), sie soll man „auf jeden Fall machen“. Die übrigen Aufgaben liegen auf dem Niveau der Übungsaufgaben.
+>
+> **Herkunft der Hervorhebung:** D: ausdrückliche Aussagen in der Aufnahme <span class="zeit">[Aufn. 1:26]</span> bis <span class="zeit">[Aufn. 1:27]</span>.
+
+> [!UNSICHER] Noch nicht sicher
+> Termin (5. März 2027) und Zahl der Aufgaben sind *nicht gesichert* (Transkript verstümmelt). Der Dozent nannte keine Themen ausdrücklich „prüfungsrelevant“.

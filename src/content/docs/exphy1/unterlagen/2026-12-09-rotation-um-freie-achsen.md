@@ -1,7 +1,8 @@
 ---
-title: "Langfassung zur Vorlesung 09.12.2026"
-description: "Die ganze Stunde zum Nachlesen, mit Herleitungen, Fotos von Tafel und Folien und Übungen."
+title: "Vorlesung 09.12.2026: Rotation starrer Körper um freie Achsen: Trägheitstensor, Hauptachsen und Kreisel"
+description: "Rotation starrer Körper um freie Achsen: Trägheitstensor, Trägheitsellipsoid, Hauptachsen, Eulersche Gleichungen und der drehmomentfreie Kreisel mit Nutation."
 weight: 1
+datum: 2026-12-09
 ---
 
 - **Thema:** Rotation starrer Körper um freie Achsen: Trägheitstensor, Hauptachsen und Kreisel
@@ -11,6 +12,10 @@ weight: 1
 - **Semester:** Wintersemester 2026/27
 
 *Zum Nacharbeiten, für Studierende der Technischen Physik*
+
+> [!NOTE] Zu diesen Unterlagen
+> Ich schreibe sie als Student und ordne sie selbst ein. Sie können Fehler enthalten. Was ich nicht sicher weiß, steht im Text in einem orangen Kasten mit dem Titel „Noch nicht sicher“.
+
 
 ## Zusammenfassung
 
@@ -1318,3 +1323,103 @@ Die dritte Gleichung gibt $\omega_c=C$. Mit $\Omega=(I_c-I_a)\,C/I_a$ folgt $\do
 #### Zu Aufgabe 10
 
 Mit $I_a=I_b=I_c=I$ werden die Faktoren $(I_c-I_b)$, $(I_a-I_c)$ und $(I_b-I_a)$ alle null. Die Gleichungen lauten $I\dot\omega_a=I\dot\omega_b=I\dot\omega_c=0$. Also ist $\boldsymbol{\omega}$ konstant (nach Betrag und Richtung). Der Tensor ist $\mathbf{I}=I\cdot\mathbf{1}$, damit ist $\boldsymbol{L}=I\,\boldsymbol{\omega}$ und $\boldsymbol{L}\parallel\boldsymbol{\omega}$. Das entspricht $\Omega=0$ aus Kapitel [7](#chap-kreisel): Es gibt keine Nutation.
+
+<a id="chap-weitere-uebungen"></a>
+
+## 10 Weitere Übungen, Selbsttests, Wissensfragen und Rechenbeispiele
+
+Dieses Kapitel sammelt eigene Aufgaben, Selbsttests, Wissensfragen und Rechenbeispiele zum Stoff der Stunde. Sie stammen nicht vom Dozenten und sind keine Aufgaben aus bewerteten Übungsblättern. Alle Zahlenwerte sind nachgerechnet. Die Kästen haben dieselben Farben wie im übrigen Text, die cyanfarbenen sind Selbsttests, die grünen Rechenbeispiele und Musterantworten.
+
+### 10.1 Übungsaufgaben
+
+Eigene Übungen, sie sagen nichts darüber, was geprüft wird. Beachte den Hinweis zum Dozent: Beispiele sind wichtig <span class="zeit">[Aufn. 1:02]</span>.
+
+1.  Hantel mit $m=1{,}0\,\mathrm{kg}$ (Gesamtmasse), $l=0{,}2\,\mathrm m$, $\varphi=60^\circ$ dreht mit $\omega=10\,\mathrm s^{-1}$ um die $y$-Achse. Berechne $\boldsymbol{L}$ und den Winkel zwischen $\boldsymbol{L}$ und $\boldsymbol{\omega}$.
+
+2.  Ein symmetrischer drehmomentfreier Kreisel hat $I_a=I_b=2\,\mathrm{kg\,m^2}$, $I_c=3\,\mathrm{kg\,m^2}$ und $\omega_c=10\,\mathrm s^{-1}$. Berechne $\Omega$ und die Periode der Nutation.
+
+3.  Mit $A=3\,\mathrm s^{-1}$ (Kreisel von A2): Berechne $\alpha$, $\beta$ und den Öffnungswinkel des Raumkegels.
+
+4.  Klassifiziere: Würfel, Zigarre, Scheibe, Quader mit drei verschiedenen Kanten. Welche Achse ist bei einem Quader mit $I_1<I_2<I_3$ instabil?
+
+5.  Zwei Massen von je $0{,}1\,\mathrm{kg}$, $\rho=8\,\mathrm{cm}$, $d=4\,\mathrm{cm}$, $900$ Umdrehungen pro Minute. Berechne das Lagerdrehmoment.
+
+6.  Beschreibe an einem Autoreifen den Unterschied zwischen statischem und dynamischem Wuchten.
+
+### 10.2 Lösungen
+
+1.  $m\,l^2=0{,}04\,\mathrm{kg\,m^2}$ und $\omega=10\,\mathrm s^{-1}$, also
+
+    $$
+    \boldsymbol{L}=\mathbf{I}\,\omega\boldsymbol{e}_y=0{,}4\,(-\sin60^\circ\cos60^\circ,\ \cos^2 60^\circ,\ 0)\,\mathrm{kg\,m^2/s}=(-0{,}173;\,0{,}100;\,0)\,\mathrm{kg\,m^2/s}.
+    $$
+
+    $\left|\boldsymbol{L}\right|=0{,}2\,\mathrm{kg\,m^2/s}$, also $\cos\theta=L_y/\left|\boldsymbol{L}\right|=0{,}5$ und $\theta=60^\circ$.
+
+2.  $\Omega=\dfrac{3-2}{2}\cdot10\,\mathrm s^{-1}=5\,\mathrm s^{-1}$, Periode $T=2\pi/\Omega=1{,}26\,\mathrm s$.
+
+3.  $\tan\alpha=\frac23\cdot\frac{3}{10}=0{,}2$, $\alpha=11{,}3^\circ$. $\tan\beta=A/\omega_c=0{,}3$, $\beta=16{,}7^\circ$ (Kontrolle $\sin\beta=3/\sqrt{109}=0{,}287$). Raumkegel $2(\beta-\alpha)=10{,}8^\circ$ (oblat, $I_c>I_a$).
+
+4.  Würfel sphärisch, Zigarre prolat, Scheibe oblat, Quader asymmetrisch. Bei kleinen Störungen und ohne Energieverlust ist die Drehung um die Achse des mittleren Hauptträgheitsmoments $I_2$ instabil. Mit Energieverlust ist nur die Achse des größten $I_3$ stabil.
+
+5.  $\omega=2\pi\cdot15\,\mathrm s^{-1}=94{,}2\,\mathrm s^{-1}$, $F_\mathrm{TZ}=0{,}1\cdot94{,}2^2\cdot0{,}08\,\mathrm N=71{,}1\,\mathrm N$, $M=2dF_\mathrm{TZ}=5{,}7\,\mathrm{N\,m}$.
+
+6.  Statisch: Die Achse geht durch den Schwerpunkt, keine unwuchtbedingte Lagerkraft (das Gewicht trägt das Lager weiter). Dynamisch: Zusätzlich muss die Achse eine Hauptachse sein, sonst wirkt ein Kippmoment, das man mit Gewichten an der Felge beseitigt.
+
+### 10.3 Selbsttests mit Musterantworten
+
+**Das Trägheitsellipsoid**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Warum ist $\boldsymbol{L}\not\parallel\boldsymbol{\omega}$ möglich, und wann gilt doch $\boldsymbol{L}\parallel\boldsymbol{\omega}$?
+>
+> 2.  Was zeigt das Trägheitsellipsoid, und wie hängen Halbachse und $I$ zusammen?
+>
+> **Muster:** (1) Die Nebendiagonalelemente von $\mathbf{I}$ koppeln die Komponenten, $\mathbf{I}$ dreht $\boldsymbol{\omega}$. $\boldsymbol{L}\parallel\boldsymbol{\omega}$ gilt bei Drehung um eine Hauptachse (alle Nebenelemente null). (2) Es fasst das Trägheitsverhalten zusammen, die Länge in Richtung $\hat{\boldsymbol{\omega}}$ ist $1/\sqrt I$.
+
+**Freie Achsen und Wuchten**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Was ist ein Hauptachsensystem, und was verlangt der Dozent dazu?
+>
+> 2.  Ordne Kreiselarten nach den Hauptträgheitsmomenten und nenne je ein Beispiel.
+>
+> 3.  Unterschied statisches und dynamisches Wuchten?
+>
+> **Muster:** (1) Körperfestes System, in dem $\mathbf{I}$ diagonal ist; man muss die Begriffe kennen, die Transformation nicht rechnen. (2) Asymmetrisch alle verschieden (Quader), prolat $I_a<I_b=I_c$ (Zigarre), oblat $I_a=I_b<I_c$ (Scheibe), sphärisch alle gleich (Würfel). (3) Statisch: Achse durch den Schwerpunkt, keine Lagerkraft. Dynamisch: zusätzlich Achse $=$ Hauptachse, kein Kippmoment.
+
+**Der drehmomentfreie symmetrische Kreisel**
+
+> [!SELBSTTEST] Selbsttest (zuerst ohne Blick in den Text beantworten)
+> 1.  Schreibe die Eulerschen Gleichungen in Hauptachsenkomponenten auf. Was vereinfacht sich beim symmetrischen, drehmomentfreien Kreisel?
+>
+> 2.  Beschreibe die Nutation mit den drei Kegeln. Wann gibt es keine?
+>
+> **Muster:** (1) Siehe oben. Mit $M=0$, $I_a=I_b$ bleibt $\omega_c$ konstant und $\omega_a$, $\omega_b$ schwingen mit $\Omega=\frac{I_c-I_a}{I_a}\omega_c$. (2) Figurenachse auf dem Nutationskegel um $\boldsymbol{L}$, $\boldsymbol{\omega}$ auf dem Raumkegel, der Körperkegel rollt auf dem Raumkegel ab. Keine Nutation beim sphärischen Kreisel ($\Omega=0$).
+
+### 10.4 Rechenbeispiele und weitere Ergänzungen
+
+**Rechenbeispiele**
+
+> [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Lagerdrehmoment beim Wuchten
+> Zwei Massen von je $m=50\,\mathrm g$, Abstand $\rho=10\,\mathrm{cm}$ von der Achse, $d=5\,\mathrm{cm}$ über und unter dem Massenmittelpunkt, $1200$ Umdrehungen pro Minute. $\omega=2\pi\cdot20\,\mathrm s^{-1}=125{,}7\,\mathrm s^{-1}$, $F_\mathrm{TZ}=m\omega^2\rho\approx79\,\mathrm N$, $M=2dF_\mathrm{TZ}\approx7{,}9\,\mathrm{N\,m}$. Es wächst mit $\omega^2$.
+
+### 10.5 Typische Fehler und Wissensfragen
+
+> [!ACHTUNG] Typische Fehler
+> - $\boldsymbol{L}=I\boldsymbol{\omega}$ mit einer Zahl gilt nur für die Achsenkomponente oder auf einer Hauptachse, sonst $\mathbf{I}$ (Matrix).
+>
+> - „Kräftefrei“ statt „drehmomentfrei“.
+>
+> - Das Trägheitsellipsoid hat die Halbachse $1/\sqrt I$, nicht $I$.
+>
+> - Trägheitssymmetrie (gleiche $I$) ist nicht Körpersymmetrie. Statisches Wuchten genügt nicht, die Achse muss eine Hauptachse sein.
+
+| Frage | Antwort |
+|:---|:---|
+| Wann gilt $\boldsymbol{L}\parallel\boldsymbol{\omega}$? | Bei Drehung um eine Hauptachse (alle Nebenelemente null) oder Kugelsymmetrie. |
+| Was zeigt das Trägheitsellipsoid? | Länge $1/\sqrt I$ in Richtung der Drehachse, damit $I$ um jede Achse. |
+| Was ist eine freie Achse? | Eine Hauptträgheitsachse, raumfest bei fehlendem Drehmoment. |
+| Kreiselarten? | asymmetrisch, prolat ($I_a<I_b=I_c$), oblat ($I_a=I_b<I_c$), sphärisch. |
+| Was vereinfacht sich beim symmetrischen, drehmomentfreien Kreisel? | $\omega_c$ konstant, $\omega_a,\omega_b$ schwingen mit $\Omega=\frac{I_c-I_a}{I_a}\omega_c$ (Nutation). |
+| Unterschied statisches und dynamisches Wuchten? | Statisch: Achse durch den Schwerpunkt. Dynamisch: zusätzlich Achse $=$ Hauptachse, kein Kippmoment. |
