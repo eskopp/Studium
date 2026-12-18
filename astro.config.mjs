@@ -27,6 +27,7 @@ export default defineConfig({
         },
       },
     },
+    sitemap(),
     astrostudium({
       name: 'Technische Physik',
       logo: '/logo.svg',
@@ -35,6 +36,5 @@ export default defineConfig({
       editUrl: 'https://github.com/eskopp/Studium/edit/main/',
     }),
     mdx(),
-    sitemap(),
   ],
 });
