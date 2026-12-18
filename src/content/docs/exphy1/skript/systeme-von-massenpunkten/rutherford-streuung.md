@@ -19,7 +19,7 @@ Nach dem Rosinenkuchenmodell von Thomson (1904), bei dem die Elektronen in einem
 >
 > $$ \mathbf{F} = -\nabla W_\mathrm{pot} = \frac{a}{r^2}\,\mathbf{e}_r . $$
 >
-> Für $a > 0$ ist sie abstoßend, für $a < 0$ anziehend. Im Schwerpunktsystem zweier Teilchen ist der Drehimpuls $\mathbf{L} = \mathbf{r}\times\mu\mathbf{v}$ mit der reduzierten Masse $\mu$, dem Relativabstand $\mathbf{r}$ und der Relativgeschwindigkeit $\mathbf{v}$. Da die Kraft eine Zentralkraft ist, gilt $\dot{\mathbf{L}} = 0$ (siehe [2.4](/exphy1/skript/mechanik-des-massenpunktes/drehimpuls-und-drehmoment/)). Die Bahn liegt deshalb in einer Ebene.
+> Für $a > 0$ ist sie abstoßend, für $a < 0$ anziehend. Im Schwerpunktsystem zweier Teilchen ist der Drehimpuls $\mathbf{L} = \mathbf{r}\times\mu\mathbf{v}$ mit der reduzierten Masse $\mu$, dem Relativabstand $\mathbf{r}$ und der Relativgeschwindigkeit $\mathbf{v}$. Da die Kraft eine Zentralkraft ist, gilt $\dot{\mathbf{L}} = 0$ (siehe [2.4](/exphy1/drehimpuls-und-drehmoment/)). Die Bahn liegt deshalb in einer Ebene.
 >
 > Der **Stoßparameter** $b$ ist der Abstand der Flugbahn lange vor der Streuung zu einer Parallelen durch das Streuzentrum. Der Drehimpuls des einfallenden Teilchens ist
 >
@@ -75,8 +75,8 @@ Die Formel für den Streuwinkel habe ich zusätzlich mit einer numerischen Rechn
 
 ## Weiter
 
-- [4.4.2 Elastische Stöße](/exphy1/skript/systeme-von-massenpunkten/elastischer-stoss/): Streuung an einem sehr schweren Partner
-- [2.5.3 Planetenbahnen](/exphy1/skript/mechanik-des-massenpunktes/gravitation/planetenbahnen/): Kegelschnitte als Bahnen im Gravitationsfeld
+- [4.4.2 Elastische Stöße](/exphy1/elastischer-stoss/): Streuung an einem sehr schweren Partner
+- [2.5.3 Planetenbahnen](/exphy1/planetenbahnen/): Kegelschnitte als Bahnen im Gravitationsfeld
 
 ## Quellen
 

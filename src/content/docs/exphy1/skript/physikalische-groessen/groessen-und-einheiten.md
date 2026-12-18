@@ -95,7 +95,7 @@ So wie $\pi$ das Zeichen für die Zahl $3{,}14\ldots$ ist, ist $^\circ$ das Zeic
 
 ## Weiter
 
-- [1.3 Messfehler und Verteilungen](/exphy1/skript/physikalische-groessen/messfehler-und-verteilungen/)
+- [1.3 Messfehler und Verteilungen](/exphy1/messfehler-und-verteilungen/)
 
 ## Quellen
 

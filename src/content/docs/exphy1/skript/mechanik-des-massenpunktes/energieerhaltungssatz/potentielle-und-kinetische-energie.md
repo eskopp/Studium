@@ -73,7 +73,7 @@ Ein Wagen mit $m = 1000\,\mathrm{kg}$ beschleunigt von $0$ auf $20\,\mathrm{m/s}
 
 ## Weiter
 
-- [2.3.5 und 2.3.6 Erhaltung der Energie und Kraft aus dem Potential](/exphy1/skript/mechanik-des-massenpunktes/energieerhaltungssatz/erhaltung-der-energie/)
+- [2.3.5 und 2.3.6 Erhaltung der Energie und Kraft aus dem Potential](/exphy1/erhaltung-der-energie/)
 
 ## Quellen
 

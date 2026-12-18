@@ -53,11 +53,11 @@ $$
 \frac{\mathrm{d}A}{\mathrm{d}t} = \tfrac{1}{2}\,|\mathbf{r}|\,|\mathbf{v}|\,\sin\alpha = \frac{1}{2m}\,|\mathbf{r}\times\mathbf{p}| = \frac{|\mathbf{L}|}{2m} .
 $$
 
-Das zweite Gesetz sagt $\mathrm{d}A/\mathrm{d}t = \text{konstant}$, also ist $\mathbf{L}$ konstant. Man kann daraus mit Newton schließen, dass die Gravitationskraft eine **Zentralkraft** ist, siehe [2.4](/exphy1/skript/mechanik-des-massenpunktes/drehimpuls-und-drehmoment/).
+Das zweite Gesetz sagt $\mathrm{d}A/\mathrm{d}t = \text{konstant}$, also ist $\mathbf{L}$ konstant. Man kann daraus mit Newton schließen, dass die Gravitationskraft eine **Zentralkraft** ist, siehe [2.4](/exphy1/drehimpuls-und-drehmoment/).
 
 ## Weiter
 
-- [2.5.2 Newtonsches Gravitationsgesetz](/exphy1/skript/mechanik-des-massenpunktes/gravitation/newtonsches-gravitationsgesetz/)
+- [2.5.2 Newtonsches Gravitationsgesetz](/exphy1/newtonsches-gravitationsgesetz/)
 
 ## Quellen
 

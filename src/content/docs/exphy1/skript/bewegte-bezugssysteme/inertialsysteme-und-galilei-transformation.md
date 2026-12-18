@@ -88,7 +88,7 @@ Ohne Beschleunigung zeigt die Waage $70\,\mathrm{kg} \cdot 9{,}81\,\mathrm{m/s^2
 
 ## Weiter
 
-Eine wichtige Sorte beschleunigter Systeme sind Drehungen, siehe [Rotierende Bezugssysteme](/exphy1/skript/bewegte-bezugssysteme/rotierende-bezugssysteme/). Aus der Galilei-Invarianz folgt zusammen mit der Massen- und der Energieerhaltung auch der Impulserhaltungssatz bei Stößen, siehe [Stöße](/exphy1/skript/systeme-von-massenpunkten/stoesse/).
+Eine wichtige Sorte beschleunigter Systeme sind Drehungen, siehe [Rotierende Bezugssysteme](/exphy1/rotierende-bezugssysteme/). Aus der Galilei-Invarianz folgt zusammen mit der Massen- und der Energieerhaltung auch der Impulserhaltungssatz bei Stößen, siehe [Stöße](/exphy1/stoesse/).
 
 ## Quellen
 

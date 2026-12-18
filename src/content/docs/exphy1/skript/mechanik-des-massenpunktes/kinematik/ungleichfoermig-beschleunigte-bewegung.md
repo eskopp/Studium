@@ -37,7 +37,7 @@ v = R\,\omega \approx 6{,}3\,\mathrm{m/s} , \qquad a = \omega^2 R \approx 79\,\m
 $$
 
 > [!CAUTION] Stolperstelle
-> Zentripetalbeschleunigung ist keine zusätzliche Kraft. Sie beschreibt nur, wie stark die Geschwindigkeit ihre Richtung ändert. Welche Kraft sie hervorruft, hängt vom Beispiel ab (Seilkraft, Reibung, Schwerkraft). Die Zentrifugalkraft ist dagegen eine Trägheitskraft im mitrotierenden System, siehe [3.2.2 Rotierende Bezugssysteme](/exphy1/skript/bewegte-bezugssysteme/rotierende-bezugssysteme/).
+> Zentripetalbeschleunigung ist keine zusätzliche Kraft. Sie beschreibt nur, wie stark die Geschwindigkeit ihre Richtung ändert. Welche Kraft sie hervorruft, hängt vom Beispiel ab (Seilkraft, Reibung, Schwerkraft). Die Zentrifugalkraft ist dagegen eine Trägheitskraft im mitrotierenden System, siehe [3.2.2 Rotierende Bezugssysteme](/exphy1/rotierende-bezugssysteme/).
 
 ## Tangential- und Normalbeschleunigung
 
@@ -92,7 +92,7 @@ Die Zahlen sind frei gewählt und keine Messwerte.
 
 ## Weiter
 
-- [2.2.1 Kräfte](/exphy1/skript/mechanik-des-massenpunktes/dynamik/kraefte/): Woher die Beschleunigung kommt
+- [2.2.1 Kräfte](/exphy1/kraefte/): Woher die Beschleunigung kommt
 
 ## Quellen
 

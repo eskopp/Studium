@@ -28,7 +28,7 @@ weight: 1
 > Dabei ist $m_\mathrm{s}$ die **schwere Masse**, sie bestimmt das Gewicht. Die Einheit der Kraft ist $1\,\mathrm{N} = 1\,\mathrm{kg\,m/s^2}$. Ein Körper ist im **Kräftegleichgewicht**, wenn $\mathbf{F}_\mathrm{R} = 0$ gilt.
 
 > [!TIP] In einfachen Worten
-> Die schwere Masse sagt, wie stark die Erde an einem Körper zieht. Die träge Masse, die im nächsten Artikel kommt, sagt, wie stark er sich gegen Beschleunigung wehrt. Dass beide gleich groß sind, ist ein experimenteller Befund, siehe [3.3 Äquivalenz von schwerer und träger Masse](/exphy1/skript/bewegte-bezugssysteme/aequivalenzprinzip/).
+> Die schwere Masse sagt, wie stark die Erde an einem Körper zieht. Die träge Masse, die im nächsten Artikel kommt, sagt, wie stark er sich gegen Beschleunigung wehrt. Dass beide gleich groß sind, ist ein experimenteller Befund, siehe [3.3 Äquivalenz von schwerer und träger Masse](/exphy1/aequivalenzprinzip/).
 
 ### Das Hookesche Gesetz
 
@@ -77,7 +77,7 @@ Das Seil muss mit $9{,}8\,\mathrm{N}$ ziehen, die Unterlage trägt mit $17\,\mat
 
 ## Weiter
 
-- [2.2.2 Die Newtonschen Axiome](/exphy1/skript/mechanik-des-massenpunktes/dynamik/newtonsche-axiome/)
+- [2.2.2 Die Newtonschen Axiome](/exphy1/newtonsche-axiome/)
 
 ## Quellen
 

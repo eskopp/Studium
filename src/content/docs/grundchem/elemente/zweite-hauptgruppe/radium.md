@@ -17,7 +17,7 @@ weight: 4
 - **Eigenschaften:** silberweißes Metall, Schmelzpunkt etwa $700\,^\circ\mathrm{C}$, ähnliche Chemie wie Barium.
 - **Medizin:** Früher bestrahlte man damit Tumoren. Das ließ sich schwer kontrollieren und verursachte schwere Strahlenschäden, deshalb wird es so nicht mehr eingesetzt. Das Isotop Radium-223 wird heute allerdings noch gezielt gegen bestimmte Knochenmetastasen eingesetzt (eigene Ergänzung, nicht aus der Vorlesung).
 
-Ausführlich: [Strontium, Barium und Radium](/grundchem/wasser-und-sauerstoff/strontium-barium-radium/).
+Ausführlich: [Strontium, Barium und Radium](/grundchem/strontium-barium-radium/).
 
 ## Quellen
 

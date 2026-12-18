@@ -86,7 +86,7 @@ Das ergibt $g = (9{,}93 \pm 0{,}11)\,\mathrm{m/s^2}$. Der Fehler kommt fast alle
 
 ## Weiter
 
-- [2 Mechanik des Massenpunktes](/exphy1/skript/mechanik-des-massenpunktes/kinematik/skalare-vektoren-bahnkurve/): Das Ergebnis $g = 2\Delta x/\Delta t^2$ folgt aus der gleichförmig beschleunigten Bewegung.
+- [2 Mechanik des Massenpunktes](/exphy1/skalare-vektoren-bahnkurve/): Das Ergebnis $g = 2\Delta x/\Delta t^2$ folgt aus der gleichförmig beschleunigten Bewegung.
 
 ## Quellen
 

@@ -108,7 +108,7 @@ Etwa zwei Drittel aller Werte liegen innerhalb von $\pm\sigma$ um den Mittelwert
 
 ## Weiter
 
-- [1.3.2 und 1.3.3 Auswertung eines Experiments](/exphy1/skript/physikalische-groessen/auswertung-eines-experiments/)
+- [1.3.2 und 1.3.3 Auswertung eines Experiments](/exphy1/auswertung-eines-experiments/)
 
 ## Quellen
 

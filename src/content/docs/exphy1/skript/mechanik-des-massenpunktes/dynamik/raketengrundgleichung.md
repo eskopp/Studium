@@ -86,7 +86,7 @@ Die Beschleunigung ist $\dot{v}_R = -g - \dfrac{u/\tau}{m_{R0}/m_T + 1 - t/\tau}
 
 ## Weiter
 
-- [2.3 Energieerhaltungssatz](/exphy1/skript/mechanik-des-massenpunktes/energieerhaltungssatz/arbeit-und-leistung/): Der zweite große Erhaltungssatz
+- [2.3 Energieerhaltungssatz](/exphy1/arbeit-und-leistung/): Der zweite große Erhaltungssatz
 
 ## Quellen
 

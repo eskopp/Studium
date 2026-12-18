@@ -27,7 +27,7 @@ Der Massenmittelpunkt eines kontinuierlichen Körpers entsteht aus dem Fall der 
 >
 > Das gilt komponentenweise. Bei einem **homogenen** Körper ($\varrho = \text{konstant}$) ist $\mathbf{r}_S = \frac{1}{V}\int_V \mathbf{r}\,\mathrm{d}V$.
 
-Wie bei den Massenpunkten im Abschnitt [4.1 Massenmittelpunkt](/exphy1/skript/systeme-von-massenpunkten/massenmittelpunkt/) bewegt sich der Schwerpunkt so, als wäre die ganze Masse dort vereint und die äußere Kraft griffe dort an.
+Wie bei den Massenpunkten im Abschnitt [4.1 Massenmittelpunkt](/exphy1/massenmittelpunkt/) bewegt sich der Schwerpunkt so, als wäre die ganze Masse dort vereint und die äußere Kraft griffe dort an.
 
 ## Das Euler-Theorem
 
@@ -38,7 +38,7 @@ Der Satz geht auf Leonhard Euler zurück. Er ist anschaulich, sein Beweis aber s
 
 ## Translation und Rotation überlagern sich
 
-Man verallgemeinert die Transformation zwischen [Labor- und Schwerpunktsystem](/exphy1/skript/systeme-von-massenpunkten/massenmittelpunkt/) auf einen Körper, der sich relativ zum Labor sowohl verschiebt als auch dreht. Für ein Massenelement $i$ mit dem Ort $\mathbf{r}_i$ im Labor und $\mathbf{r}_{iS} = \mathbf{r}_i - \mathbf{r}_S$ im Schwerpunktsystem gilt $\mathbf{v}_{iS} = \mathbf{v}_i - \mathbf{v}_S$.
+Man verallgemeinert die Transformation zwischen [Labor- und Schwerpunktsystem](/exphy1/massenmittelpunkt/) auf einen Körper, der sich relativ zum Labor sowohl verschiebt als auch dreht. Für ein Massenelement $i$ mit dem Ort $\mathbf{r}_i$ im Labor und $\mathbf{r}_{iS} = \mathbf{r}_i - \mathbf{r}_S$ im Schwerpunktsystem gilt $\mathbf{v}_{iS} = \mathbf{v}_i - \mathbf{v}_S$.
 
 Weil der Körper starr ist, ist $|\mathbf{r}_{iS}|$ konstant. Dann ist auch das Quadrat konstant, und
 
@@ -46,7 +46,7 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t}\,\mathbf{r}_{iS}^2 = 2\,\mathbf{r}_{iS}\cdot\mathbf{v}_{iS} = 0 \quad\Longrightarrow\quad \mathbf{v}_{iS} \perp \mathbf{r}_{iS} .
 $$
 
-Aus der Diskussion der rotierenden Bezugssysteme (siehe [3.2.2](/exphy1/skript/bewegte-bezugssysteme/rotierende-bezugssysteme/)) kennt man $\mathbf{v}_{iS} = \boldsymbol{\omega}\times\mathbf{r}_{iS}$, wobei die Winkelgeschwindigkeit $\boldsymbol{\omega}$ parallel zur Drehachse durch den Schwerpunkt ist. Damit gilt:
+Aus der Diskussion der rotierenden Bezugssysteme (siehe [3.2.2](/exphy1/rotierende-bezugssysteme/)) kennt man $\mathbf{v}_{iS} = \boldsymbol{\omega}\times\mathbf{r}_{iS}$, wobei die Winkelgeschwindigkeit $\boldsymbol{\omega}$ parallel zur Drehachse durch den Schwerpunkt ist. Damit gilt:
 
 > [!NOTE] Ergebnis
 > $$ \mathbf{v}_i = \mathbf{v}_S + \boldsymbol{\omega}\times\mathbf{r}_{iS} . $$

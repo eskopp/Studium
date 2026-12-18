@@ -75,7 +75,7 @@ Mit $m_1 = 2{,}0\,\mathrm{kg}$, $m_2 = 3{,}0\,\mathrm{kg}$ und $F = 10\,\mathrm{
 
 ## Weiter
 
-- [2.2.2.2 und 2.2.2.3 Freier Fall und mathematisches Pendel](/exphy1/skript/mechanik-des-massenpunktes/dynamik/freier-fall-und-pendel/)
+- [2.2.2.2 und 2.2.2.3 Freier Fall und mathematisches Pendel](/exphy1/freier-fall-und-pendel/)
 
 ## Quellen
 

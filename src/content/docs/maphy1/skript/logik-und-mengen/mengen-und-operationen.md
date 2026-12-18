@@ -61,4 +61,4 @@ $$
 A \cap (B \cup C) = (A \cap B) \cup (A \cap C) .
 $$
 
-Wie man so eine Gleichung beweist, zeigt der Artikel [Beweise mit Mengen](/maphy1/skript/logik-und-mengen/beweise-mit-mengen/).
+Wie man so eine Gleichung beweist, zeigt der Artikel [Beweise mit Mengen](/maphy1/beweise-mit-mengen/).

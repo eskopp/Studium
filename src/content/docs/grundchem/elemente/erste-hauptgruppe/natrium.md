@@ -12,9 +12,9 @@ weight: 2
 
 ## Was in den Vorlesungen vorkam
 
-- **Spektrum:** Natrium hat eine sehr intensive gelbe Linie. Weil es im Staub und in Salzen steckt, färbt es fast jede Flamme gelb, und beim Nachweis anderer Elemente muss man das Gerät gründlich reinigen. Auch die gelben Natriumdampflampen nutzen die Linie. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/atombau/linienspektren-und-welle-teilchen/).
-- **Vorkommen:** Natrium macht $2{,}4\,\%$ der Erdkruste aus und $1{,}1\,\%$ der Masse des Meerwassers. Siehe [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
-- **Wasser:** Ein Enthärter im Haushalt tauscht Calcium gegen Natrium aus, das Wasser enthält danach etwas mehr Natrium. Siehe [Wasserhärte und Ionenaustausch](/grundchem/wasser-und-sauerstoff/wasserhaerte-und-ionenaustausch/).
+- **Spektrum:** Natrium hat eine sehr intensive gelbe Linie. Weil es im Staub und in Salzen steckt, färbt es fast jede Flamme gelb, und beim Nachweis anderer Elemente muss man das Gerät gründlich reinigen. Auch die gelben Natriumdampflampen nutzen die Linie. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/linienspektren-und-welle-teilchen/).
+- **Vorkommen:** Natrium macht $2{,}4\,\%$ der Erdkruste aus und $1{,}1\,\%$ der Masse des Meerwassers. Siehe [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
+- **Wasser:** Ein Enthärter im Haushalt tauscht Calcium gegen Natrium aus, das Wasser enthält danach etwas mehr Natrium. Siehe [Wasserhärte und Ionenaustausch](/grundchem/wasserhaerte-und-ionenaustausch/).
 
 ## Quellen
 

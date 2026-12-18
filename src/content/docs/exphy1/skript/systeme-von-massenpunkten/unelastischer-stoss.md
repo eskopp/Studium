@@ -57,8 +57,8 @@ In der Vorlesung wurde der unelastische Stoß mit zwei gleich schweren Wagen auf
 
 ## Weiter
 
-- [4.4.2 Elastische Stöße](/exphy1/skript/systeme-von-massenpunkten/elastischer-stoss/)
-- [4.4 Stöße](/exphy1/skript/systeme-von-massenpunkten/stoesse/): die Einteilung in elastisch, unelastisch und superelastisch
+- [4.4.2 Elastische Stöße](/exphy1/elastischer-stoss/)
+- [4.4 Stöße](/exphy1/stoesse/): die Einteilung in elastisch, unelastisch und superelastisch
 
 ## Quellen
 
