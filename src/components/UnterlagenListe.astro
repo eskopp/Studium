@@ -16,7 +16,7 @@ interface Props {
 const { eintraege } = Astro.props;
 ---
 
-<ul data-pagefind-ignore class="not-prose mt-6 space-y-4">
+<ul data-pagefind-ignore class="not-prose mt-6 space-y-4" style="font-family: var(--font-ui)">
   {eintraege.map((eintrag) => (
     <li class="rounded-xl border border-neutral-200 p-4 dark:border-neutral-800">
       <p class="text-sm text-neutral-500"><time datetime={eintrag.datum.split('.').reverse().join('-')}>{eintrag.datum}</time></p>
