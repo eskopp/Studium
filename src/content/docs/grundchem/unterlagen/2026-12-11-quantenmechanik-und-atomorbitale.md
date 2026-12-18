@@ -2152,7 +2152,7 @@ Eigene Übungen. Sie sagen nichts darüber, was geprüft wird. A1 übt die vom D
 >
 > 2.  Für welche Zustände ist im Wasserstoffproblem die Energie gequantelt, und warum?
 >
-> **Muster:** (1) Das Elektron verhält sich je nach Versuch wie Teilchen oder Welle, verbunden durch $\lambda=h/p$; Gleichung (2) mit $x,y,z$ in m, $\psi$ in $\mathrm m^{-3/2}$, $h$ in J s, $m$ in kg, $E$, $V$ in J. (2) Gebundene Zustände ($E<0$), weil nur dafür endliche, normierbare Lösungen existieren und das nur bei $E_n$ gelingt.
+> **Muster:** (1) Das Elektron verhält sich je nach Versuch wie Teilchen oder Welle, verbunden durch $\lambda=h/p$; Gleichung [(3.1)](#gl-sg3d) mit $x,y,z$ in m, $\psi$ in $\mathrm m^{-3/2}$, $h$ in J s, $m$ in kg, $E$, $V$ in J. (2) Gebundene Zustände ($E<0$), weil nur dafür endliche, normierbare Lösungen existieren und das nur bei $E_n$ gelingt.
 
 **Punktwolke, Kontur und die Grenze der Anschauung**
 
@@ -2262,7 +2262,7 @@ Eigene Übungen. Sie sagen nichts darüber, was geprüft wird. A1 übt die vom D
 **Rechenbeispiele**
 
 > [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Wahrscheinlichkeit im 1s-Orbital
-> Für $R=a_0$ gibt Gleichung (5) $P(r<a_0)=1-\mathrm{e}^{-2}(1+2+2)=1-5\,\mathrm{e}^{-2}\approx0{,}323$. Das Elektron ist mit etwa $32\,\%$ innerhalb der ersten Bohrschen Bahn und mit $68\,\%$ außerhalb.
+> Für $R=a_0$ gibt Gleichung [(3.6)](#gl-p97) $P(r<a_0)=1-\mathrm{e}^{-2}(1+2+2)=1-5\,\mathrm{e}^{-2}\approx0{,}323$. Das Elektron ist mit etwa $32\,\%$ innerhalb der ersten Bohrschen Bahn und mit $68\,\%$ außerhalb.
 
 ### 16.5 Weitere Abbildungen
 
