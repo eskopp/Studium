@@ -90,7 +90,7 @@ Zwei Beispiele für konservative Kräfte, die man selbst nachrechnen kann:
 
 ## Weiter
 
-- [2.3.3 und 2.3.4 Potentielle und kinetische Energie](/exphy1/skript/mechanik-des-massenpunktes/energieerhaltungssatz/potentielle-und-kinetische-energie/)
+- [2.3.3 und 2.3.4 Potentielle und kinetische Energie](/exphy1/potentielle-und-kinetische-energie/)
 
 ## Quellen
 

@@ -16,7 +16,7 @@ weight: 2
 > $$ \mathbf{p} = m_\mathrm{t}\,\mathbf{v} , \qquad [p] = \mathrm{kg\,m/s} . $$
 
 > [!TIP] In einfachen Worten
-> Wer im Bus steht und der Bus bremst, fliegt nach vorn. Der Körper möchte seine Geschwindigkeit behalten. Das Axiom sagt auch, dass es besondere Bezugssysteme gibt, in denen das ohne Zutun gilt. Wie diese Systeme zueinander stehen, steht in [3.1 Inertialsysteme und Galilei-Transformation](/exphy1/skript/bewegte-bezugssysteme/inertialsysteme-und-galilei-transformation/).
+> Wer im Bus steht und der Bus bremst, fliegt nach vorn. Der Körper möchte seine Geschwindigkeit behalten. Das Axiom sagt auch, dass es besondere Bezugssysteme gibt, in denen das ohne Zutun gilt. Wie diese Systeme zueinander stehen, steht in [3.1 Inertialsysteme und Galilei-Transformation](/exphy1/inertialsysteme-und-galilei-transformation/).
 
 ## Das zweite Axiom: Kraft und Beschleunigung
 
@@ -77,7 +77,7 @@ Wodurch sie aufgebracht wird, hängt vom Fall ab, bei einem Stein an der Schnur 
 
 ## Weiter
 
-- [2.2.2.1 Welche Kräfte wirken?](/exphy1/skript/mechanik-des-massenpunktes/dynamik/welche-kraefte-wirken/)
+- [2.2.2.1 Welche Kräfte wirken?](/exphy1/welche-kraefte-wirken/)
 
 ## Quellen
 

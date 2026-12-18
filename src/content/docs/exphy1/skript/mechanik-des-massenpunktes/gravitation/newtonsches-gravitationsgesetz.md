@@ -33,7 +33,7 @@ $$
 Das dritte Keplersche Gesetz verlangt, dass $T^2/r^3$ konstant ist. Das geht nur für $n = 2$. Also ist $F \propto 1/r^2$, und die Konstante $c$ ist die Gravitationskonstante $\gamma$.
 
 > [!CAUTION] Stolperstelle
-> Die Herleitung gilt hier nur für Kreisbahnen. Dass sie auch für Ellipsen gilt, zeigt erst die Rechnung in [2.5.3 Planetenbahnen](/exphy1/skript/mechanik-des-massenpunktes/gravitation/planetenbahnen/). Außerdem ist die Sonne dabei als ruhend angenommen.
+> Die Herleitung gilt hier nur für Kreisbahnen. Dass sie auch für Ellipsen gilt, zeigt erst die Rechnung in [2.5.3 Planetenbahnen](/exphy1/planetenbahnen/). Außerdem ist die Sonne dabei als ruhend angenommen.
 
 ## Die Messung von $\gamma$
 
@@ -53,7 +53,7 @@ Auch heute versucht man, $\gamma$ genauer zu bestimmen, weil die Konstante in de
 
 ## Weiter
 
-- [2.5.3 und 2.5.4 Planetenbahnen und effektives Potential](/exphy1/skript/mechanik-des-massenpunktes/gravitation/planetenbahnen/)
+- [2.5.3 und 2.5.4 Planetenbahnen und effektives Potential](/exphy1/planetenbahnen/)
 
 ## Quellen
 

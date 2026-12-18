@@ -67,7 +67,7 @@ Beide Kräfte sind gleich groß und zeigen in entgegengesetzte Richtungen. Das g
 
 ## Weiter
 
-- [2.5.6 Der Virialsatz](/exphy1/skript/mechanik-des-massenpunktes/gravitation/virialsatz/)
+- [2.5.6 Der Virialsatz](/exphy1/virialsatz/)
 
 ## Quellen
 

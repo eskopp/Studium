@@ -12,7 +12,7 @@ weight: 4
 
 ## Was in den Vorlesungen vorkam
 
-- **Spektrum:** Rubidium hat Linien im roten und im blauen Bereich, ähnlich wie Kalium. Mit dem Auge sind beide schwer zu unterscheiden, im Spektroskop erkennt man sie an ihren Linien. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/atombau/linienspektren-und-welle-teilchen/).
+- **Spektrum:** Rubidium hat Linien im roten und im blauen Bereich, ähnlich wie Kalium. Mit dem Auge sind beide schwer zu unterscheiden, im Spektroskop erkennt man sie an ihren Linien. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/linienspektren-und-welle-teilchen/).
 
 ## Quellen
 

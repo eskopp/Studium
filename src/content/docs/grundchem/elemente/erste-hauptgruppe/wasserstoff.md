@@ -12,10 +12,10 @@ weight: 1
 
 ## Was in den Vorlesungen vorkam
 
-- **Atombau:** Im Bohrschen Modell läuft das Elektron auf Kreisbahnen. Die erste Bahn hat den Radius $0{,}053\,\mathrm{nm}$, die Energie im Grundzustand ist $-13{,}6\,\mathrm{eV}$. Siehe [Das Bohrsche Atommodell](/grundchem/atombau/bohrsches-atommodell/).
-- **Spektrum:** Die Rückfälle auf $n = 1$, $n = 2$ und $n = 3$ heißen Lyman-, Balmer- und Paschen-Serie. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/atombau/linienspektren-und-welle-teilchen/).
-- **Gewinnung:** Bei der Elektrolyse von Wasser entsteht Wasserstoff an der Kathode. Man weist ihn mit der Knallgasprobe nach, und es entstehen doppelt so viele Wasserstoff- wie Sauerstoffmoleküle. Siehe [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
-- **Vorkommen:** Im Meerwasser macht Wasserstoff $11\,\%$ der Masse aus, weil er im Wasser gebunden ist. Siehe [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
+- **Atombau:** Im Bohrschen Modell läuft das Elektron auf Kreisbahnen. Die erste Bahn hat den Radius $0{,}053\,\mathrm{nm}$, die Energie im Grundzustand ist $-13{,}6\,\mathrm{eV}$. Siehe [Das Bohrsche Atommodell](/grundchem/bohrsches-atommodell/).
+- **Spektrum:** Die Rückfälle auf $n = 1$, $n = 2$ und $n = 3$ heißen Lyman-, Balmer- und Paschen-Serie. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/linienspektren-und-welle-teilchen/).
+- **Gewinnung:** Bei der Elektrolyse von Wasser entsteht Wasserstoff an der Kathode. Man weist ihn mit der Knallgasprobe nach, und es entstehen doppelt so viele Wasserstoff- wie Sauerstoffmoleküle. Siehe [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
+- **Vorkommen:** Im Meerwasser macht Wasserstoff $11\,\%$ der Masse aus, weil er im Wasser gebunden ist. Siehe [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
 
 ## Quellen
 

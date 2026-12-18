@@ -12,9 +12,9 @@ weight: 3
 
 ## Was in den Vorlesungen vorkam
 
-- **Spektrum:** Kalium hat Linien im roten und im blauen Bereich. Das Natriumgelb kann sie überdecken. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/atombau/linienspektren-und-welle-teilchen/).
-- **Vorkommen:** Kalium macht $2{,}1\,\%$ der Erdkruste aus. Siehe [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
-- **Versuch:** Kaliumpermanganat oxidiert Salzsäure, dabei entsteht Chlor. Das war der erste Schritt im Leuchtversuch mit angeregtem Sauerstoff. Siehe [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
+- **Spektrum:** Kalium hat Linien im roten und im blauen Bereich. Das Natriumgelb kann sie überdecken. Siehe [Linienspektren und Welle-Teilchen-Dualismus](/grundchem/linienspektren-und-welle-teilchen/).
+- **Vorkommen:** Kalium macht $2{,}1\,\%$ der Erdkruste aus. Siehe [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
+- **Versuch:** Kaliumpermanganat oxidiert Salzsäure, dabei entsteht Chlor. Das war der erste Schritt im Leuchtversuch mit angeregtem Sauerstoff. Siehe [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
 
 ## Quellen
 

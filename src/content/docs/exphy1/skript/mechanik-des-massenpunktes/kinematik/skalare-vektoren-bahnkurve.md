@@ -60,7 +60,7 @@ Der Punkt ist dann fast am obersten Punkt des Kreises. Der Winkel steht im Bogen
 
 ## Weiter
 
-- [2.1.3 und 2.1.4 Geschwindigkeit und Beschleunigung](/exphy1/skript/mechanik-des-massenpunktes/kinematik/geschwindigkeit-beschleunigung/)
+- [2.1.3 und 2.1.4 Geschwindigkeit und Beschleunigung](/exphy1/geschwindigkeit-beschleunigung/)
 
 ## Quellen
 

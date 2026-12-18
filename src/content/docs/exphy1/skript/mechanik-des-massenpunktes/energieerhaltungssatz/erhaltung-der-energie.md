@@ -36,7 +36,7 @@ $$
 v = \sqrt{2\,g\,h} = \sqrt{2\cdot 9{,}81\,\mathrm{m/s^2}\cdot 20\,\mathrm{m}} \approx 19{,}8\,\mathrm{m/s} .
 $$
 
-Das ist dasselbe Ergebnis wie in der Kinematik, siehe [2.1.5.1](/exphy1/skript/mechanik-des-massenpunktes/kinematik/gleichfoermig-beschleunigte-bewegung/), nur ohne die Fallzeit. Die Masse kürzt sich heraus. Die Zahlen sind frei gewählt.
+Das ist dasselbe Ergebnis wie in der Kinematik, siehe [2.1.5.1](/exphy1/gleichfoermig-beschleunigte-bewegung/), nur ohne die Fallzeit. Die Masse kürzt sich heraus. Die Zahlen sind frei gewählt.
 
 > [!CAUTION] Stolperstelle
 > Der Satz gilt nur für **konservative** Kräfte. Bei Reibung geht mechanische Energie in Wärme über, und die Summe $W_\mathrm{pot} + W_\mathrm{kin}$ sinkt. Insgesamt bleibt die Energie auch dann erhalten, aber nicht mehr in der mechanischen Form.
@@ -78,7 +78,7 @@ Beides habe ich nachgerechnet. Mit dem Gradienten kann man auch aus einer Energi
 
 ## Weiter
 
-- [2.4 Drehimpuls und Drehmoment](/exphy1/skript/mechanik-des-massenpunktes/drehimpuls-und-drehmoment/)
+- [2.4 Drehimpuls und Drehmoment](/exphy1/drehimpuls-und-drehmoment/)
 
 ## Quellen
 

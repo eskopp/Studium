@@ -16,7 +16,7 @@ weight: 2
 - Strontiumverbindungen färben Feuerwerk rot (Rotfeuer).
 - Radioaktives Strontium kann wegen der Ähnlichkeit zu Calcium in die Knochen eingebaut werden.
 
-Ausführlich: [Strontium, Barium und Radium](/grundchem/wasser-und-sauerstoff/strontium-barium-radium/).
+Ausführlich: [Strontium, Barium und Radium](/grundchem/strontium-barium-radium/).
 
 ## Quellen
 

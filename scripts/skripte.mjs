@@ -134,6 +134,13 @@ function pageCount(pdf) {
   }
 }
 
+// Artikel tief in einem Modul haben die kurze URL /<modul>/<artikel>/ (so wie das Theme sie bildet), Serien wie uebung/01 behalten den Pfad.
+const seriesFolders = ['uebung', 'hausaufgaben', 'praktikum', 'unterlagen'];
+function articleUrl(folderUrl, name) {
+  const [modul, ...rest] = folderUrl.split('/').filter(Boolean);
+  return rest.length >= 1 && !seriesFolders.includes(rest[0]) ? `/${modul}/${name}/` : `${folderUrl}${name}/`;
+}
+
 // Handgeschriebene Artikel zur selben Vorlesung finden, ohne eine Zuordnung zu pflegen: Titel "Vorlesung TT.MM.JJJJ: ..."
 function articlesFor(modul, date) {
   const found = [];
@@ -144,7 +151,7 @@ function articlesFor(modul, date) {
       } else if (/\.mdx?$/.test(entry.name)) {
         const title = readFileSync(join(dir, entry.name), 'utf8').match(/^title:\s*"?(.*?)"?\s*$/m)?.[1];
         if (title && title.includes(`Vorlesung ${germanDate(date)}`)) {
-          found.push({ title, href: entry.name.startsWith('index.') ? url : `${url}${entry.name.replace(/\.mdx?$/, '')}/` });
+          found.push({ title, href: entry.name.startsWith('index.') ? url : articleUrl(url, entry.name.replace(/\.mdx?$/, '')) });
         }
       }
     }
@@ -162,6 +169,7 @@ function lecturePage({ lecture, fach, title, description, documents, articles, s
 title: ${q(heading)}
 description: ${q(description)}
 weight: ${weight}
+datum: ${lecture.date}
 tiles: false
 ---
 import Dokumente from '../../../../components/Dokumente.astro';

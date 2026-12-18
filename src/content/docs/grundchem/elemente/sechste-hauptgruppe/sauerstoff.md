@@ -19,7 +19,7 @@ weight: 1
 - **Versuch:** Angeregter Sauerstoff leuchtete beim Zurückfallen rot, mit Fluoreszenzfarbstoff blau bis violett.
 - **Gesundheit:** Reiner Sauerstoff schädigt bei langem Einatmen das Lungengewebe.
 
-Ausführlich: [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
+Ausführlich: [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
 
 ## Quellen
 

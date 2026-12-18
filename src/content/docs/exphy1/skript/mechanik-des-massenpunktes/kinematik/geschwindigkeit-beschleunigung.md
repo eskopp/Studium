@@ -63,7 +63,7 @@ Nach $t = 3{,}0\,\mathrm{s}$ liegt der Körper bei $x = 18\,\mathrm{m}$ und hat 
 
 ## Weiter
 
-- [2.1.5.1 Gleichförmig beschleunigte Bewegung](/exphy1/skript/mechanik-des-massenpunktes/kinematik/gleichfoermig-beschleunigte-bewegung/)
+- [2.1.5.1 Gleichförmig beschleunigte Bewegung](/exphy1/gleichfoermig-beschleunigte-bewegung/)
 
 ## Quellen
 

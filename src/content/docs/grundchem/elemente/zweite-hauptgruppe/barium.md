@@ -16,7 +16,7 @@ weight: 3
 - **Verbindungen:** Bariumsulfat dient als weißes Pigment, Füllstoff und Röntgenkontrastmittel, Bariumnitrat färbt Feuerwerk grün, Bariumoxid ist ein Trockenmittel.
 - **Giftigkeit:** Bariumsulfat löst sich kaum und ist deshalb bei bestimmungsgemäßer Anwendung vergleichsweise unbedenklich. Lösliche Bariumverbindungen wie Bariumnitrat sind stark giftig.
 
-Ausführlich: [Strontium, Barium und Radium](/grundchem/wasser-und-sauerstoff/strontium-barium-radium/).
+Ausführlich: [Strontium, Barium und Radium](/grundchem/strontium-barium-radium/).
 
 ## Quellen
 

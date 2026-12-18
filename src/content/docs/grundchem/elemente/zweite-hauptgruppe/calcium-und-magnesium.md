@@ -16,11 +16,11 @@ weight: 1
 
 ## Was in den Vorlesungen vorkam
 
-- **Wasserhärte:** Die Härte gibt an, wie viele $\mathrm{Ca^{2+}}$- und $\mathrm{Mg^{2+}}$-Ionen im Wasser gelöst sind. Man unterscheidet temporäre Härte (Hydrogencarbonat, fällt beim Erhitzen als Kalk aus) und permanente Härte (Sulfat, Chlorid, Nitrat). Siehe [Wasserhärte und Ionenaustausch](/grundchem/wasser-und-sauerstoff/wasserhaerte-und-ionenaustausch/).
+- **Wasserhärte:** Die Härte gibt an, wie viele $\mathrm{Ca^{2+}}$- und $\mathrm{Mg^{2+}}$-Ionen im Wasser gelöst sind. Man unterscheidet temporäre Härte (Hydrogencarbonat, fällt beim Erhitzen als Kalk aus) und permanente Härte (Sulfat, Chlorid, Nitrat). Siehe [Wasserhärte und Ionenaustausch](/grundchem/wasserhaerte-und-ionenaustausch/).
 - **Kesselstein:** Der Kalk $\mathrm{CaCO_3}$ setzt sich im Wasserkocher ab. Essigsäure löst ihn.
 - **Ionenaustauscher:** Ein Kationenaustauscher bindet das Calcium und gibt dafür $\mathrm{H_3O^+}$ ab.
 - **Phosphat:** Phosphat bindet Calcium und Magnesium als schwerlösliche Phosphate, deshalb war es früher in Waschmitteln.
-- **Vorkommen:** Calcium macht $4{,}1\,\%$ der Erdkruste aus, Magnesium $2{,}3\,\%$. Siehe [Sauerstoff und die Chalkogene](/grundchem/wasser-und-sauerstoff/sauerstoff-und-chalkogene/).
+- **Vorkommen:** Calcium macht $4{,}1\,\%$ der Erdkruste aus, Magnesium $2{,}3\,\%$. Siehe [Sauerstoff und die Chalkogene](/grundchem/sauerstoff-und-chalkogene/).
 
 ## Quellen
 

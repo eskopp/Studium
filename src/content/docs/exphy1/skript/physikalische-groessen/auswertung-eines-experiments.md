@@ -87,7 +87,7 @@ Mit allen sieben Werten ist $s \approx 9{,}1\,\mathrm{ms}$ und $s/\sqrt{7} \appr
 
 ## Weiter
 
-- [1.3.3.3 Fehlerfortpflanzung](/exphy1/skript/physikalische-groessen/fehlerfortpflanzung/)
+- [1.3.3.3 Fehlerfortpflanzung](/exphy1/fehlerfortpflanzung/)
 
 ## Quellen
 

@@ -63,15 +63,15 @@ Das ist die Grundlage für die Drehbewegung des starren Körpers. $\mathbf{L}$ u
 > [!NOTE] Ergebnis
 > Bei einer **Zentralkraft** $\mathbf{F} = f(r)\,\mathbf{e}_r$ ist $\mathbf{r}\parallel\mathbf{F}$, also $\mathbf{M} = \mathbf{r}\times\mathbf{F} = 0$ und damit $\dot{\mathbf{L}} = 0$. Der Drehimpuls bezüglich des Kraftzentrums ist nach Betrag und Richtung konstant.
 
-Das nutzt man bei der Planetenbewegung aus: Weil $\mathbf{L}$ konstant ist, liegt die Bahn in einer Ebene, und der Fahrstrahl überstreicht in gleichen Zeiten gleiche Flächen, siehe [2.5.1 Keplersche Gesetze](/exphy1/skript/mechanik-des-massenpunktes/gravitation/keplersche-gesetze/).
+Das nutzt man bei der Planetenbewegung aus: Weil $\mathbf{L}$ konstant ist, liegt die Bahn in einer Ebene, und der Fahrstrahl überstreicht in gleichen Zeiten gleiche Flächen, siehe [2.5.1 Keplersche Gesetze](/exphy1/keplersche-gesetze/).
 
 > [!CAUTION] Stolperstelle
 > Drehimpuls und Drehmoment sind **axiale Vektoren**. Bei einer Raumspiegelung $(x, y, z) \to (-x, -y, -z)$ ändern sie ihr Vorzeichen nicht, sie haben gerade Parität. Ortsvektor und Impuls dagegen sind polare Vektoren und wechseln das Vorzeichen. Das kann man selbst nachprüfen: Das Vektorprodukt zweier Vektoren, die beide das Vorzeichen wechseln, wechselt es nicht.
 
 ## Weiter
 
-- [2.5.1 Keplersche Gesetze](/exphy1/skript/mechanik-des-massenpunktes/gravitation/keplersche-gesetze/)
-- [4.3 Drehimpuls eines Teilchensystems](/exphy1/skript/systeme-von-massenpunkten/drehimpuls-eines-teilchensystems/)
+- [2.5.1 Keplersche Gesetze](/exphy1/keplersche-gesetze/)
+- [4.3 Drehimpuls eines Teilchensystems](/exphy1/drehimpuls-eines-teilchensystems/)
 
 ## Quellen
 
