@@ -27,6 +27,14 @@ export default defineConfig({
         },
       },
     },
+    {
+      name: 'studium-applets',
+      hooks: {
+        'astro:config:setup': ({ injectScript }) => {
+          injectScript('page', `import '/src/applets/loader.ts';`);
+        },
+      },
+    },
     sitemap(),
     astrostudium({
       name: 'Technische Physik',

@@ -1162,6 +1162,12 @@ Abbildung 7.2: Eigene Zeichnung: Polarplot einiger Winkelfunktionen. Der Abstand
 
 </figure>
 
+#### Zum Ausprobieren
+
+Wähle eine Winkelfunktion und eine Schnittebene. Die Knotenebenen erkennt man daran, dass der Plot dort durch den Ursprung läuft und die Farbe wechselt. Bei $p_x$ in der $xz$-Ebene sieht man zwei Lappen, bei $d_{z^2}$ die beiden Knotenkegel als Vorzeichenwechsel.
+
+<div data-applet="winkelfunktionen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ### 7.3 Die Orbitale auf den Fotos
 
 <figure id="abb-s-radial">
