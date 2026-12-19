@@ -1,0 +1,71 @@
+.sa {
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 0.9rem;
+  padding: 1.1rem;
+  margin: 1.5rem 0;
+  display: grid;
+  gap: 1rem;
+}
+.sa-controls {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+.sa label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+.sa input[type='range'],
+.sa select {
+  width: 100%;
+}
+.sa select {
+  padding: 0.3rem;
+  border: 1px solid rgba(128, 128, 128, 0.5);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: inherit;
+}
+.sa select option {
+  background: #fff;
+  color: #111;
+}
+.sa canvas {
+  width: 100%;
+  display: block;
+  border-radius: 0.5rem;
+  background: rgba(128, 128, 128, 0.06);
+}
+.sa canvas.sa-square {
+  max-width: 24rem;
+  margin: 0 auto;
+}
+.sa-results {
+  display: grid;
+  gap: 0.2rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+.sa-results p {
+  font-size: 0.95rem;
+}
+.sa-results p,
+.sa-note,
+.sa-legend {
+  margin: 0;
+}
+.sa-note {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+.sa-legend {
+  font-size: 0.85rem;
+}
+.sa-key {
+  display: inline-block;
+  width: 1.4rem;
+  height: 0.35rem;
+  border-radius: 0.2rem;
+  vertical-align: middle;
+  margin-right: 0.3rem;
+}

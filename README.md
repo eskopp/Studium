@@ -21,7 +21,7 @@ Zeitstempel der Aufnahme stehen als `<span class="zeit">[Aufn. 0:19]</span>`, He
 
 ## Applets: kleine hier, große im Applets-Portal
 
-Kleine didaktische Applets stehen direkt in den Artikeln (Astro-Komponenten in `src/components/`, TypeScript, kein Rust und kein WebAssembly). Große, eigenständige Simulationen (Kreisel, Mehrkörperprobleme, numerische Differentialgleichungen, Quanten, 3D-Orbitale, Moleküldynamik) liegen im eigenständigen Repository [eskopp/Applets](https://github.com/eskopp/Applets) unter https://applets.erikskopp.de. Beide Projekte sind unabhängig, es gibt keine Build-Abhängigkeit. Sie verlinken sich gegenseitig mit absoluten HTTPS-Links direkt auf die passende Seite, nur auf Seiten, die es gibt.
+Kleine didaktische Applets stehen direkt in den Artikeln. Neue Applets sind TypeScript-Module `src/applets/<name>.applet.ts` mit einer Funktion `mount(root)`. Man bettet sie in jeder Markdown-Seite mit `<div data-applet="<name>"></div>` ein, `src/applets/loader.ts` lädt sie bei Bedarf. Die reine Mathematik liegt daneben in `*-math.ts` und hat Tests (`npm test`). Die älteren Applets sind Astro-Komponenten in `src/components/`. Kein Rust und kein WebAssembly. Große, eigenständige Simulationen (Kreisel, Mehrkörperprobleme, numerische Differentialgleichungen, Quanten, 3D-Orbitale, Moleküldynamik) liegen im eigenständigen Repository [eskopp/Applets](https://github.com/eskopp/Applets) unter https://applets.erikskopp.de. Beide Projekte sind unabhängig, es gibt keine Build-Abhängigkeit. Sie verlinken sich gegenseitig mit absoluten HTTPS-Links direkt auf die passende Seite, nur auf Seiten, die es gibt.
 
 ## Lokal bauen
 
