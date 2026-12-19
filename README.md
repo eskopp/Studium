@@ -19,6 +19,10 @@ Zu jeder Vorlesung und jedem Vortrag gibt es genau eine Seite, die vollständige
 
 Zeitstempel der Aufnahme stehen als `<span class="zeit">[Aufn. 0:19]</span>`, Hervorhebungen als Kästen (`> [!WICHTIG]`, `> [!MERKE]`, `> [!UNSICHER]`, `> [!ERGAENZUNG]`, `> [!ACHTUNG]`, `> [!SELBSTTEST]`, `> [!VERTIEFUNG]`). Abbildungen sind `<figure>` mit `<img>` und `<figcaption>`. Die Fotos von Folien und Tafeln gehören dem Dozenten, die Seiten stellen sie nur zum Nacharbeiten bereit. Die alten Adressen der Lernskripte, Lernzettel und PDFs leiten in `redirects.json` auf die Langfassung um.
 
+## Applets: kleine hier, große im Applets-Portal
+
+Kleine didaktische Applets stehen direkt in den Artikeln (Astro-Komponenten in `src/components/`, TypeScript, kein Rust und kein WebAssembly). Große, eigenständige Simulationen (Kreisel, Mehrkörperprobleme, numerische Differentialgleichungen, Quanten, 3D-Orbitale, Moleküldynamik) liegen im eigenständigen Repository [eskopp/Applets](https://github.com/eskopp/Applets) unter https://applets.erikskopp.de. Beide Projekte sind unabhängig, es gibt keine Build-Abhängigkeit. Sie verlinken sich gegenseitig mit absoluten HTTPS-Links direkt auf die passende Seite, nur auf Seiten, die es gibt.
+
 ## Lokal bauen
 
 ```bash
