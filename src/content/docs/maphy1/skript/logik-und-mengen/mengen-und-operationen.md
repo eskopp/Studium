@@ -62,3 +62,9 @@ A \cap (B \cup C) = (A \cap B) \cup (A \cap C) .
 $$
 
 Wie man so eine Gleichung beweist, zeigt der Artikel [Beweise mit Mengen](/maphy1/beweise-mit-mengen/).
+
+### Zum Ausprobieren
+
+Schalte die Zahlen zwischen den Regionen um und wähle eine Operation. Das Ergebnis ist im Diagramm gelb markiert. Probiere auch das Komplement aus: Es gibt an, was in der Grundmenge außerhalb liegt.
+
+<div data-applet="mengen-venn"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
