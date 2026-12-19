@@ -613,6 +613,10 @@ Der Dozent nannte als Alltagsbeispiel den Schlitten, den man mit Last hinter sic
 
 <a id="sec-roll"></a>
 
+**Zum Ausprobieren.** Ziehe einen Körper mit wachsender Kraft und beobachte den Sprung von der Haft- zur Gleitreibung. Die zweite Anordnung ist die schiefe Ebene aus dem vorigen Abschnitt: Der Grenzwinkel hängt nur von $\mu_H$ ab.
+
+<div data-applet="reibung"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ### 5.5 Rollreibung
 
 Bei der Rollreibung muss man aufpassen. Es sieht so aus, als wäre es die gleiche analytische Beziehung, aber das ist es nicht: Der Rollreibungskoeffizient $\mu_R$ ist eine *dimensionsbehaftete* Größe, denn $\mu_R F_N$ ist ein **Drehmoment** <span class="zeit">[Aufn. 0:49:24]</span>.
@@ -957,6 +961,10 @@ Abbildung 7.2: Tafel zum Schweredruck: links die Herleitung des statischen Druck
 
 > [!ERGAENZUNG] Rechenbeispiel (eigene Ergänzung): Zehn Meter Wasser
 > Der Schweredruck in $10\,\mathrm m$ Wassertiefe ist $p=1000\cdot9{,}81\cdot10\,\mathrm{Pa}=9{,}81\cdot10^{4}\,\mathrm{Pa}\approx0{,}98\,\mathrm{bar}$, also etwa ein zusätzlicher Atmosphärendruck. Das ist der Überdruck. Der Absolutdruck ist $p=p_0+\rho gH\approx1{,}01\,\mathrm{bar}+0{,}98\,\mathrm{bar}\approx2{,}0\,\mathrm{bar}$ mit dem Luftdruck $p_0\approx1{,}01\,\mathrm{bar}$ (nicht Teil der Vorlesung).
+
+**Zum Ausprobieren.** Verändere Tiefe, Flüssigkeit und Plattenfläche. Der Überdruck wächst linear mit der Tiefe, und die Kraft auf die Platte ist das Gewicht der Säule darüber.
+
+<div data-applet="hydrostatischer-druck"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 ### 7.2 Die Kompressibilität
 

@@ -55,6 +55,15 @@ $$
 
 Das zweite Gesetz sagt $\mathrm{d}A/\mathrm{d}t = \text{konstant}$, also ist $\mathbf{L}$ konstant. Man kann daraus mit Newton schließen, dass die Gravitationskraft eine **Zentralkraft** ist, siehe [2.4](/exphy1/drehimpuls-und-drehmoment/).
 
+### Zum Ausprobieren
+
+Stelle die Exzentrizität ein und teile die Bahn in gleiche Zeitabschnitte. Alle farbigen Sektoren haben dieselbe Fläche, obwohl sie ganz verschieden aussehen: Das ist das zweite Gesetz.
+
+<div data-applet="keplersche-gesetze"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Zwei, drei und viele Körper unter Gravitation, vom Kepler-Problem bis zum chaotischen Dreikörperproblem, mit Vergleich der Integrationsverfahren: [N-Körper-Gravitationssimulation](https://applets.erikskopp.de/physik/n-koerper/).
+
 ## Weiter
 
 - [2.5.2 Newtonsches Gravitationsgesetz](/exphy1/newtonsches-gravitationsgesetz/)

@@ -106,6 +106,12 @@ Etwa zwei Drittel aller Werte liegen innerhalb von $\pm\sigma$ um den Mittelwert
 > [!CAUTION] Stolperstelle
 > Die $68\,\%$ gelten nur für die Gauß-Verteilung. Und $\sigma$ ist nicht die Wahrscheinlichkeit selbst, sondern die Breite der Verteilung. Eine kleine Standardabweichung heißt eine scharfe Messung.
 
+### Zum Ausprobieren
+
+Ändere den Erwartungswert und beobachte, wie sich die Poisson-Verteilung der Gauß-Verteilung nähert. Mit dem Intervall $\mu \pm n\sigma$ siehst du, wie viel Wahrscheinlichkeit innerhalb von einer, zwei und drei Standardabweichungen liegt.
+
+<div data-applet="verteilungen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ## Weiter
 
 - [1.3.2 und 1.3.3 Auswertung eines Experiments](/exphy1/auswertung-eines-experiments/)

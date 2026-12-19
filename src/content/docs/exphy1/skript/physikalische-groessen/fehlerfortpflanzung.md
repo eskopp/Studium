@@ -84,6 +84,12 @@ Das ergibt $g = (9{,}93 \pm 0{,}11)\,\mathrm{m/s^2}$. Der Fehler kommt fast alle
 > [!CAUTION] Stolperstelle
 > Die quadratische Addition gilt nur für **voneinander unabhängige** Fehler, und sie beschreibt zufällige Streuungen. In manchen Fällen, zum Beispiel in einem Praktikum, rechnet man stattdessen mit dem **Größtfehler** und addiert die Beträge der Einzelbeiträge. Dann ist der Fehler größer. Welches Verfahren man verwenden soll, steht in der jeweiligen Anleitung. Die Regel in dieser Vorlesung ist die quadratische Addition.
 
+### Zum Ausprobieren
+
+Wähle eine Formel und gib Werte und Fehler ein. Das Applet zeigt, welche Messgröße den Fehler dominiert, den Unterschied zwischen quadratischer Addition und Größtfehler und eine Kontrolle durch Simulation. Mit dem Knopf setzt du die Zahlen des Beispiels oben ein.
+
+<div data-applet="fehlerfortpflanzung"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ## Weiter
 
 - [2 Mechanik des Massenpunktes](/exphy1/skalare-vektoren-bahnkurve/): Das Ergebnis $g = 2\Delta x/\Delta t^2$ folgt aus der gleichförmig beschleunigten Bewegung.
