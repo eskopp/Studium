@@ -1168,6 +1168,9 @@ Wähle eine Winkelfunktion und eine Schnittebene. Die Knotenebenen erkennt man d
 
 <div data-applet="winkelfunktionen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
+> [!TIP] Mehr dazu in der großen Simulation
+> Die Orbitale des Wasserstoffatoms mit allen Quantenzahlen als drehbare dreidimensionale Punktwolke, mit Vorzeichen der Wellenfunktion und radialer Verteilung: [Atomorbitale in 3D](https://applets.erikskopp.de/chemie/atomorbitale/).
+
 ### 7.3 Die Orbitale auf den Fotos
 
 <figure id="abb-s-radial">

@@ -59,6 +59,15 @@ Der Raman-Effekt ist sehr schwach. Seinen großen Aufschwung hat er erst mit sta
 
 Eine Schwingungsbande hat eine Feinstruktur, weil sich das Molekül gleichzeitig dreht. Es entstehen **Rotations-Schwingungs-Spektren**. Das klassische Beispiel ist Chlorwasserstoff, HCl: Seine Schwingungsbande ist durch die Rotationsübergänge in viele einzelne Linien aufgespalten. So bekommt man auch Informationen über die Symmetrie und die Bindungsstärke.
 
+### Zum Ausprobieren
+
+Wähle ein Molekül und die Temperatur. Der Abstand der Linien ist $2B$, die Lücke in der Mitte gehört zum verbotenen Übergang ohne Änderung von $J$. Bei höherer Temperatur sind mehr Rotationsniveaus besetzt, und die Bande wird breiter.
+
+<div data-applet="rotation-schwingung"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Das Morse-Potential, Obertöne und die Normalschwingungen von CO₂ und H₂O mit ihrer IR-Aktivität zeigt das Applets-Portal: [Molekülschwingungen und IR-Spektroskopie](https://applets.erikskopp.de/chemie/molekuelschwingungen/).
+
 ## Symmetrie und C60
 
 Je symmetrischer ein Molekül ist, desto mehr Schwingungen fallen im Spektrum aufeinander und desto weniger Banden sieht man. C60 besteht aus 60 Kohlenstoffatomen und ist aufgebaut wie ein Fußball aus Fünf- und Sechsecken. Es hat sehr hohe Symmetrie (Ikosaedersymmetrie), obwohl es 60 Atome hat. Deshalb zeigt es nur wenige Banden. Verändert man das Molekül chemisch (Derivatisierung), sinkt die Symmetrie, und die Zahl der Banden steigt stark an. Das ist ein gängiger Nachweis dafür, dass ein C60-Derivat entstanden ist.

@@ -51,6 +51,15 @@ Die Abstände der Bahnen werden nach außen größer, die Abstände der Energien
 
 Die Vorlesung nutzt das auch, um zu erklären, warum man bei einem Atom mit mehreren Elektronen zuerst ein äußeres Elektron entfernt: Es ist weniger fest gebunden als ein inneres. Die Formeln oben gelten aber genau nur für Wasserstoff, also für ein Elektron. Bei mehreren Elektronen stoßen sich diese gegenseitig ab, und die Rechnung wird komplizierter. Als Bild bleibt es richtig.
 
+### Zum Ausprobieren
+
+Wähle die Bahn und beobachte, wie Radius, Geschwindigkeit und Energie von $n$ abhängen. Der Sprung auf eine tiefere Bahn gibt ein Photon ab, dessen Wellenlänge das Applet ausrechnet.
+
+<div data-applet="bohr-atommodell"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Alle Linien der Serien, die Isotopieverschiebung und das Helium-Ion zeigt das Wasserstoffatom mit seinen Energieniveaus im Applets-Portal: [Wasserstoffatom und Spektroskopie](https://applets.erikskopp.de/chemie/wasserstoffspektrum/).
+
 ### Herleitung
 
 Die Anziehung zwischen Proton und Elektron (Coulomb-Kraft) hält das Elektron auf der Kreisbahn:

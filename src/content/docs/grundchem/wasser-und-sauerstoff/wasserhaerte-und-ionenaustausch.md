@@ -52,6 +52,12 @@ Im Haushalt tauscht ein Enthärter Calcium meist gegen Natrium aus. Das Wasser b
 
 Soll das Wasser vollständig entsalzt werden, braucht man zwei Austauscher: einen für positive und einen für negative Ionen.
 
+### Zum Ausprobieren
+
+Gib den Gehalt an Calcium und Magnesium ein, wie er auf einer Wasseranalyse steht. Das Applet rechnet in mmol/l und in Grad deutscher Härte um und sagt, wie viel Natrium ein Ionenaustauscher dem Wasser mitgibt.
+
+<div data-applet="wasserhaerte"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ## Phosphat und Gewässer
 
 Phosphat bindet Calcium und Magnesium als schwerlösliche Phosphate. Deshalb steckte es früher in Waschmitteln. Im Abwasser hat es aber eine Folge:

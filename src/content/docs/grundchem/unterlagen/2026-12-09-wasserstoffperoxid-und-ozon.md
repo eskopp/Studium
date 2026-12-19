@@ -188,6 +188,10 @@ Abbildung 2.1: Eine exotherme Reaktion. Der Katalysator senkt die Barriere, die 
 
 </figure>
 
+**Zum Ausprobieren.** Verändere $\Delta H$, die Aktivierungsenergie und den Katalysator. Die Höhe der Barriere bestimmt die Geschwindigkeit, der Unterschied zwischen Edukten und Produkten (zusammen mit $\Delta S$ und $T$) das Gleichgewicht.
+
+<div data-applet="reaktionsenergie"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 > [!ERGAENZUNG] Ergänzung (nicht aus der Vorlesung)
 > **Beispiel: Zerfall von Wasserstoffperoxid.** Die Zerfallsreaktion
 >
@@ -341,6 +345,9 @@ $$
 $$
 
 Das entspricht einer Doppelbindung und passt zur Bindungslänge von $1{,}21\,\text{\AA}$ (die Vorlesung nannte denselben Wert). Das Wichtigste ist aber die Besetzung der beiden $\pi^*$-Orbitale. Sie sind gleich energiereich und enthalten zusammen nur zwei Elektronen. Nach der Hundschen Regel besetzt jedes Orbital ein Elektron, die Spins sind parallel.
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Das Molekülorbitalschema von O₂ und allen zweiatomigen Molekülen von H₂ bis Ne₂ mit Besetzung, Bindungsordnung und Magnetismus: [Molekülorbitaldiagramme](https://applets.erikskopp.de/chemie/molekuelorbitale/).
 
 ### 3.3 Paramagnetismus und Diamagnetismus
 
@@ -1177,6 +1184,9 @@ Als Merkmal einer oszillierenden Reaktion nannte Prof. Scharff <span class="zeit
 > Der Brusselator ist ein *Modell*. Er beschreibt keine wirkliche Reaktion im Detail, sondern zeigt, welche Eigenschaften genügen, um Schwingungen zu erzeugen. Reale Oszillatoren wie die Belousov-Zhabotinsky-Reaktion werden mit komplizierteren Modellen beschrieben, zum Beispiel dem Oregonator. Für die Briggs-Rauscher-Reaktion gibt es eigene Modelle mit mehr als einem Dutzend Schritten.
 
 <a id="sec-briggs"></a>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Phasenraum, Grenzzyklus und Bifurkationsdiagramm des Brusselators zum Verändern der Parameter: [Chemische Oszillationen](https://applets.erikskopp.de/chemie/chemische-oszillationen/).
 
 ### 7.4 Die Briggs-Rauscher-Reaktion
 

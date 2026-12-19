@@ -29,3 +29,27 @@ export function fitCanvas(canvas: HTMLCanvasElement, height: number): CanvasRend
 
 export const COLOR_POSITIVE = '#2563eb';
 export const COLOR_NEGATIVE = '#dc2626';
+
+export function slider(label: string, min: number, max: number, step: number, value: number) {
+  const box = el('label');
+  const out = el('output');
+  const text = el('span', {}, `${label}: `);
+  text.append(out);
+  const input = el('input', { type: 'range', min: String(min), max: String(max), step: String(step), value: String(value) });
+  box.append(text, input);
+  return { box, input, out };
+}
+
+export function choice(label: string, options: readonly { value: string; label: string }[], value: string) {
+  const box = el('label');
+  box.append(el('span', {}, label));
+  const select = el('select', { 'aria-label': label });
+  for (const option of options) select.append(el('option', { value: option.value }, option.label));
+  select.value = value;
+  box.append(select);
+  return { box, select };
+}
+
+/** Colour of the surrounding text, so that drawings follow the light and dark theme. */
+export const textColor = (element: HTMLElement): string => getComputedStyle(element).color;
+

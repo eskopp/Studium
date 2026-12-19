@@ -578,6 +578,9 @@ Abbildung 3.2: Messprinzip von IR- und Raman-Spektroskopie (schematische eigene 
 > [!UNSICHER] Noch nicht sicher
 > Der Abschnitt über Raman-Spektroskopie ist im Transkript sehr lückenhaft (<span class="zeit">[Aufn. 1:00]</span> bis <span class="zeit">[Aufn. 1:02]</span>). Mehrere Sätze sind kaum zu verstehen. Eine längere Anekdote über ein Gerät mit hoher Laserleistung gebe ich nicht wieder.
 
+> [!TIP] Mehr dazu in der großen Simulation
+> Das Morse-Potential, Obertöne und die Normalschwingungen von CO₂ und H₂O mit ihrer IR-Aktivität: [Molekülschwingungen und IR-Spektroskopie](https://applets.erikskopp.de/chemie/molekuelschwingungen/).
+
 ### 3.3 Symmetrie am Beispiel C$_{60}$
 
 Die Vorlesung nannte noch einen schönen Nutzen der Spektroskopie <span class="zeit">[Aufn. 0:56]</span>: Bei Molekülen mit hoher Symmetrie fallen verschiedene Schwingungen zusammen. Das Beispiel ist $\mathrm{C_{60}}$, das *Fußballmolekül* <span class="zeit">[Aufn. 0:57]</span>. Es besteht aus $60$ Kohlenstoffatomen, die in Sechsecken und Fünfecken angeordnet sind wie bei einem Fußball. Es hat die hohe *Ikosaedersymmetrie* <span class="zeit">[Aufn. 0:57]</span>.
@@ -666,6 +669,9 @@ Abbildung 4.2: Energieniveaus des Wasserstoffatoms mit Übergängen der Lyman-, 
 > $$
 >
 > Dabei ist $n_\mathrm u$ die untere und $n_\mathrm o$ die obere Bahn. Für $n_\mathrm u=1,2,3$ ergeben sich die Serien von Lyman, Balmer und Paschen.
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Energieniveaus, Serien und Spektrallinien von Wasserstoff, Deuterium und He⁺ zum Verändern: [Wasserstoffatom und Spektroskopie](https://applets.erikskopp.de/chemie/wasserstoffspektrum/).
 
 ### 4.2 Alkalimetalle
 
