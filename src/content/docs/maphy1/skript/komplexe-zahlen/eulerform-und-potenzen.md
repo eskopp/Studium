@@ -86,6 +86,15 @@ $$
 > [!CAUTION] Stolperstelle
 > Man darf **nicht gliedweise** potenzieren: $(\sqrt{3} + i)^{13}$ ist nicht $(\sqrt{3})^{13} + i^{13}$. Und den Winkel $13\pi/6$ solltest du auf $\pi/6$ reduzieren, bevor du Sinus und Kosinus ausrechnest, sonst rechnest du mit unhandlichen Winkeln. Das Ergebnis bleibt dasselbe, weil $\cos$ und $\sin$ sich nach $2\pi$ wiederholen.
 
+### Zum Ausprobieren
+
+Verändere Betrag, Winkel und Exponent und beobachte die Potenzen $z, z^2, \dots, z^n$. Der Betrag wird mit $r^k$ größer oder kleiner, der Winkel wächst um $\varphi$ pro Schritt.
+
+<div data-applet="eulerform-potenzen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Wie komplexe Funktionen wie $z^2$, $e^z$ oder $1/z$ die ganze Ebene abbilden, zeigen Gebietsfärbung und Gitterbild im Applets-Portal: [Komplexe Funktionen und Abbildungen](https://applets.erikskopp.de/mathematik/komplexe-funktionen/).
+
 ## Real- und Imaginärteil, Betrag und Konjugierte aus jeder Form
 
 Je nach Darstellung liest man die Größen so ab:

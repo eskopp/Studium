@@ -33,6 +33,15 @@ Für $x = 3$ ergibt das $(g \circ f)(3) = 1^2 = 1$, aber $(f \circ g)(3) = 2 \cd
 > [!CAUTION] Stolperstelle
 > Die Verkettung ist **nicht vertauschbar**. Im Beispiel ist $g \circ f \neq f \circ g$. Die Reihenfolge bestimmt, welche Funktion zuerst wirkt. Außerdem muss das Ergebnis von $f$ im Definitionsbereich von $g$ liegen, sonst kann man $g \circ f$ nicht bilden.
 
+### Zum Ausprobieren
+
+Wähle zwei Funktionen und vergleiche $g \circ f$ (violett: $f \circ g$) mit den Ausgangsfunktionen. Mit $\sqrt{x}$ oder $\ln x$ siehst du, wo die Verkettung nicht definiert ist.
+
+<div data-applet="verkettung"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Bis zu drei Funktionen mit Parametern zeichnen, mit Tangente, Nullstellen und Extrema, gibt es im Applets-Portal: [Funktionenplotter](https://applets.erikskopp.de/mathematik/funktionen/).
+
 ## Injektiv und surjektiv bei der Verkettung
 
 ### Zwei Sätze

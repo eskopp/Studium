@@ -100,6 +100,15 @@ Diese Winkel sind keine schönen Werte, deshalb gibt es hier keine einfache Form
 
 Die drei Lösungen liegen als Ecken eines gleichseitigen Dreiecks auf dem Kreis mit Radius $\sqrt[3]{2}$ um $0$, jeweils um $120^\circ$ gedreht.
 
+### Zum Ausprobieren
+
+Stelle $w$ und den Exponenten $n$ ein. Die Lösungen von $z^n = w$ bilden ein regelmäßiges $n$-Eck. Mit $\rho = 8$, $\theta = 180^\circ$ und $n = 3$ ist es das Beispiel „Dritte Wurzel aus minus acht“.
+
+<div data-applet="wurzeln"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
+> [!TIP] Mehr dazu in der großen Simulation
+> Die Abbildungen $z \mapsto z^n$ und ihre Umkehrung, die Wurzel, als Bild der ganzen Ebene zeigt das Applets-Portal: [Komplexe Funktionen und Abbildungen](https://applets.erikskopp.de/mathematik/komplexe-funktionen/).
+
 ## Gleichungen mit Verschiebung
 
 Steht links ein Ausdruck wie $(z + 1)^n$, führt man eine **Substitution** ein: $u = z + 1$. Man löst $u^n = w$ und rechnet am Ende zurück mit $z = u - 1$.

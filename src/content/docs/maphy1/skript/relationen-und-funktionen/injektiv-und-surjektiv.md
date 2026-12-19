@@ -240,6 +240,12 @@ Also ist $f$ **bijektiv**.
 > [!CAUTION] Stolperstelle
 > Die Funktion $x \mapsto x^2$ ist als $\mathbb{R} \to \mathbb{R}$ weder injektiv noch surjektiv. Als $\mathbb{R} \to [0,\infty)$ ist sie surjektiv, aber nicht injektiv. Als $[0,\infty) \to \mathbb{R}$ ist sie injektiv, aber nicht surjektiv. Erst als $[0,\infty) \to [0,\infty)$ ist sie bijektiv. Gleiche Formel, andere Mengen, andere Eigenschaft.
 
+### Zum Ausprobieren
+
+Lege fest, wohin jedes Element von $A$ abgebildet wird, und ändere die Größe der Mengen. Beobachte, wann zwei Pfeile im selben Punkt enden (nicht injektiv) und wann ein Punkt von $B$ keinen Pfeil bekommt (nicht surjektiv).
+
+<div data-applet="injektiv-surjektiv"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ## Endliche Mengen zählen
 
 Bei endlichen Mengen lässt sich alles abzählen. Für $A = \{1,2,3\}$ und $B = \{a,b\}$ gibt es $2^3 = 8$ Funktionen $A \to B$. Keine davon ist injektiv, denn drei Eingaben passen nicht in zwei Ausgänge ohne Doppelung. Sechs davon sind surjektiv. Die Funktion $1 \mapsto a$, $2 \mapsto a$, $3 \mapsto b$ ist ein Beispiel: Sie trifft $a$ und $b$, benutzt aber $a$ doppelt.
