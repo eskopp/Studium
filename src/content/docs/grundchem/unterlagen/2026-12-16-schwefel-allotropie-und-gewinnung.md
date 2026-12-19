@@ -387,6 +387,10 @@ Der Dozent erklärte, wie man Oxidationszahlen bestimmt <span class="zeit">[Aufn
 > [!MERKE] Merke
 > Oxidationszahlen sind eine Buchführung über Elektronen und keine echten Ladungen. Regel: Elektronenpaar zum elektronegativeren Partner, bei gleichen Partnern teilen. Die Summe der Oxidationszahlen ist die Ladung des Teilchens.
 
+**Zum Ausprobieren.** Wähle ein Teilchen und sieh, wie sich die Oxidationszahl von Schwefel aus der Summenformel ergibt. Schalte den Claus-Prozess zu, um die Komproportionierung von $\mathrm{H_2S}$ und $\mathrm{SO_2}$ zu sehen.
+
+<div data-applet="schwefel-oxidationsstufen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ### 6.3 Sauerstoffsäuren des Schwefels
 
 In meiner Mitschrift stehen drei Säuren mit Strukturformeln:
