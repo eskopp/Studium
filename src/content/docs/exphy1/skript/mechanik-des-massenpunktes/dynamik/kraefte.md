@@ -18,6 +18,12 @@ weight: 1
 > [!TIP] In einfachen Worten
 > Zieht jemand mit $3\,\mathrm{N}$ nach rechts und jemand anderes mit $4\,\mathrm{N}$ nach oben, ist die Wirkung so, als zöge eine einzige Kraft von $5\,\mathrm{N}$ schräg nach rechts oben. Man darf Kräfte aufteilen und wieder zusammensetzen, wie man es vom Kräfteparallelogramm aus der Schule kennt.
 
+### Zum Ausprobieren
+
+Stelle zwei Kräfte mit Betrag und Richtung ein. Die Summe ist die Diagonale des Parallelogramms. Mit der dritten Kraft kannst du das Kräftegleichgewicht herstellen: $\mathbf{F}_3 = -\mathbf{F}_\mathrm{R}$.
+
+<div data-applet="kraefte-addition"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
+
 ## Gewichtskraft und Kräftegleichgewicht
 
 > [!NOTE] Definition
