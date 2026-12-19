@@ -608,6 +608,9 @@ Weil die Störungen klein sind, darf man Produkte aus zwei Störungen weglassen 
 
 <a id="chap-zwang"></a>
 
+> [!TIP] Mehr dazu in der großen Simulation
+> Der drehmomentfreie Körper mit drei verschiedenen Trägheitsmomenten: stabile Drehung um die kleinste und größte Achse, Umkippen um die mittlere Achse (Tennisschläger-Effekt): [Freier Kreisel und die labile mittlere Achse](https://applets.erikskopp.de/physik/freier-kreisel/).
+
 ## 5 Kardanischer Kreisel, Kreisel unter Zwang und Kreiselkompass
 
 ### 5.1 Der kardanisch aufgehängte Kreisel
@@ -904,6 +907,10 @@ Bei den üblichen Materialien geht eine Verlängerung durch Zugkraft mit einer *
 <a id="ref-poissonzahl"></a>
 
 Beides verknüpft man über die **Poissonzahl** $\mu$. Das Minuszeichen in der Definition sorgt dafür, dass $\mu$ für die üblichen Materialien positiv ist: Wird die Länge größer ($\Delta L/L>0$), nimmt die Dicke ab ($\Delta D/D<0$) <span class="zeit">[Aufn. 1:21]</span>. Es gibt auch Materialien mit negativer Poissonzahl (auxetische Materialien), die beim Dehnen dicker werden. Für einen stabilen isotropen linear-elastischen Körper mit endlichen positiven elastischen Moduln liegt $\mu$ zwischen $-1$ und $\tfrac12$ (Literaturwissen, nicht aus der Vorlesung).
+
+**Zum Ausprobieren.** Wähle ein Material und ziehe am Stab. Die Verlängerung und die Verjüngung sind in Wirklichkeit winzig und im Bild stark übertrieben. Über der Elastizitätsgrenze gilt das Hookesche Gesetz nicht mehr.
+
+<div data-applet="hooke-querkontraktion"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 <a id="sec-definitionen"></a>
 
