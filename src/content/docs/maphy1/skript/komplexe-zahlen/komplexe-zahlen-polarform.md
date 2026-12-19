@@ -70,3 +70,9 @@ $$
 $$
 z = 2\,\bigl(\cos 60^\circ + i\,\sin 60^\circ\bigr) = 2\left(\tfrac{1}{2} + i\,\tfrac{\sqrt{3}}{2}\right) = 1 + \sqrt{3}\,i \approx 1 + 1{,}73\,i .
 $$
+
+### Zum Ausprobieren
+
+Verschiebe $a$ und $b$ und beobachte, wie sich Betrag und Winkel ändern. Schalte danach die zweite Zahl $w$ dazu: Beim Produkt $z\cdot w$ multiplizieren sich die Beträge, und die Winkel addieren sich.
+
+<div data-applet="komplexe-zahlen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
