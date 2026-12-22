@@ -1,0 +1,26 @@
+/* Overrides of the AstroStudium theme with the shared look. The box colours of the scripts stay. */
+@import '@fontsource-variable/inter';
+@import './family.css';
+
+:root:root:root {
+  --paper: var(--fam-bg);
+  --surface: var(--fam-surface);
+  --sunken: var(--fam-chip);
+  --ink: var(--fam-text);
+  --muted: var(--fam-muted);
+  --line: var(--fam-line);
+  --accent: var(--fam-accent);
+  --accent-strong: var(--fam-accent);
+  --font-ui: var(--fam-font);
+  --font-text: var(--fam-font);
+}
+#site-header {
+  background: var(--fam-bar);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+}
+.card {
+  border-color: transparent;
+  border-radius: var(--fam-radius);
+  box-shadow: var(--fam-shadow);
+}

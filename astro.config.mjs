@@ -10,6 +10,14 @@ export default defineConfig({
   redirects,
   integrations: [
     {
+      name: 'studium-look',
+      hooks: {
+        'astro:config:setup': ({ injectScript }) => {
+          injectScript('page-ssr', `import '/src/styles/site.css';`);
+        },
+      },
+    },
+    {
       name: 'studium-applets',
       hooks: {
         'astro:config:setup': ({ injectScript }) => {
@@ -21,7 +29,10 @@ export default defineConfig({
     astrostudium({
       name: 'Technische Physik',
       logo: '/logo.svg',
-      menu: [],
+      menu: [
+        { label: 'Skripte', href: 'https://skripte.erikskopp.de/' },
+        { label: 'Labor', href: 'https://labor.erikskopp.de/' },
+      ],
       footerLinks: [{ label: 'Datenschutz', href: '/datenschutz/' }],
       editUrl: 'https://github.com/eskopp/Studium/edit/main/',
     }),
