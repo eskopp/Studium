@@ -66,7 +66,7 @@ Wähle ein Molekül und die Temperatur. Der Abstand der Linien ist $2B$, die Lü
 <div data-applet="rotation-schwingung"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Das Morse-Potential, Obertöne und die Normalschwingungen von CO₂ und H₂O mit ihrer IR-Aktivität zeigt das Applets-Portal: [Molekülschwingungen und IR-Spektroskopie](https://applets.erikskopp.de/chemie/molekuelschwingungen/).
+> Das Morse-Potential, Obertöne und die Normalschwingungen von CO₂ und H₂O mit ihrer IR-Aktivität zeigt das Applets-Portal: [Molekülschwingungen und IR-Spektroskopie](https://labor.erikskopp.de/chemie/molekuelschwingungen/).
 
 ## Symmetrie und C60
 

@@ -238,7 +238,7 @@ Der Dozent bat die Studierenden, das Rad nach der Vorlesung selbst anzuwerfen un
 **Der kardanisch aufgehängte Kreisel** (Aufnahme ab <span class="zeit">[Aufn. 0:16]</span>). Er hat zwei Rahmenachsen und die Drehachse, und alle drei Achsen schneiden sich im Massenmittelpunkt. Egal, wie man ihn stellt, bleibt er drehmomentfrei <span class="zeit">[Aufn. 0:16]</span>. Der Dozent sagte „kräftefrei und drehmomentfrei“. Die Unterscheidung ist wichtig: Die *resultierende* Kraft ist null (der Massenmittelpunkt ruht, sonst würde er beschleunigt), und in diesem Sinn ist „kräftefrei“ richtig. Einzelne Kräfte, nämlich die Schwerkraft und die Lagerkräfte, wirken aber weiter und heben sich auf. Entscheidend ist das verschwindende resultierende Drehmoment um den Massenmittelpunkt. Der Dozent brachte ihn auf Touren und kippte den Rahmen: Die Drehimpulsachse blieb im Raum fest <span class="zeit">[Aufn. 0:17]</span>. Danach schraubte er ein Zusatzgewicht an die Achse, sodass der Massenmittelpunkt aus dem Schnittpunkt der drei Achsen herauswanderte. Der Kreisel war jetzt schwer. Zu Beginn passierte nichts, bis das Gewicht etwas weiter außen saß; dann zeigte sich die Präzession <span class="zeit">[Aufn. 0:18]</span>. Die Gewichtsschrauben ließen sich in der Vorlesung nicht mehr verstellen, weil ein Schraubendreher fehlte <span class="zeit">[Aufn. 0:19]</span>. Der genaue Ablauf dieses Versuchs ist im Transkript nur lückenhaft überliefert. Meine Mitschrift führt den Versuch als „5. Exp: kardanischer Kreisel“.
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Den Versuch zum Selbstausprobieren, einschließlich des Zusatzgewichts, das den Kreisel schwer macht: [Kardanisch aufgehängter Kreisel](https://applets.erikskopp.de/physik/kardanischer-kreisel/).
+> Den Versuch zum Selbstausprobieren, einschließlich des Zusatzgewichts, das den Kreisel schwer macht: [Kardanisch aufgehängter Kreisel](https://labor.erikskopp.de/physik/kardanischer-kreisel/).
 
 <figure id="abb-tafelpraez">
 
@@ -375,7 +375,7 @@ Der Dozent sagte, die Rechnung gelte für Präzessionskreisfrequenzen, die *sehr
 > **Vektorform.** Die Präzession lässt sich als Vektorgleichung schreiben: $\dot{\boldsymbol{L}}=\boldsymbol{\omega}_P\times\boldsymbol{L}=\boldsymbol{M}$. Der Vektor $\boldsymbol{\omega}_P$ liegt vertikal (parallel zur Schwerkraft). Bei horizontaler Figurenachse steht $\boldsymbol{\omega}_P$ senkrecht auf $\boldsymbol{L}$, und es gilt $\omega_P L=M$, also genau die Formel von oben.
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Präzession und Nutation des schweren Kreisels, mit den Lagrange-Gleichungen gelöst und mit der exakten gleichmäßigen Präzession verglichen, gibt es im Applets-Portal: [Schwerer Kreisel](https://applets.erikskopp.de/physik/kreisel/).
+> Präzession und Nutation des schweren Kreisels, mit den Lagrange-Gleichungen gelöst und mit der exakten gleichmäßigen Präzession verglichen, gibt es im Applets-Portal: [Schwerer Kreisel](https://labor.erikskopp.de/physik/kreisel/).
 
 <a id="chap-stabilitaet"></a>
 
@@ -612,7 +612,7 @@ Weil die Störungen klein sind, darf man Produkte aus zwei Störungen weglassen 
 <a id="chap-zwang"></a>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Der drehmomentfreie Körper mit drei verschiedenen Trägheitsmomenten: stabile Drehung um die kleinste und größte Achse, Umkippen um die mittlere Achse (Tennisschläger-Effekt): [Freier Kreisel und die labile mittlere Achse](https://applets.erikskopp.de/physik/freier-kreisel/).
+> Der drehmomentfreie Körper mit drei verschiedenen Trägheitsmomenten: stabile Drehung um die kleinste und größte Achse, Umkippen um die mittlere Achse (Tennisschläger-Effekt): [Freier Kreisel und die labile mittlere Achse](https://labor.erikskopp.de/physik/freier-kreisel/).
 
 ## 5 Kardanischer Kreisel, Kreisel unter Zwang und Kreiselkompass
 
@@ -635,7 +635,7 @@ Abbildung 5.1: Tafel: (e) Kardanisch aufgehängter Kreisel, (f) Der Kreisel unte
 Das Schöne an dieser Aufhängung ist, dass der Kreisel in alle Richtungen drehbar und frei gelagert ist. Egal, wie man die Aufhängung einstellt, bleibt die Drehimpulsachse im Raum nach Richtung fest. Das ist ein besonderer Kreisel: drehmomentfrei, solange der Massenmittelpunkt im Schnittpunkt der drei Achsen liegt <span class="zeit">[Aufn. 0:49]</span>.
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Rotor mit zwei Kardanrahmen zum Kippen und Drehen, mit fester Drehimpulsachse, Kardanwinkeln, Gimbal Lock, äußerem Drehmoment und Zusatzgewicht: [Kardanisch aufgehängter Kreisel](https://applets.erikskopp.de/physik/kardanischer-kreisel/).
+> Rotor mit zwei Kardanrahmen zum Kippen und Drehen, mit fester Drehimpulsachse, Kardanwinkeln, Gimbal Lock, äußerem Drehmoment und Zusatzgewicht: [Kardanisch aufgehängter Kreisel](https://labor.erikskopp.de/physik/kardanischer-kreisel/).
 
 <a id="sec-zwang"></a>
 

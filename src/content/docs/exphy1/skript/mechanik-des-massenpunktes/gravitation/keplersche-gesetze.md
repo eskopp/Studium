@@ -62,7 +62,7 @@ Stelle die Exzentrizität ein und teile die Bahn in gleiche Zeitabschnitte. Alle
 <div data-applet="keplersche-gesetze"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Zwei, drei und viele Körper unter Gravitation, vom Kepler-Problem bis zum chaotischen Dreikörperproblem, mit Vergleich der Integrationsverfahren: [N-Körper-Gravitationssimulation](https://applets.erikskopp.de/physik/n-koerper/).
+> Zwei, drei und viele Körper unter Gravitation, vom Kepler-Problem bis zum chaotischen Dreikörperproblem, mit Vergleich der Integrationsverfahren: [N-Körper-Gravitationssimulation](https://labor.erikskopp.de/physik/n-koerper/).
 
 ## Weiter
 

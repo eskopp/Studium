@@ -1098,7 +1098,7 @@ Folie 71 fasst zusammen:
 <a id="chap-anhang"></a>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Die Eulerschen Gleichungen für drei verschiedene Hauptträgheitsmomente, mit stabiler und labiler Drehachse und den Polhodien auf der Drehimpulskugel: [Freier Kreisel und die labile mittlere Achse](https://applets.erikskopp.de/physik/freier-kreisel/).
+> Die Eulerschen Gleichungen für drei verschiedene Hauptträgheitsmomente, mit stabiler und labiler Drehachse und den Polhodien auf der Drehimpulskugel: [Freier Kreisel und die labile mittlere Achse](https://labor.erikskopp.de/physik/freier-kreisel/).
 
 ## 8 Anhang
 
