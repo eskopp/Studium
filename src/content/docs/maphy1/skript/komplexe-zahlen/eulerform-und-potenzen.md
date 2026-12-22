@@ -93,7 +93,7 @@ Verändere Betrag, Winkel und Exponent und beobachte die Potenzen $z, z^2, \dots
 <div data-applet="eulerform-potenzen"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Wie komplexe Funktionen wie $z^2$, $e^z$ oder $1/z$ die ganze Ebene abbilden, zeigen Gebietsfärbung und Gitterbild im Applets-Portal: [Komplexe Funktionen und Abbildungen](https://labor.erikskopp.de/mathematik/komplexe-funktionen/).
+> Wie komplexe Funktionen wie $z^2$, $e^z$ oder $1/z$ die ganze Ebene abbilden, zeigen Gebietsfärbung und Gitterbild im Labor: [Komplexe Funktionen und Abbildungen](https://labor.erikskopp.de/mathematik/komplexe-funktionen/).
 
 ## Real- und Imaginärteil, Betrag und Konjugierte aus jeder Form
 

@@ -43,7 +43,7 @@ Schalte die Serien ein und aus. Die Linien jeder Serie laufen zur Seriengrenze z
 <div data-applet="wasserstoffserien"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Mit den Energieniveaus, Pfeilen für jeden Übergang, Deuterium und He⁺ gibt es das ausführlicher im Applets-Portal: [Wasserstoffatom und Spektroskopie](https://labor.erikskopp.de/chemie/wasserstoffspektrum/).
+> Mit den Energieniveaus, Pfeilen für jeden Übergang, Deuterium und He⁺ gibt es das ausführlicher im Labor: [Wasserstoffatom und Spektroskopie](https://labor.erikskopp.de/chemie/wasserstoffspektrum/).
 
 ### Alkalimetalle und die Flammenfarbe
 

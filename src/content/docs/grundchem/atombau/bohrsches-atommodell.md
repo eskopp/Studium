@@ -58,7 +58,7 @@ Wähle die Bahn und beobachte, wie Radius, Geschwindigkeit und Energie von $n$ a
 <div data-applet="bohr-atommodell"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Alle Linien der Serien, die Isotopieverschiebung und das Helium-Ion zeigt das Wasserstoffatom mit seinen Energieniveaus im Applets-Portal: [Wasserstoffatom und Spektroskopie](https://labor.erikskopp.de/chemie/wasserstoffspektrum/).
+> Alle Linien der Serien, die Isotopieverschiebung und das Helium-Ion zeigt das Wasserstoffatom mit seinen Energieniveaus im Labor: [Wasserstoffatom und Spektroskopie](https://labor.erikskopp.de/chemie/wasserstoffspektrum/).
 
 ### Herleitung
 

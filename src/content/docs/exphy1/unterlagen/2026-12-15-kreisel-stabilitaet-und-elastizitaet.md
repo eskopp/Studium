@@ -375,7 +375,7 @@ Der Dozent sagte, die Rechnung gelte für Präzessionskreisfrequenzen, die *sehr
 > **Vektorform.** Die Präzession lässt sich als Vektorgleichung schreiben: $\dot{\boldsymbol{L}}=\boldsymbol{\omega}_P\times\boldsymbol{L}=\boldsymbol{M}$. Der Vektor $\boldsymbol{\omega}_P$ liegt vertikal (parallel zur Schwerkraft). Bei horizontaler Figurenachse steht $\boldsymbol{\omega}_P$ senkrecht auf $\boldsymbol{L}$, und es gilt $\omega_P L=M$, also genau die Formel von oben.
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Präzession und Nutation des schweren Kreisels, mit den Lagrange-Gleichungen gelöst und mit der exakten gleichmäßigen Präzession verglichen, gibt es im Applets-Portal: [Schwerer Kreisel](https://labor.erikskopp.de/physik/kreisel/).
+> Präzession und Nutation des schweren Kreisels, mit den Lagrange-Gleichungen gelöst und mit der exakten gleichmäßigen Präzession verglichen, gibt es im Labor: [Schwerer Kreisel](https://labor.erikskopp.de/physik/kreisel/).
 
 <a id="chap-stabilitaet"></a>
 
