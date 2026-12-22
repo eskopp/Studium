@@ -74,7 +74,7 @@ Die Formel für den Streuwinkel habe ich zusätzlich mit einer numerischen Rechn
 > Die Rechnung gilt für die Relativbewegung mit der reduzierten Masse. Ist ein Teilchen, wie der Goldkern, viel schwerer, ist $\mu \approx m_\mathrm{Alpha}$, und der Kern bleibt praktisch in Ruhe. Das gilt bei Gold, weil es rund fünfzigmal schwerer ist. Außerdem ist $\vartheta$ der Streuwinkel der Bahn im Schwerpunktsystem, nicht der Winkel $\varphi$, den der Radiusvektor überstreicht. Beide hängen über $\vartheta = \pi - \varphi_\mathrm{max}$ zusammen.
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Bahnen im Coulomb-Feld, Streuwinkel gegen Stoßparameter und ein simulierter Strahl mit dem Rutherford-Wirkungsquerschnitt: [Rutherford-Streuung](https://applets.erikskopp.de/physik/rutherford-streuung/).
+> Bahnen im Coulomb-Feld, Streuwinkel gegen Stoßparameter und ein simulierter Strahl mit dem Rutherford-Wirkungsquerschnitt: [Rutherford-Streuung](https://labor.erikskopp.de/physik/rutherford-streuung/).
 
 ## Weiter
 

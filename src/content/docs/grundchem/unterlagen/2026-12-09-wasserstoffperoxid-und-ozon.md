@@ -347,7 +347,7 @@ $$
 Das entspricht einer Doppelbindung und passt zur Bindungslänge von $1{,}21\,\text{\AA}$ (die Vorlesung nannte denselben Wert). Das Wichtigste ist aber die Besetzung der beiden $\pi^*$-Orbitale. Sie sind gleich energiereich und enthalten zusammen nur zwei Elektronen. Nach der Hundschen Regel besetzt jedes Orbital ein Elektron, die Spins sind parallel.
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Das Molekülorbitalschema von O₂ und allen zweiatomigen Molekülen von H₂ bis Ne₂ mit Besetzung, Bindungsordnung und Magnetismus: [Molekülorbitaldiagramme](https://applets.erikskopp.de/chemie/molekuelorbitale/).
+> Das Molekülorbitalschema von O₂ und allen zweiatomigen Molekülen von H₂ bis Ne₂ mit Besetzung, Bindungsordnung und Magnetismus: [Molekülorbitaldiagramme](https://labor.erikskopp.de/chemie/molekuelorbitale/).
 
 ### 3.3 Paramagnetismus und Diamagnetismus
 
@@ -1186,7 +1186,7 @@ Als Merkmal einer oszillierenden Reaktion nannte Prof. Scharff <span class="zeit
 <a id="sec-briggs"></a>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Phasenraum, Grenzzyklus und Bifurkationsdiagramm des Brusselators zum Verändern der Parameter: [Chemische Oszillationen](https://applets.erikskopp.de/chemie/chemische-oszillationen/).
+> Phasenraum, Grenzzyklus und Bifurkationsdiagramm des Brusselators zum Verändern der Parameter: [Chemische Oszillationen](https://labor.erikskopp.de/chemie/chemische-oszillationen/).
 
 ### 7.4 Die Briggs-Rauscher-Reaktion
 

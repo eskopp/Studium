@@ -107,7 +107,7 @@ Stelle $w$ und den Exponenten $n$ ein. Die Lösungen von $z^n = w$ bilden ein re
 <div data-applet="wurzeln"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Die Abbildungen $z \mapsto z^n$ und ihre Umkehrung, die Wurzel, als Bild der ganzen Ebene zeigt das Applets-Portal: [Komplexe Funktionen und Abbildungen](https://applets.erikskopp.de/mathematik/komplexe-funktionen/).
+> Die Abbildungen $z \mapsto z^n$ und ihre Umkehrung, die Wurzel, als Bild der ganzen Ebene zeigt das Labor: [Komplexe Funktionen und Abbildungen](https://labor.erikskopp.de/mathematik/komplexe-funktionen/).
 
 ## Gleichungen mit Verschiebung
 

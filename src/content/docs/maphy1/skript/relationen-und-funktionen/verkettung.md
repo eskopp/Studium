@@ -40,7 +40,7 @@ Wähle zwei Funktionen und vergleiche $g \circ f$ (violett: $f \circ g$) mit den
 <div data-applet="verkettung"><noscript>Für die Simulation wird JavaScript benötigt.</noscript></div>
 
 > [!TIP] Mehr dazu in der großen Simulation
-> Bis zu drei Funktionen mit Parametern zeichnen, mit Tangente, Nullstellen und Extrema, gibt es im Applets-Portal: [Funktionenplotter](https://applets.erikskopp.de/mathematik/funktionen/).
+> Bis zu drei Funktionen mit Parametern zeichnen, mit Tangente, Nullstellen und Extrema, gibt es im Labor: [Funktionenplotter](https://labor.erikskopp.de/mathematik/funktionen/).
 
 ## Injektiv und surjektiv bei der Verkettung
 
