@@ -9,18 +9,23 @@
   --ink: var(--fam-text);
   --muted: var(--fam-muted);
   --line: var(--fam-line);
-  --accent: var(--fam-accent);
+  --accent: var(--fam-link);
   --accent-strong: var(--fam-accent);
   --font-ui: var(--fam-font);
   --font-text: var(--fam-font);
 }
 #site-header {
   background: var(--fam-bar);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(var(--fam-glass-blur));
+  backdrop-filter: saturate(180%) blur(var(--fam-glass-blur));
 }
 .card {
   border-color: transparent;
   border-radius: var(--fam-radius);
   box-shadow: var(--fam-shadow);
+}
+.prose a,
+.content a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
